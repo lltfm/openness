@@ -67,6 +67,8 @@ Openness values settings where participants understand the scope of their partic
 
 A Self may undertake an aspiration—toward Love, truthfulness, courage, creating, protecting, or releasing control—without possessing the circumstances or results that follow.
 
+**The Truth of Lies** makes recognizable that a Self may inherit or sincerely repeat an inaccurate account without recognizing its origin. Choosing how to inquire, repeat, qualify, correct, or withhold a claim becomes an ethical question only in relation to what understanding and agency were genuinely available. A later discovery can create a new opportunity for correction without retrospectively making the earlier ignorance a deliberate lie.
+
 Openness prefers **Deliberate Choosing within Not-Knowing** to a demand for guarantees. It values strong practical confidence where supported, yet it does not require a final epistemic verdict before every action. **Discernment** can clarify available choices and consequences; it cannot provide infallibility or remove the necessity of sometimes acting before every question is answered.
 
 A choice can be sincere even when its outcome disappoints. A decision can require later revision even when it was reasonable in its situation. Openness invites a return to experience when consequences reveal what an earlier understanding missed.
@@ -88,6 +90,8 @@ Responsibility need not mean assigning a person a total identity—*liar*, *vict
 Where conduct has caused harm, Openness favors truthful examination, fitting limits, attempts to correct misleading accounts, practical repair where possible, and protection against repetition. Repair does not erase consequence; remorse does not require another person to resume a relationship or provide forgiveness.
 
 Accountability for an individual's choices also does not absolve other people or institutions of their own responsibilities. Shared and structural conditions may profoundly shape what choices exist.
+
+For example, someone who repeated a fabricated claim in sincere reliance on a trusted source may later discover the fabrication. The originator's intentional lie, the messenger's earlier limited understanding, and any newly available choice to correct the account warrant distinct examination. Coercion or threatened consequences can further limit what that messenger could safely do.
 
 ### 8. Allow failure to become an occasion for return
 
@@ -116,6 +120,8 @@ Neither Openness nor someone teaching it acquires authority over another Self me
 **[The Master Liar](../../spiritual/capabilities/discerning/definitions/defining_the_master_liar.md)** dramatizes how the teaching of responsibility can become a demand for obedience. **[The Noble Heart](../../spiritual/capabilities/discerning/definitions/defining_the_noble_heart.md)** dramatizes its opposing, unfinished aspiration.
 
 **[Personal Responsibility](../../spiritual/capabilities/choosing/definitions/defining_personal_responsibility.md)** makes situated, first-person undertaking recognizable; this ethics articulates Openness's preferred ways of exercising it.
+
+**[The Truth of Lies](../capabilities/recognizing/definitions/defining_the_truth_of_lies.md)** makes inherited deception, unwitting repetition, and self-deception recognizable; this ethics distinguishes those conditions from responsibility for choices actually available.
 
 ## Tensions That Remain Open
 

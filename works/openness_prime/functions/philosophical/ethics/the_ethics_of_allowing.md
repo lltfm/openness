@@ -71,6 +71,8 @@ The person who compels compliance remains answerable for that compulsion. **Pers
 
 This preference does not require impossible certainty about everyone's understanding or the disclosure of every private thought. It calls for conscientious attention to what materially shapes the freedom of the encounter.
 
+**The Truth of Lies** makes recognizable how a series of accurate statements, deliberately selected omissions, or an inherited misleading story may shape apparent consent. Openness prefers that consequential representations remain open to examination and correction, while distinguishing deliberate deception from mistake, privacy, fiction, and good-faith disagreement. Influence never guarantees complete understanding; the relevant concern is whether material information or freedom to refuse has been misleadingly restricted.
+
 ### 6. Allow inner life without demanding its approval or its exposure
 
 Openness does not demand that another person suppress anger, fear, grief, sexual desire, uncertainty, resentment, imagination, or difficult memories to deserve freedom and respect. A person's experience may arise unchosen, and its expression may need consensual boundaries.
@@ -120,6 +122,8 @@ Openness must remain examinable through the very distinctions it uses to examine
 **[The Master Liar](../../spiritual/capabilities/discerning/definitions/defining_the_master_liar.md)** dramatizes manipulation that manufactures the appearance of willing assent. **[The Noble Heart](../../spiritual/capabilities/discerning/definitions/defining_the_noble_heart.md)** dramatizes an unfinished aspiration to Love and to allow without possessing.
 
 **[Personal Responsibility](../../spiritual/capabilities/choosing/definitions/defining_personal_responsibility.md)** makes first-person agency recognizable, while the ethic protects against treating one's own freedom to choose as ownership of another's.
+
+**[The Truth of Lies](../capabilities/recognizing/definitions/defining_the_truth_of_lies.md)** distinguishes deliberate deception, sincere error, inherited stories, and unwitting repetition. Allowing examines how those different relationships can affect meaningful consent, freedom to question, and the consequences of imposing a misleading account.
 
 ## Tensions That Remain Open
 

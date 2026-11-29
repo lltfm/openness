@@ -9,149 +9,155 @@ Status: needs review
 
 ## Opening Question
 
-**How can I live openly and honestly among lies and deceptions that I may never fully recognize, without surrendering either my freedom to trust or my freedom to question?**
+**How can I live openly among lies and deceptions that I may never fully recognize, without surrendering either my freedom to trust or my freedom to question?**
 
-[**Defining The Truth of Lies**](defining_the_truth_of_lies.md) establishes the present Concept. This questioning gathers its unresolved limits, possible dimensions, counterexamples, and directions for further encounter.
+[**Defining The Truth of Lies**](defining_the_truth_of_lies.md) establishes the present Concept. This questioning preserves the uncertainties, possible extensions, counterexamples, and difficult encounters that do not need to be resolved within its Foundational Definition.
 
 ## The Human Condition of Deception
 
-The originating Epitome proposes that all of us have been lied to, will be lied to again, and cannot expect lying to end.
+The originating Epitome proposes that we have all been lied to, will be lied to again, and that human deception will never cease.
 
-- What makes lying and deception recurring possibilities of human life?
-- How much of their persistence arises from language, imagination, desire, fear, social organization, or the limitations of understanding?
-- Can the claim that deception will never cease be established, or is it a deeply grounded expectation about human becoming?
-- What would count as an encounter that challenged this expectation?
-- Does a world containing persistent deception require that everyone becomes a deliberate deceiver?
-- Can someone live without lying while still participating unknowingly in misleading social stories?
-- Does the capacity to imagine what is not necessarily include a capacity to deceive?
+- Is the persistence of lying a universal necessity, an observation about human societies, or a highly grounded expectation about future human life?
+- How do language, imagination, fear, desire, social organization, and imperfect understanding participate differently in the persistence of deception?
+- Can a person live without intentionally lying while unwittingly sustaining misleading stories?
+- What would count as an encounter that challenged our expectation that deception will continue?
+- If we discovered a society with very little deliberate lying, which parts of the anchor would remain recognizable?
+- Does being human entail the capacity to deceive, the inevitability of being deceived, or only the possibility of both?
 
 ## What Is a Lie?
 
-- Must a lie be an explicitly false statement?
-- Can a technically accurate account be deceptive because of what it leaves out?
-- How do we distinguish an intention to mislead from an intention to preserve privacy?
-- When does ordinary politeness become a misleading performance?
-- What distinguishes mutually understood pretense, fiction, irony, metaphor, and play from deception?
-- Can a person deceive through actions while speaking no false words?
-- Can someone mislead another while believing that every statement they make is true?
+- Must a lie assert something false, or can a knowingly selected true statement be a lie by its communicative intent?
+- How does intentional omission differ from ordinary incompleteness, privacy, secrecy, tact, or brevity?
+- When does a sincerely told story become misleading because its context, referent, or audience changes?
+- What distinguishes knowingly shared fiction, metaphor, irony, play, and performance from deceptive pretense?
+- Can an actor seek to mislead while sincerely believing every explicit statement made?
+- How should we describe a person whose statement has a misleading effect they neither foresaw nor intended?
+- Can a word's changing meaning create a deception without a liar?
+
+## The Truth of Lies, Truth, and River-Truth
+
+- How does the unfolding named by **River-Truth** relate to the provisional truths expressed through words and definitions?
+- If *apple*, *sin*, *capitalism*, or *atom* changes in meaning over time, when is the old term still useful, when is it inaccurate, and when might its use be deliberately misleading?
+- Can a precise but incomplete model be fully truthful for a specified purpose?
+- What is the difference between mistaken application, outdated convention, deliberate equivocation, and deception through a fixed form?
+- Can returning through **Experiential Derivation** expose an inherited error without deciding whether its originator intended deception?
+- How might **The Faithful Rendering** of an encounter be distinguished from an interpretation that conceals what it could reasonably have disclosed?
+- Might the very desire to expose a falsehood create a Preferred Story that screens out further experience?
 
 ## Self-Deception and the Unrecognized Self
 
-- Can I deceive myself deliberately, or does self-deception necessarily involve something I have not recognized?
-- How might conflicting desires produce explanations that feel sincerely true but remain incomplete?
-- When I say that I acted only from kindness, how might I examine a simultaneous wish for approval or control?
-- What can bodily feeling, intuition, memory, and recurring behavior reveal before I can explain them?
-- How can I notice a Preferred Story without treating every comforting belief as self-deception?
-- Might my wish to expose deception become a defense against recognizing my own mistakes?
-- What would lead me to revise a suspicion that I have been deceiving myself?
+- Can a Self intentionally deceive itself, or is self-deception necessarily a relationship among partially unrecognized motives, memories, or desires?
+- Can a knowingly false statement to another eventually become part of the speaker's sincerely believed self-description?
+- What is the relationship between a Preferred Story and **Blind Certainty**, whose minimum is an unawareness of Closedness?
+- How might fear, shame, longing for approval, or a wish for control make a self-explanation feel complete when it is not?
+- When I insist I acted solely from care, what else might be recognizable without concluding that care was unreal?
+- What can emotional or bodily experience disclose, and what cannot it establish about the causes of my response?
+- What observation would lead me to reconsider a suspicion of self-deception?
 
-## The Libido Dominandi as an Explanation
+## The Libido Dominandi and the Master Liar
 
-[**The Libido Dominandi**](defining_the_libido_dominandi.md) examines the desire to subordinate others to one's own will.
+[**The Libido Dominandi**](defining_the_libido_dominandi.md) names a desire to subordinate another's agency. [**The Master Liar**](../../../../spiritual/capabilities/discerning/definitions/defining_the_master_liar.md) embodies an intensified mythopoetic relationship among domination, self-deception, and the control of meaning.
 
-- When does deception seek advantage, and when does it seek domination?
-- Why might governing what someone believes be more effective than directly commanding what they do?
-- Can a person knowingly arrange false appearances while sincerely believing their desired outcome is beneficial?
-- Can someone who seeks to dominate others eventually become unable to recognize their own deception?
-- How might the desire to control praise, reputation, or social standing influence which stories are told?
-- What forms of deception arise independently of a desire for domination?
-- How might fear, care, survival, loyalty, and ambition interact within a single deceptive act?
+- When is misleading another person a means to domination, and when is its chief purpose avoidance, protection, belonging, advantage, or something else?
+- Can a dominating actor knowingly lie about particulars while remaining blindly certain of their entitlement to direct others?
+- What makes the Master Liar's lesson especially deceptive when some of its warnings are genuinely insightful?
+- Can apparent consent be manufactured without a single false statement?
+- What signs of hidden coordination would be evidentially meaningful, and which might merely reflect ordinary repetition or shared incentives?
+- How can a mythopoetic archetype illuminate an encounter without becoming a claim that a hidden Master Liar caused it?
+- When does accusing someone else of manipulation become an attempt to control what listeners believe about them?
 
-## Consent, Trust, and Autonomy
+## Consent, Trust, and the Freedom to Choose
 
-- What information must someone have for their agreement to be meaningfully informed?
-- Can a decision remain authentically one's own when it has been influenced by stories one did not choose?
-- Does consent become invalid whenever some relevant information is unknown, or are degrees of understanding unavoidable?
-- How can trust remain possible when we cannot guarantee another person's honesty?
-- When is skepticism a responsible response, and when does it begin to obscure what is actually encountered?
-- Can I remain receptive to someone's words while declining to rely on them?
-- How can a person protect themselves without needing to prove every suspected motive?
+- How much information is necessary for meaningful consent, given that no one can know every consequence of a choice?
+- When does persuasion leave room for independent examination, and when does concealment materially restrict it?
+- Can someone knowingly agree under pressure while still lacking meaningful freedom to refuse?
+- How do threats, dependency, exhaustion, or coercive relationships affect which interpretive and practical choices are available?
+- Does a person's failure to question a claim establish that they freely accepted its falsehood?
+- How can trust remain possible without guaranteeing that another person will never mislead us?
+- What would distinguish a provisional, well-grounded trust from credulity or indiscriminate suspicion?
+
+## Personal Responsibility Without Transferred Blame
+
+[**Personal Responsibility**](../../../../spiritual/capabilities/choosing/definitions/defining_personal_responsibility.md) concerns situated choosing wherever choosing is genuinely possible. Its ethical relationships are explored in [**The Ethics of Choosing**](../../../ethics/the_ethics_of_choosing.md) and [**The Ethics of Allowing**](../../../ethics/the_ethics_of_allowing.md).
+
+- If I repeat a lie while sincerely believing it, what did I actually know, suspect, or have reason to investigate?
+- How does the availability of later evidence change the choices available for correction or reconsideration?
+- Can someone reasonably be expected to verify every account before repeating it?
+- When are the originator of a lie and its unwitting messenger responsible for different consequences?
+- How might a coercer turn the teaching of Personal Responsibility into a claim that a deceived person freely chose their mistreatment?
+- How can accountability recognize real choices under constraint without treating the constraint itself as chosen?
+- When might an apparently voluntary choice be substantially governed by alternatives the chooser did not know had been withheld?
+- Can an aspiration to correct a misleading account be pursued without compelling another person to adopt the correction?
 
 ## Inherited Stories and Collective Deception
 
-- How can an account become accepted within a community when no present member knows whether its original claims were accurate?
-- What is the difference between shared error, social conformity, deliberate propaganda, and coordinated lying?
-- Can a misleading institutional account persist without anyone consciously directing its continuation?
-- How do rewards, punishments, social identities, and expectations of loyalty affect what people are willing to question?
-- When does excluding a question protect the legitimate purpose of a gathering, and when does it prevent relevant examination?
-- Can a group unintentionally reinforce a false narrative while each participant believes they are serving the truth?
-- How do we distinguish a pattern that invites inquiry from evidence of intentional coordination?
+- How does an account become durable when its original speakers are gone or its historical circumstances have changed?
+- What separates shared error, conformity, distributed incentives, deliberate propaganda, and actual coordination?
+- Can an institution produce misleading outcomes without a central deceiver or single collective intention?
+- What does a group's punishment of dissent establish about its practices, and what does it not establish about each member's inner life?
+- When does a correction to a group's narrative become an exercise of care, and when might it reproduce control of meaning?
+- How can a later generation revisit a story's experiential beginnings when the original encounter is no longer available?
 
-## The Truth of Lies and River-Truth
+## The Noble Heart and an Open Heart in the House of Lies
 
-- How might a truthful statement become misleading when its context changes?
-- When is an inherited definition inaccurate, and when is it still appropriate for its original purpose?
-- Can a form conceal River-Truth without anyone intending deception?
-- How might **Experiential Derivation** help a reader inspect the relationship between a claim and what it seeks to describe?
-- If two people encounter the same event through different perspectives, what would make one interpretation deceptive rather than merely different?
-- Can words faithfully express something while remaining incomplete?
-- How might a misleading description become recognizable only after an unexpected change in perspective or timescale?
-
-## Responsibility Without Complete Knowing
-
-- If I repeat a lie while sincerely believing it, what responsibility do I bear?
-- How does responsibility change when contrary evidence becomes available?
-- Can I reasonably be expected to investigate every account before repeating it?
-- What are the consequences of demanding certainty where only provisional understanding is available?
-- How might an originator's intention differ from the later consequences of a story?
-- When does the pursuit of accountability become an attempt to control another person's beliefs or reputation?
-- What would a response to deception look like if it emphasized understanding, boundaries, correction, and freedom rather than retribution?
+- How might **The Noble Heart** recognize deception without making permanent suspicion into an identity?
+- Can I attend to someone who deceived me without endorsing their conduct or permitting further access?
+- When does a desire to love everyone become a refusal to recognize my own fear, anger, or need for protection?
+- Can the desire to be the one who sees through lies become the same self-deception I hoped to escape?
+- How might a Noble Heart return after discovering that it repeated, concealed, or benefited from a falsehood?
+- What does it mean to allow another person's freedom while refusing to participate in their deception?
 
 ## Encounters Worth Curating
 
 ### The Partial Truth
 
-Someone presents selected facts, all accurate, while omitting a fact that changes their significance.
-
-What was actually said? What was omitted? Is there evidence of an intention to mislead? Would the same account be misleading in a different context?
+Someone presents selected, accurate facts while excluding context that changes their significance. What is established about selection, audience, intent, and the resulting understanding? Which interpretations remain possible?
 
 ### The Unwitting Messenger
 
-I pass along a claim I trust, then discover it was fabricated.
-
-How did I come to trust it? What could I reasonably have examined? What changes when I recognize the error?
+I repeat a familiar claim and later discover that it was invented. Which evidence was available at the time? What new choice becomes possible once I recognize the error? Whose responsibility is what?
 
 ### The Protective Silence
 
-Someone refuses to answer an intrusive question.
-
-Does the refusal conceal something the other person has a legitimate claim to know, or protect a boundary they are free to maintain?
+Someone refuses an intrusive question. What distinguishes the protection of privacy from a deliberately manufactured false impression? Can the answer remain unsettled?
 
 ### The Agreement That Conceals Fear
 
-A person publicly supports an arrangement while privately expressing concern about the consequences of dissent.
-
-What does their public agreement establish? What remains unknown about their motives and available choices?
+A person publicly endorses an arrangement while privately fearing the consequences of dissent. What does the endorsement establish about belief, available alternatives, and informed consent?
 
 ### The Suspected Master Liar
 
-I begin to interpret many otherwise unrelated events as the work of one hidden deceiver.
+I begin to interpret numerous otherwise unrelated events as the work of one hidden deceiver. What patterns have I directly observed? What evidence would challenge the proposed connection? What other explanations deserve consideration?
 
-Which relationships have I actually observed? Which are speculative? What evidence would challenge my account? What other explanations remain possible?
+### The Changing Definition
+
+A family or institution continues to use an old term after its use in the wider community has changed. Does the confusion arise from differing conventions, a mistaken application, negligence, or deliberate exploitation? What could clarify the distinction?
 
 ## Questions About the Foundational Definition
 
-- Is *living among lies and deceptions whose effects we may not recognize* the minimum that distinguishes The Truth of Lies from ordinary fallibility?
-- Should the anchor explicitly include deception we knowingly practice, or does that follow from its broader account of human participation?
-- Is self-deception an indispensable dimension or a possible further application?
-- Does the Concept principally name the persistence of deception, our vulnerability to it, or the relationship between the two?
-- What would be lost if The Truth of Lies were reduced to the statement that people sometimes lie?
-- What could be added without turning the Concept into an assumption that every confusing encounter conceals an intentional deceiver?
+- Does the Concept principally name the persistence of deception, our vulnerability to it, our participation in it, or their relationship?
+- Does the current anchor sufficiently distinguish lies and deception from mistakes and incomplete but faithful accounts?
+- Is unrecognized participation essential to this Concept, or one important further dimension?
+- What must be added, if anything, to make deliberate deception we ourselves practice recognizable?
+- Can the claim of inevitable future deception remain an imaginative Epitome without becoming a necessary empirical condition of the minimum anchor?
+- Which counterexample would show that the anchor has become too broad or too narrow?
 
 ## Returning to Experience
 
-When a suspected deception becomes a subject of inquiry, the following distinctions may help:
+When a possible deception becomes recognizable, different relationships can be examined:
 
-**What was directly encountered:** statements, records, conduct, omissions that can be established, and experienced consequences.
+**What was encountered:** words, records, conduct, meaningful omissions that can be established, and effects actually experienced.
 
-**What was inferred:** knowledge, intention, coordination, hidden purposes, and explanations of behavior.
+**What was inferred:** knowledge, intention, coordination, hidden purposes, causes, and the meanings assigned to the encounter.
 
-**What was inherited:** prior accounts, trusted authorities, collective stories, and expectations about what the encounter should mean.
+**What was inherited:** trusted authorities, familiar narratives, previous definitions, and expectations about what must be true.
 
-**What remains unanswered:** evidence not yet examined, other possible explanations, the perspectives of people involved, and what may become recognizable later.
+**What choices were available:** possible questions, interpretations, disclosures, responses, and constraints on exercising them.
 
-These distinctions can support protective action without converting a provisional interpretation into final knowledge.
+**What remains open:** competing explanations, unavailable evidence, other perspectives, and what further experience may yet reveal.
+
+A protective response may become necessary before every uncertainty is resolved. The extent of another person's inner knowing remains a separate question.
 
 ## Continuing Question
 
-**If I cannot guarantee that I will recognize every lie, how might I remain willing to encounter the truth—even when discovering it changes the story I tell about myself?**
+**If I cannot guarantee that I will recognize every lie, how might I remain willing to encounter what is—even when further understanding changes the story I tell about myself?**
