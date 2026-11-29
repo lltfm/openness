@@ -152,6 +152,10 @@ When considering responsibility for an encounter, the following distinctions may
 
 The exercise need not produce a verdict. It can reveal a choice, a constraint, a responsibility, an overlooked influence, or a question that remains open.
 
+## Ethical Commitments for Separate Examination
+
+The choices and responses explored here need not be settled by the Concept's defining anchor. [**The Ethics of Choosing**](../../../../philosophical/ethics/the_ethics_of_choosing.md) and [**The Ethics of Allowing**](../../../../philosophical/ethics/the_ethics_of_allowing.md) articulate Openness's separately adopted preferences, including responsible boundaries, coercion, available agency, and Nonimposition. Readers remain free to examine or reject those commitments.
+
 ## Continuing Question
 
 **How might I become more responsible for the choices that are truly mine, while allowing myself and others to be free from responsibility for what was never ours to choose?**

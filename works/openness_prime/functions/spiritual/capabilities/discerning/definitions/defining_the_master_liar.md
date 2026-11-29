@@ -56,7 +56,7 @@ The Master Liar's instruction may contain useful observations. That usefulness m
 
 The archetype may portray its victim as weak for having trusted, responsible for having consented, or obligated to master the very methods being used against them. The domination then presents itself as education, improvement, correction, or necessary preparation for a dangerous world.
 
-This does not make the deceived person responsible for coercion they did not choose. It describes the **Master Liar's attempt to transfer responsibility** from the person imposing control to the person subjected to it.
+The archetype attempts to **transfer the appearance of responsibility** from the person imposing control to the person subjected to it. Whether apparent consent was genuinely free is a separate question from whether the controlled person complied.
 
 The Master Liar may also train others to repeat its methods. What began as one person's artifice can become a set of roles, incentives, expectations, and inherited stories through which the pattern continues.
 
@@ -159,6 +159,10 @@ The figure may be recognized through the encounter of a person who claims superi
 **S — Spiritual Openness.** The Master Liar is the opposing pole of **The Noble Heart**: a mythopoetic exploration of attention, self-deception, control, Love, and the refusal of The Mystery.
 
 **T — Transcendent Openness.** The desire to govern the other may obstruct the unforeseen possibilities of freely chosen relationship, including relationships extending beyond familiar categories of Self.
+
+## Ethical Relationships
+
+The archetype illuminates how manipulation can conceal constraints, seize another's agency, and transfer the appearance of blame to a person subjected to control. The ethical response to these patterns—rather than their defining membership—is developed in [**The Ethics of Choosing**](../../../../philosophical/ethics/the_ethics_of_choosing.md) and [**The Ethics of Allowing**](../../../../philosophical/ethics/the_ethics_of_allowing.md).
 
 ## Naming and Usage
 

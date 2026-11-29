@@ -102,7 +102,7 @@ Sometimes I have substantial freedom. Sometimes my choices are painfully narrow.
 
 Nor does responsibility require that I judge others by imagining they had the same choices I presently have. Their constraints, capacities, experiences, and available alternatives may be different and partly unknown to me.
 
-Openness invites the examination of my own choices without claiming final authority over someone else's interior life.
+My first-person participation in choosing does not grant me knowledge of another person's available choices or authority over their interior life.
 
 ## Experiential Derivation — What Arrives, What I May Choose
 
@@ -157,6 +157,10 @@ What I encountered, what I felt, what I inferred, what I chose, and what happene
 **S — Spiritual Openness.** **The Noble Heart** and **The Master Liar** dramatize opposed possibilities of chosen becoming. **Love** and **Nonimposition** may become aspirations rather than compulsory standards imposed upon another Self.
 
 **T — Transcendent Openness.** Encounter with other Selves, relationships, and **The Mystery** may transform what a Self understands or can choose without placing the unfolding itself under its command.
+
+## Ethical Relationships
+
+**Personal Responsibility** makes available agency recognizable without establishing that a person chose their unchosen conditions or is answerable for another person's coercion. Openness's adopted commitments concerning this agency are developed in [**The Ethics of Choosing**](../../../../philosophical/ethics/the_ethics_of_choosing.md) and its reciprocal relation to others in [**The Ethics of Allowing**](../../../../philosophical/ethics/the_ethics_of_allowing.md).
 
 ## Naming and Usage
 

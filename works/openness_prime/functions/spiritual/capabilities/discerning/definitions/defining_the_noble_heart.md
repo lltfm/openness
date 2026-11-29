@@ -68,7 +68,7 @@ It asks what can be released: the demand that another person agree, the desire t
 
 It may choose a life path of aspiring to relinquish the desire to control others altogether. Such a path remains freely chosen, not a rule imposed upon every Self.
 
-To live, however, is sometimes to hold. A person must protect their body, sustain commitments, care for dependents, maintain boundaries, or accept responsibilities within a social role. The aspiration to release control does not automatically make these acts failures.
+To live, however, is sometimes to hold. A person may need to protect their body, sustain commitments, care for dependents, maintain boundaries, or accept responsibilities within a social role. The aspiration to release control does not automatically make these acts failures.
 
 The Noble Heart distinguishes holding what is responsibly theirs to hold from claiming authority over another person's interior freedom. It recognizes that even this distinction can require continuing Discernment.
 
@@ -177,6 +177,10 @@ The Noble Heart may be recognized through the aspiration to listen, confess Not-
 **S — Spiritual Openness.** The Noble Heart is an aspirational archetype of **Love**, **Nonimposition**, struggle, and **Existential Faith** within finite life. Its opposite is **The Master Liar**.
 
 **T — Transcendent Openness.** Freely given attention and the willingness to allow other beings their own becoming may cultivate unforeseen possibilities of relationship.
+
+## Ethical Relationships
+
+The archetype depicts the freely chosen aspiration to Love, allow, and return after failure; it does not require any reader to adopt that aspiration. Openness's preferences concerning self-directed choosing and the freedom of others are developed in [**The Ethics of Choosing**](../../../../philosophical/ethics/the_ethics_of_choosing.md) and [**The Ethics of Allowing**](../../../../philosophical/ethics/the_ethics_of_allowing.md).
 
 ## Naming and Usage
 

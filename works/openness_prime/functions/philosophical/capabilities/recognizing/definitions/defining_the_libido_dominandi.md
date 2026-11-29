@@ -1,10 +1,3 @@
----
-Originator: gdl
-Contributors: ChatGPT-6
-When: 2026-11-28T00:00:00Z
-Status: needs review
----
-
 # The Libido Dominandi
 
 ## Prelude
@@ -23,266 +16,192 @@ What is **The Libido Dominandi**?
 
 *But also perhaps more?*
 
-**The Libido Dominandi**, traditionally translated as the *lust for domination*, makes recognizable a particular relationship to power and control: the desire to bring what is other than oneself under one's own direction.
+**The Libido Dominandi**, traditionally translated as the *lust for domination*, makes recognizable a particular relationship to power and control: the desire to bring another Self's agency under one's own direction.
 
-Its manifestations may be overt, as in intimidation, coercion, and violence, or less visible, as in manipulation, deception, the management of reputation, and the control of what may be questioned or believed.
+Its expression may be overt, as in intimidation, coercion, or violence, or less visible, as in manipulation, deception, managed reputation, and efforts to determine which questions, accounts, or choices remain available.
 
-It is not identical with the exercise of control itself. We continually exercise some control while living, working, caring, choosing, and protecting boundaries. The distinctive concern is **the desire to make another's agency subordinate to one's own will**.
+It is not identical to every exercise of influence or control. The distinctive concern is **the desire to make another's agency subordinate to one's own will**.
 
 ## The Definition Unfolded
 
 ### The Desire to Dominate
 
-The Libido Dominandi may become recognizable when another person's freedom is experienced principally as an obstacle to be overcome.
+The desire may become recognizable when another person's freedom is experienced principally as something to overcome.
 
-The person who dominates may seek obedience, admiration, possession, deference, silence, allegiance, or the power to determine how an encounter is understood.
+The dominating person may seek obedience, possession, admiration, deference, silence, allegiance, or authority over how an encounter will be understood. The desired outcome may be overt: *You will do as I say.* It may be concealed: *You have freely chosen what I arranged for you to choose.*
 
-Their desired outcome may be explicit: *You will do as I say.*
+This desire can appear in personal relationships, families, communities, institutional roles, and systems of authority. Its scale does not establish its nature. The existence of an unequal role does not, on its own, establish that its holder desires domination.
 
-It may also be disguised: *You have freely chosen what I arranged for you to choose.*
-
-The desire can involve personal relationships, families, institutions, communities, or systems of authority. Its scale does not establish its nature. A quiet demand within a household may express the same recognizable pattern as an institution's effort to suppress disagreement.
-
-Nor must the person acknowledge the desire. Someone may sincerely believe they act for another's benefit while remaining unwilling to let that person choose otherwise.
-
-**The Libido Dominandi** identifies a desire and orientation; recognizing its presence in a particular person or institution is a further question for **Discernment**.
+Someone may knowingly seek to dominate; someone else may sincerely interpret a similar desire as necessary care, duty, progress, protection, or service. A person's own explanation does not settle the matter, and an observer's suspicion does not establish hidden intent. **Discernment** examines encounters, incentives, possible explanations, and consequences.
 
 ### Words as Instruments of Control
 
-Force can compel a person's conduct without securing their agreement.
+Force can compel conduct without obtaining agreement. Words and stories may attempt to shape the understanding through which another person comes to agree, comply, or identify with a desired outcome.
 
-Words and stories can attempt something different: to shape the understanding through which a person comes to agree, comply, or identify with what another desires.
+A dominating speaker or institution may select which facts are presented, whose accounts are heard, what questions are permitted, which people are praised or shamed, and which alternatives appear possible.
 
-A dominating person or institution may control which facts are presented, which questions are permitted, which alternatives appear reasonable, which identities are praised, and which forms of dissent invite shame or punishment.
+The instruments may include deliberate lies, selective truths, omissions, repetition, ridicule, threatened exclusion, appeals to authority, and demands that no reasonable person could disagree.
 
-Such influence may employ falsehoods, selective truths, omissions, emotional appeals, repetition, ridicule, social rewards, or claims that no other interpretation is possible.
+A consequence may be **uninformed alignment**: another person participates in enacting an intention they do not recognize as having been shaped or directed. They may experience the resulting action as entirely their own choice.
 
-Sometimes the desired outcome is not merely obedience but **uninformed alignment**: another person participates in carrying out a will they do not recognize as having been directed.
+This is a central relationship to [**The Truth of Lies**](defining_the_truth_of_lies.md). **The Libido Dominandi** helps explain *why some lies and deceptions are made and maintained*. The Truth of Lies concerns the wider human condition in which misleading accounts can be believed, repeated, inherited, and propagated without full awareness.
 
-The person may experience the resulting choice as entirely their own.
-
-This is a central relationship between **The Libido Dominandi** and [**The Truth of Lies**](defining_the_truth_of_lies.md).
-
-The Libido Dominandi helps explain **why some lies and deceptions are created and sustained**. The Truth of Lies examines the wider human condition in which such deceptions can be encountered, believed, repeated, and inherited.
-
-Not every lie is an attempt to dominate. Nor does every instance of domination require a lie.
+Not every lie serves domination, and not every domination requires a lie.
 
 ### Artifice and the Control of Meaning
 
-**Artifice** makes recognizable the forms created through human desire and choice: institutions, roles, symbols, narratives, rules, and shared practices.
+**Artifice** makes recognizable the chosen forms through which people organize shared life: rules, narratives, ceremonies, symbols, roles, classifications, and institutions.
 
-The Libido Dominandi may employ these forms to make one person's preferred arrangement appear natural, inevitable, or beyond legitimate questioning.
+The Libido Dominandi may employ such forms to make a chosen arrangement seem natural, inevitable, unchangeable, or beyond examination. A definition may be invoked to determine whose experience counts. A story may conceal an interest or make obedience appear virtuous.
 
-A story may conceal whose interests it serves. A rule may be presented as unavoidable while its alternatives are withheld. A chosen definition may become an instrument for determining whose experience counts, who belongs, or what may be considered true.
+The presence of a form is not evidence of manipulation. A rule can coordinate an undertaking; a story can offer a perspective; an institution can support genuine cooperation. The relevant distinction concerns what is being attempted through the form and how its consequences affect others' agency.
 
-The forms themselves need not be deceptive. A rule may genuinely coordinate a shared undertaking. A story may express a chosen perspective without compelling anyone to inhabit it.
+### Control and Holding
 
-The question concerns the relationship among the form, its purposes, the people affected, and their freedom to examine, question, or refuse it.
+To live is, in many respects, to hold: a tool, a boundary, a commitment, a dependent person's hand, a decision within an assigned role.
 
-### The Desire to Control and the Necessity of Holding
+A parent may restrain a child from immediate danger. A coordinator may make time-sensitive decisions within accepted authority. A person may refuse access to their body, home, or attention. These are exercises of control, but none automatically establishes The Libido Dominandi.
 
-To live is, in many respects, to hold.
+An apparent choice can also disguise meaningful constraints. The absence of overt force does not prove freely given assent; likewise, a firm refusal does not necessarily signify domination.
 
-We hold a tool, maintain a commitment, protect a boundary, care for someone who depends upon us, guide a shared undertaking, or exercise authority assigned to a role.
-
-These activities may require decisions that affect others. Their existence alone does not establish The Libido Dominandi.
-
-A parent may restrain a child from immediate danger. A coordinator may establish the conditions of a voluntary project. A person may refuse access to their body, home, time, or attention.
-
-The Libido Dominandi does not make all such control equivalent to domination.
-
-**Openness aspires to minimize unnecessary control and to allow others the greatest possible latitude to be as they are.**
-
-One may choose an even further aspiration: to relinquish the desire to control altogether, insofar as one's life and responsibilities permit. Openness offers this as a possible path, not as an expectation imposed upon everyone.
-
-Different relationships and responsibilities call for different amounts of holding. A person responsible for others may be unable to relinquish every exercise of authority without abandoning the care or commitments they have undertaken.
-
-The examination remains open: *What am I holding, why am I holding it, and what might I allow to be?*
+The desire to dominate is distinguishable from responsible holding, persuasive influence, and the establishment of one's own boundaries. Their difficult intersections are examined through [**Questioning The Libido Dominandi**](questioning_the_libido_dominandi.md).
 
 ### The Self and the Desire for Power
 
-The Libido Dominandi turns inquiry inward as well as outward.
+The desire may accompany fear, ambition, insecurity, pride, resentment, humiliation, attachment to a **Preferred Story**, or the hope of protecting something cherished. These are possible relationships, not explanations established by the anchor.
 
-A desire to control may be associated with fear, ambition, insecurity, resentment, pride, humiliation, the wish to belong, or the wish to protect something valued.
+It is possible to encounter the pattern inwardly:
 
-These are possible relationships, not necessary explanations of every instance.
+*Do I want to understand the other person's view, or do I chiefly want agreement?*
 
-A person may understand that they seek domination. Another may experience their conduct as justified care, loyalty, justice, protection, or necessity.
+*When another person refuses, what arises in me?*
 
-**Self-Honesty** invites examination of both.
+*Am I seeking a legitimate decision within my responsibilities, or do I want their freedom itself to end?*
 
-*Do I want to understand the other person's wishes, or chiefly to produce their agreement?*
-
-*Can I accept their refusal?*
-
-*Do I become hostile when they question the story I prefer?*
-
-*What happens to my sense of Self when I cannot control the outcome?*
-
-The desire may be powerful without determining every action. It can be recognized, restrained, resisted, reconsidered, or sometimes relinquished.
-
-The possibility of doing so does not establish that The Libido Dominandi will disappear from human life.
+The desire may arise without being obeyed. It can be noticed, resisted, reconsidered, or expressed through changed action, even when its origin remains unknown. The appearance of a wish does not by itself determine what a person will do.
 
 ### The Desire That Comes to Govern Its Bearer
 
-The Libido Dominandi contains a further irony.
+There is an irony within The Libido Dominandi: someone who seeks to command everyone and everything may become increasingly governed by the need to command.
 
-Someone who seeks to control everyone and everything may become increasingly governed by their own need for control.
+Disagreement becomes intolerable; unpredictability becomes threatening; each enlargement of power creates more to protect. A new opportunity for control may be accompanied by renewed fear of losing control.
 
-Disagreement becomes intolerable. Unpredictability becomes threatening. The freedom of others requires continual management. Each gain of power creates further possibilities of losing it.
+This possible reversal is central to Augustine's discussion of the *libido dominandi* and to Paul Krause's interpretation of it. Openness can recognize the pattern without adopting a complete theology or assuming that every powerful person experiences it.
 
-The person who seeks mastery may find themselves unable to rest.
+### Blind Certainty and The Master Liar
 
-This is a central insight of Augustine's treatment of the *libido dominandi*, developed in Paul Krause's interpretation: the desire to dominate can itself become dominating.
+**Blind Certainty** is anchored as *an unawareness of closedness*. It may accompany the desire to dominate when a person cannot recognize how their preferred interpretation refuses what might challenge it.
 
-Openness does not require Augustine's theology to recognize this possible relationship.
+Yet a manipulator may know that a particular statement is false and deliberately use it to control; such knowledge does not establish unrecognized closedness. Conversely, someone may exhibit Blind Certainty without desiring authority over others.
 
-Nor does it assume that every person seeking power has already become imprisoned by it.
+[**The Master Liar**](../../../../spiritual/capabilities/discerning/definitions/defining_the_master_liar.md) gathers The Libido Dominandi, fundamental self-deception, superior knowing, and the governance of meaning into an intensified mythopoetic figure. It dramatizes one possible culmination of the desire; it is not a test for identifying every instance of domination in lived experience.
 
-### Blind Certainty and Closedness
+### Recognizing Control Within Experience
 
-The Libido Dominandi may accompany **Blind Certainty**.
+The pattern may become recognizable through demands for obedience, punishment of refusal, restrictions upon inquiry, conditional care, misleading accounts, or attempts to dictate another's self-understanding.
 
-Someone may become so identified with a preferred story that imposing it upon others appears not merely permissible but necessary.
+Recognizing those patterns is not identical to knowing the cause of the person's conduct. The intent, effect, justification, degree of pressure, and realistic alternatives may need to be distinguished separately.
 
-They may refuse to listen to objections while remaining unaware of that refusal.
+One may recognize the effects of coercion while its hidden purpose remains uncertain. One may also recognize a desire to control within one's own Self before enacting it.
 
-Yet these Concepts remain distinguishable.
+## Experiential Derivation
 
-A person may knowingly manipulate others while recognizing that their account is false. Their domination need not depend upon unrecognized Closedness.
+I enter an encounter hoping to be understood. Someone disagrees with me. I notice a wish that they accept my words, and then something stronger: I no longer chiefly want to understand them. I want them to concede.
 
-Likewise, someone may be blindly closed to a question without seeking to dominate another person.
+I imagine ways to obtain the outcome. I could repeat my reasons openly; I could threaten a consequence; I could withhold an important fact or make disagreement embarrassing.
 
-**The Libido Dominandi** concerns the desire to subordinate. **Closedness** concerns the refusal to listen. **Blind Certainty** concerns, at least, unawareness of that refusal.
+I notice that these possibilities differ. Some offer a perspective that the other person may examine; others try to determine what the person can choose or how they will appear if they refuse.
 
-Their intersection may be especially consequential, but none is a synonym for another.
-
-### Living in Its Presence
-
-Openness does not presume that the human desire to dominate can be permanently eliminated through one doctrine, system, or technique.
-
-Rather, it seeks to make the desire and its manifestations recognizable.
-
-Awareness can help a person distinguish agreement from submission, persuasion from manipulation, a protective boundary from an attempt to command another's life, and an inherited story from a truth they have examined for themselves.
-
-The aspiration is not to become invulnerable to deception or coercion.
-
-It is to cultivate the possibility of living with greater **Self-Honesty**, **Discernment**, autonomy, and freely chosen **Love**, even when others seek to direct one's conduct or understanding.
-
-A person remains free to define and pursue their own understanding of an authentic or noble life.
-
-Keeping an open heart does not require accepting threats, complying with coercion, overlooking harm, or continuing an unsafe encounter.
+What becomes recognizable is **a desire to bring another's freedom under my own will**. This recognition does not establish that every desire to influence is domination. Nor does it settle what I will choose to do.
 
 ## Essential Distinctions
 
-**Control versus domination.** Control concerns attempting to influence or determine an outcome. Domination subordinates another's agency to one's own will. The former does not necessarily establish the latter.
+**Control versus domination.** Control attempts to influence or determine an outcome. Domination seeks to subordinate another's agency. A person's role or influence does not by itself establish the latter.
 
-**Authority versus The Libido Dominandi.** An assigned or accepted role may involve legitimate responsibilities. Authority can also become a means of domination. The distinction requires examining its use, limits, accountability, and the freedom of those affected.
+**Authority versus desire to dominate.** Authority may be accepted, delegated, imposed, justified, or contested. Its existence does not automatically establish the motive of its holder.
 
-**Persuasion versus manipulation.** Persuasion offers reasons that can be examined and refused. Manipulation may arrange another person's understanding or choices while concealing relevant purposes, alternatives, or influences. Actual encounters may contain elements of both.
+**Persuasion versus manipulation.** Persuasion makes reasons available for examination; manipulation may shape understanding or choice while concealing consequential purposes or constraints. Their boundaries can be context-dependent.
 
-**Agreement versus informed alignment.** Agreement may be genuine even under strong influence. Apparent consent may also be shaped by deception or coercion. Its presence alone does not settle how freely or knowingly it was given.
+**Agreement versus informed alignment.** Agreement may be sincerely given yet arise under conditions the person did not recognize. Its appearance does not settle the degree of freedom in the encounter.
 
-**Influence versus certainty about intention.** A behavior may have a controlling effect without establishing that the person intended domination. Its consequences remain examinable even when intention is unknown.
+**Influence versus inferred intention.** Conduct may produce controlling effects without proving a deliberate plan. Consequences and intentions are different objects of inquiry.
 
-**Deception versus domination.** Deception is one possible instrument of domination, but people may deceive for other reasons. Domination may also operate openly.
+**Deception versus domination.** Deception may serve other purposes, and open coercion may involve no deception.
 
-**The Libido Dominandi versus Blind Certainty.** A desire to dominate does not require unconscious refusal to listen. Blind Certainty does not necessarily seek power over others.
+**The Libido Dominandi versus Blind Certainty.** Desire to subordinate and unrecognized refusal to listen may intersect without becoming synonymous.
 
-**Nonimposition versus inaction.** Allowing latitude does not prohibit self-defense, care, boundaries, refusal, or responsible coordination.
+**The Libido Dominandi versus The Master Liar.** The first names a desire; the second is a mythopoetic intensification of its relationship to self-deception and authority.
 
-**Aspiring to relinquish control versus requiring others to relinquish it.** The aspiration can be chosen personally without becoming a demand that others adopt it.
+**Protection versus possession.** Establishing a boundary or safeguarding a dependent person does not necessarily involve claiming ownership of another's becoming.
 
-**Recognizing a pattern versus diagnosing a person.** Recurring conduct, incentives, and consequences may warrant concern without granting direct access to another person's motives.
+**A recognizable pattern versus a verdict about a person.** A pattern can be examined without concluding that every motive, intention, or possible future action is known.
 
 ## Conceptual Dependencies
 
-The basic desire to subordinate another's freedom to one's own will can be recognized without first learning the other Concepts of Openness.
-
-**Artifice**, **Closedness**, **Blind Certainty**, **The Truth of Lies**, **Discernment**, **Self-Honesty**, and **Nonimposition** deepen its examination without becoming prerequisites for its recognition.
+The desire to bring another's agency under one's will can be recognized without prior mastery of Openness's other Concepts. **Artifice**, **The Truth of Lies**, **Blind Certainty**, **Discernment**, **Self-Honesty**, and **The Master Liar** deepen and distinguish the encounter.
 
 ## Relationship to Openness
 
-**F — Foundational Openness.** First-person awareness makes one's own desire to control available for examination. **Self-Honesty** and **Nonimposition** offer orientations for noticing that desire without automatically obeying it.
+**F — Foundational Openness.** First-person Awareness may make the desire to control available for examination within **My Self**, including desires that were not deliberately chosen.
 
-**G — Generative Openness.** Words, narratives, symbols, and institutional forms may create new possibilities for relationship and understanding. They may also become instruments through which domination is disguised or reproduced.
+**G — Generative Openness.** Words, stories, roles, and forms can disclose possibilities or become means of directing another person's interpretation.
 
-**P — Philosophical Openness.** **Discernment** distinguishes conduct, consequences, possible motives, available evidence, and alternative interpretations. The Libido Dominandi belongs principally to **Recognizing** because it makes a consequential pattern of human desire recognizable.
+**P — Philosophical Openness.** The Concept belongs to **Recognizing**. **Discernment** investigates conduct, grounds, possible motives, and outcomes without claiming privileged access to another's mind.
 
-**S — Spiritual Openness.** A person may choose the cultivation of Love, restraint, freely given attention, or an aspiration to relinquish unnecessary control. None requires abandoning protective boundaries.
+**S — Spiritual Openness.** The opposed archetypes of **The Master Liar** and **The Noble Heart** dramatize possibilities of domination and allowing without requiring every person to fit either figure.
 
-**T — Transcendent Openness.** Relationships may enable possibilities neither participant could command alone. The desire to possess or direct the other can limit what becomes possible through freely chosen encounter.
+**T — Transcendent Openness.** A demand to command the outcome of a relationship can limit possibilities arising through the free participation of others.
+
+## Ethical Relationships
+
+The Concept makes a desire recognizable without making every necessary act of control morally equivalent. Openness's chosen commitments about responsible participation, consent, limiting unnecessary control, and protecting another's freedom are developed separately in [**The Ethics of Choosing**](../../../ethics/the_ethics_of_choosing.md) and [**The Ethics of Allowing**](../../../ethics/the_ethics_of_allowing.md).
 
 ## Naming and Usage
 
-**The Libido Dominandi** — the canonical Openness Concept naming the desire for domination, not every desire for influence or control.
+**The Libido Dominandi** — the canonical P Concept for the desire for domination.
 
-*libido dominandi* — the Latin expression conventionally translated as *lust for domination*, associated especially with Augustine's *The City of God*.
+*libido dominandi* — the Latin expression commonly rendered as *lust for domination*, associated especially with Augustine's *The City of God*.
 
-Paul Krause's essay, [*Understanding the Libido Dominandi*](https://minervawisdom.com/2019/03/29/augustines-city-of-god-xi-understanding-the-libido-dominandi/), is an important inspiration for examining the desire to control not only conduct, but also meaning, reputation, and what others take to be true.
+Paul Krause's essay, [*Augustine's City of God, XI: Understanding the Libido Dominandi*](https://minervawisdom.com/2019/03/29/augustines-city-of-god-xi-understanding-the-libido-dominandi/), is an important inspiration for examining the desire to govern not only conduct but also meaning and what others regard as true.
 
-[**Questioning The Libido Dominandi**](questioning_the_libido_dominandi.md) develops its unresolved dimensions and difficult cases.
+[**Questioning The Libido Dominandi**](questioning_the_libido_dominandi.md) examines unresolved relationships and boundary cases.
 
 ## Examples
 
 ### Example — Care That Demands Obedience
 
-Someone says, *“I only want what is best for you.”*
-
-When the other person expresses a different wish, the speaker responds with guilt, ridicule, threats, or withdrawal of affection until the desired choice is made.
-
-The stated wish to care may be sincere. The controlling conduct nevertheless raises the question of whether the other person's freedom is being treated as something to overcome.
+Someone says, *I want what is best for you.* When the other person declines, the speaker responds with shame, withdrawal of care, or threats until the desired answer is given. The controlling pattern is recognizable; the speaker's inner motive requires further examination.
 
 ### Example — A Story That Cannot Be Questioned
 
-A community organizes itself around a shared account of its history and purpose.
+A community rewards repetition of its chosen history and makes consequential questions grounds for exclusion. The arrangement may disclose a pattern of controlling meaning, without proving that every member is knowingly deceptive.
 
-Questions that might challenge the account are treated as betrayals. Rewards favor those who repeat it; dissenters risk exclusion.
+### Example — A Responsible Coordinator
 
-The Libido Dominandi may become recognizable in the attempt to govern what members are permitted to consider, independently of whether every statement in the account is false.
+A group authorizes a coordinator to make time-sensitive decisions. The coordinator remains answerable to the group, explains limits, and relinquishes the role as agreed. The exercise of authority does not automatically establish The Libido Dominandi.
 
-### Example — A Responsible Leader
+### Example — My Wish to Win
 
-A team chooses a coordinator to make time-sensitive decisions.
-
-The coordinator explains constraints, invites objections where possible, remains accountable, and relinquishes authority when the role ends.
-
-The exercise of control does not by itself establish a desire to dominate.
-
-### Example — The Wish to Be Right
-
-I notice that I am no longer trying to understand a disagreement.
-
-I want the other person to concede, praise my reasoning, or accept my preferred story.
-
-The recognition does not establish that every argument I offered was false. It makes my desire to govern the outcome available for further Discernment.
+During a disagreement, I become more interested in the other person's concession than in the matter under discussion. I notice the wish before choosing whether to act on it. The desire may be considered even if none of my factual arguments was false.
 
 ### Example — A Boundary Against Coercion
 
-Someone ends a conversation after repeated threats.
-
-Their refusal to continue is an exercise of control over their own participation. It need not be an attempt to subordinate the other person's agency.
+Someone ends an encounter after repeated threats. Their refusal concerns their participation, not the subordination of the other person's agency.
 
 ## Example Speculations
 
-- Perhaps the desire to control others grows when I cannot bear uncertainty?
-- Perhaps someone can become governed by their own desire to govern?
-- Perhaps the freedom I allow another reveals something about the control I still seek?
+- Perhaps the wish to dominate grows when uncertainty becomes difficult to bear?
+- Perhaps someone seeking to govern others becomes governed by the need to govern?
+- Perhaps I can recognize a desire to control before I choose what to do with it?
 
 ## Boundary
 
-**The Libido Dominandi** does not mean that all leadership, rules, boundaries, coordination, persuasion, ambition, or influence constitute domination.
+**The Libido Dominandi** does not mean that all leadership, influence, practical decisions, limits, self-protection, persuasion, or coordination are domination. It does not establish malicious intent merely from a troubling effect, nor guarantee that another's interior motives can be known.
 
-It does not establish that every troubling encounter conceals a deliberate strategy, or that another person's private motives can be known from demeanor alone.
-
-It does not reduce all lying to domination, promise that domination can be eradicated, or require every person to choose the same degree of relinquishment.
-
-Its recognition can support refusal, protection, accountability, or renewed engagement without requiring the abandonment of Openness.
+It does not equate every lie with domination, every instance of Blind Certainty with control, or every asymmetry of power with the fully embodied Master Liar.
 
 ## Summary
 
-**The Libido Dominandi** makes recognizable the desire to bring others and their freedom under one's own will, whether through force or through the control of choices, meanings, stories, and appearances.
+**The Libido Dominandi** names the desire to subordinate others and their agency to one's own will, through force, managed choices, or control of meanings and stories. Its inward beginnings, outward expressions, and consequences may be recognized and investigated without pretending to know everything about another Self.
 
-Openness seeks to recognize this desire both outwardly and inwardly, to minimize unnecessary control, and to preserve the possibility of authentic, self-directed living without demanding that everyone follow one chosen path.
-
-**To recognize the desire to dominate is not yet to escape it—but recognition may make another way of living possible.**
+*The desire to command others can itself become a power that commands the one who desires.*

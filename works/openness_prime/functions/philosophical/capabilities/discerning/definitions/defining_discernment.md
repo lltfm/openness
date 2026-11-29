@@ -1,10 +1,3 @@
----
-Originator: gdl
-Contributors: ChatGPT-6, gdl
-When: 2026-11-26T00:00:00Z
-Status: needs review
----
-
 # Discernment
 
 ## Prelude
@@ -25,7 +18,29 @@ What is **Discernment**?
 
 **Discernment** makes it possible to continue exploring what is encountered without requiring a completed explanation, a final epistemic verdict, or an immediate decision. It includes thinking and reasoning, feeling and intuition, and the examination of grounds and consequences; it does not require that these always agree or become fully conscious. It belongs primarily to **P — Philosophical Openness** while serving every Function.
 
-### Examples
+#### Examples
+
+### Example — Warmth in a Strange Dark Room (thresholds, gradation, and mystery)
+
+*In the darkness of a strange room, I feel a radiant warmth. I do not yet see the source.*
+
+*I listen to what is felt, and question what I imagine. I welcome what my mind reveals, and what my heart whispers, knowing each may also mislead.*
+
+*I walk toward where the source might be, following the direction in which the warmth grows stronger.*
+
+*Where the heat is merely warm, I recognize a bright line of present caution. Within what I can presently sense, I may move without being burned by this warmth.*
+
+*But where the warmth becomes hot, I must be cautious and not pretend I see.*
+
+*As I walk away from the greatest warmth, I reach a point where I barely feel it. A little farther, I detect none. Here is another bright line: the edge of what I can presently notice, not proof that no heat exists beyond it.*
+
+*Between these two lines the warmth changes by degrees: faint, mild, warm, hotter. I may describe this gradation without pretending that every intermediate intensity has a sharply drawn name.*
+
+*As I walk across the room, I remember what I have encountered. I remain willing to discover what I have misunderstood.*
+
+*If the heat changes, I will stop and sense again. If the light returns, I can see directly the source of this heat.*
+
+The first bright line is a **threshold of caution**; the second is a **threshold of notice**. Neither requires complete understanding of the source. Between them lies a **gradation of experienced warmth**, which can be described with more or less precision. A **gray area** may remain where a threshold is difficult to detect or its meaning unclear. The example illustrates a situated discernment, not a validated method for locating heat sources or guaranteeing safety in an unknown room.
 
 | Example | Synopsis |
 |---|---|
@@ -68,7 +83,7 @@ A discernment may reach **The Mystery**: further understanding is not presently 
 
 Discernment has a history. We can curate observations, prior distinctions, examples, counterexamples, bright lines, gray areas, and questions that remain unresolved. A previous discernment may be revised because new evidence appears, the situation changes, an unrecognized influence becomes apparent, the perspective changes, or an earlier conceptual form no longer fits its use. Revising a discernment is not automatically evidence that its earlier, situated usefulness was illusory.
 
-### Grounds, Interpretations, and Responsible Responses
+### Grounds, Interpretations, and Possible Responses
 
 Discernment distinguishes what is experienced from what is inferred, what is conceivable from what is credible, what is meaningful from what is established, and what is worth exploring from what is worth doing. Regarding a claim, it may examine the claim's meanings, relevant observations and reasons, alternative explanations, and degrees of justification. Regarding a possible action, it may also consider values, risks, responsibilities, timing, affected people, and consequences. Strong evidence about what *is* does not alone settle what *ought* to be done.
 
@@ -102,11 +117,11 @@ Through **Perspective-Taking** and **The Lens of Openness**, changing standpoint
 
 **Discernment versus judging.** Discernment can develop without a verdict, assessment, or practical decision. Ordinary *judging* may mean provisional evaluation, a final epistemic verdict, or deciding how to act. Within Openness, discernment continues under the standing **Suspending Judgment**; practical decisions remain possible when needed.
 
-**Default suspension versus failure to act.** Suspending epistemic judgment is the standing posture, even with strong evidence. Refusing a **necessary practical decision**, however, can carry risks and consequences. Responsible action may proceed with a strong preference and permanent uncertainty.
+**Suspension versus practical action.** Suspending epistemic judgment is the standing posture, even with strong evidence. A practical action may still be chosen with strong confidence and unresolved uncertainty; the ethics of when and how to act are examined separately.
 
 **Confidence versus certainty beyond justification.** Evidence may warrant strong, practical, even durable confidence without establishing that every aspect of a subject is understood. **Blind Certainty** can conceal unrecognized **Closedness** and further dimensions of interpretive captivity, but acknowledging possible limits does not erase justified understanding.
 
-**Discernment versus moral infallibility.** Exploring consequences, responsibilities, feelings, and values does not provide an automatic universal moral formula or privileged access to another person's inner life. Preferences and practical decisions remain accountable to grounds, context, and possible correction.
+**Discernment versus moral infallibility.** Exploring consequences, responsibilities, feelings, and values does not provide an automatic universal moral formula or privileged access to another person's inner life. The choice of a response raises further ethical questions.
 
 **Boundaries versus closedness.** Setting limits, declining an inquiry, ending an encounter, or defending against harm need not reject Openness. **Discernment** considers when continued exposure is unnecessary or unsafe and when returning to inquiry may be appropriate.
 
@@ -142,6 +157,10 @@ No independently established Openness Concept is required to recognize the basic
 
 **T — Transcendent Openness.** Encounters with other people, unfamiliar possibilities, or **That Which Is Larger** may reveal that a familiar interpretation is incomplete. **Discernment** explores what becomes recognizable without presuming a supernatural source, an exclusively ordinary explanation, or any guarantee of transcendence.
 
+## Ethical Relationships
+
+**Discernment** can make options, consequences, meanings, boundaries, and uncertainty recognizable without deciding by definition what anyone must do. How a Self undertakes its available choices is explored in [**The Ethics of Choosing**](../../../ethics/the_ethics_of_choosing.md); how it relates to the freedom of others is explored in [**The Ethics of Allowing**](../../../ethics/the_ethics_of_allowing.md). [**Questioning Discernment**](questioning_discernment.md) curates the limits of the Concept and further possibilities.
+
 ## Naming and Usage
 
 **Discernment** — canonical P Concept for the continuing, self-honest, whole-Self engagement with what is encountered as it unfolds, through which distinctions and provisional understandings develop and remain revisable during **Suspending Judgment**. Its **Fiat Anchor** admits **Anchored Ambiguity**; its minimum does not require success, conscious articulation, or a final answer.
@@ -158,29 +177,9 @@ No independently established Openness Concept is required to recognize the basic
 
 **“Discernment”** — quotation marks indicate discussion of the term rather than use of the Concept.
 
-#### Examples
+[**Questioning Discernment**](questioning_discernment.md) explores its unresolved limits and relationships.
 
-### Example — Warmth in a Strange Dark Room (thresholds, gradation, and mystery)
-
-*In the darkness of a strange room, I feel a radiant warmth. I do not yet see the source.*
-
-*I listen to what is felt, and question what I imagine. I welcome what my mind reveals, and what my heart whispers, knowing each may also mislead.*
-
-*I walk toward where the source might be, following the direction in which the warmth grows stronger.*
-
-*Where the heat is merely warm, I recognize a bright line of present caution. Within what I can presently sense, I may move without being burned by this warmth.*
-
-*But where the warmth becomes hot, I must be cautious and not pretend I see.*
-
-*As I walk away from the greatest warmth, I reach a point where I barely feel it. A little farther, I detect none. Here is another bright line: the edge of what I can presently notice, not proof that no heat exists beyond it.*
-
-*Between these two lines the warmth changes by degrees: faint, mild, warm, hotter. I may describe this gradation without pretending that every intermediate intensity has a sharply drawn name.*
-
-*As I walk across the room, I remember what I have encountered. I remain willing to discover what I have misunderstood.*
-
-*If the heat changes, I will stop and sense again. If the light returns, I can see directly the source of this heat.*
-
-The first bright line is a **threshold of caution**; the second is a **threshold of notice**. Neither requires complete understanding of the source. Between them lies a **gradation of experienced warmth**, which can be described with more or less precision. A **gray area** may remain where a threshold is difficult to detect or its meaning unclear. The example illustrates a situated discernment, not a validated method for locating heat sources or guaranteeing safety in an unknown room.
+## Examples
 
 ### Example — A Friend's Silence (experience and interpretation)
 

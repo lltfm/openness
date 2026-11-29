@@ -1,10 +1,3 @@
----
-Originator: gdl
-Contributors: ChatGPT-6
-When: 2026-11-25T00:00:00Z
-Status: needs review
----
-
 # Blind Certainty
 
 ## Prelude
@@ -23,9 +16,9 @@ What is **Blind Certainty**?
 
 ### Example Speculations
 
-- Perhaps **Blind Certainty** is sustained by learned habits of attention, bodily threat responses, or social rewards that narrow what becomes recognizable before the narrowing itself is noticed?
-- Or perhaps **Blind Certainty** can develop when a **Preferred Story** becomes so closely identified with **The Self** that questioning the story is experienced as a threat to one's very identity?
-- Or perhaps **Blind Certainty** may sometimes be understood as a form of spiritual captivity, in which a soul becomes so attached to a cherished account of reality that it no longer notices what might lie beyond that account?
+- Perhaps I can be closed to something without knowing it?
+- Perhaps a cherished story can make its limits difficult to notice?
+- Perhaps listening can appear open while something remains unheard?
 
 ### Blind Certainty and Blind Closedness
 
@@ -57,18 +50,9 @@ The anchor does not turn every limit of attention into a refusal to listen. Fini
 
 The significance may be especially consequential when unrecognized closedness joins a desire to control. Words may be used to secure allegiance, dismiss dissent, or justify coercion while the speaker remains unaware of what has been excluded. Yet **Blind Certainty** does not by itself establish malicious intention, deception, or the cause of every harmful act. It may appear in a single person, in recurring social practices, or in institutional methods of receiving and dismissing criticism. Collective application concerns observable patterns of exclusion and correction, not proof of a single collective **Awareness**.
 
-### Further dimensions and possible indicators
+### Wider Possibilities
 
-The Epitome *Noticing a Blind Certainty* and David Foster Wallace's account of an interpretive imprisonment suggest a deeper well of inquiry. **Blind Closedness** is the minimal identifiable beginning; the following dimensions help Openness explore what may be happening before that beginning is clearly discernible:
-
-- **Interpretive captivity.** An interpretation or Preferred Story is no longer recognizable to its holder as an interpretation, and what might challenge it is interpreted away before it can matter.
-- **Identification with certainty.** Reconsidering a conclusion may be experienced as a threat to one's identity, status, belonging, or self-worth.
-- **Epistemic overconfidence and arrogant self-assurance.** Absolute-sounding conviction, smugness, contempt, haughtiness, or the dismissal of other minds may indicate a difficult relationship with uncertainty and self-correction.
-- **Apparent listening.** A person may hear, repeat, question, or discuss another's words while perhaps excluding their significance in advance. The appearance may be deliberate, habitual, defensive, or simply unrecognized; the reason remains a separate inquiry.
-- **Defensive entrenchment.** Challenges may repeatedly produce justification, ridicule, hostility, or increased certainty rather than an examination of the challenged interpretation.
-- **Inward blindness.** A person may habitually turn away from unwelcome feelings, memories, vulnerabilities, bodily responses, or aspects of their own story without recognizing the refusal.
-
-These are **possible dimensions and signs**, not a checklist of sufficient conditions. They also do not collapse all arrogance, confidence, distress, disagreement, or difficult communication into Blind Certainty. Their meaning depends on the particular encounter and its further examination.
+Unrecognized refusal may accompany attachment to a **Preferred Story**, confident self-regard, habitual defensive responses, or an appearance of listening. None of these signs alone establishes **Blind Certainty**, and their relationship remains open in [**Questioning Blind Certainty**](questioning_blind_certainty.md).
 
 ### The difficulty of discerning listening
 
@@ -76,17 +60,13 @@ These are **possible dimensions and signs**, not a checklist of sufficient condi
 
 A listener may sincerely consider an objection and still retain a strongly supported view. Another may repeatedly substitute their preferred version of the objection for what was actually said. Yet another may experience an unwanted feeling without allowing themselves to acknowledge what it suggests. The meaning of these patterns may emerge only across repeated encounters, and even then can remain uncertain. **Blind Certainty invites inquiry before it permits confident attribution.**
 
-### The present limits of Openness's understanding
+### Further Questioning
 
-**Openness does not yet fully understand the depths of Blind Certainty or how best to recognize and respond to it.** The concept itself requires that limitation to remain visible. How does a person recognize an unnoticed inner refusal? When is apparent listening a strategic performance, an automatic habit, an inability, or genuine consideration? What is the relationship between arrogant certainty and unrecognized Closedness? What approaches invite another's recognition without producing further defensive entrenchment or covertly directing agreement?
+How far can **Blind Certainty** extend beyond its minimal anchor? How might one recognize an unnoticed inward refusal or distinguish apparent listening from genuine receptivity? [**Questioning Blind Certainty**](questioning_blind_certainty.md) examines these and other possibilities.
 
-These are **live questions**, not findings silently built into this Foundational Definition. Openness may curate observations, alternative interpretations, counterexamples, and possible methods in a companion **[Inquiry into Blind Certainty](../inquiries/questioning_blind_certainty.md)**. That inquiry can develop independently of the stable anchor; future changes to the definition require deliberate review rather than accumulation of speculation as if it were settled meaning.
+## Ethical Relationships
 
-## Ethical Questions and the Separate Ethics
-
-**Blind Certainty** begins with **unawareness of a refusal to listen** and permits inquiry into further dimensions; it does not by itself settle a person's moral worth, duty to agree, or required response after recognition. Discovering a blind spot can make a new choice possible; the definition does not command apology, renewed participation, a particular degree of openness, or the immediate abandonment of a protective boundary.
-
-Unnoticed refusal may accompany coercive speech, the suppression of others' inquiry, or a claimed commitment to openness itself. An agreed **[Openness Container](../../relating/definitions/defining_openness_container.md)** can offer willing people a recognizable setting for difficult inquiry without assuming that everyone must participate. **[The Ethics of Closedness](../../../ethics/the_ethics_of_closedness.md)** separately sets out Openness's preferred commitments concerning freedom of speech, consent, social suppression, possible harm, and solidarity. Those commitments can be examined or rejected without changing what **Blind Certainty** means.
+Recognizing **Blind Certainty** does not itself determine blame, required agreement, or a person's duty to continue an encounter. The relationship among noticing, choosing a response, and allowing others their freedom is developed in [**The Ethics of Choosing**](../../../ethics/the_ethics_of_choosing.md), [**The Ethics of Allowing**](../../../ethics/the_ethics_of_allowing.md), and [**The Ethics of Closedness**](../../../ethics/the_ethics_of_closedness.md).
 
 ## Experiential Derivation
 
@@ -150,9 +130,9 @@ These movements illustrate a possible encounter with **Blind Certainty** and its
 
 ## Naming and Usage
 
-**Blind Certainty** — the canonical name, anchored at least in *an unawareness of closedness*, with wider dimensions available for inquiry. Do not use it as an automatic diagnosis of overconfidence or arrogance. **Blind Closedness** names the minimum rather than a full synonym. The name's lineage and the distinction are explained in **The Name, Its Lineage, and Its Minimal Dimension**, immediately before the Summary.
+**Blind Certainty** — the canonical name, anchored at least in *an unawareness of closedness*. The name does not automatically diagnose overconfidence or arrogance. **Blind Closedness** names its minimum, not the entire unfolding Concept. Its wider associations are explored in [**Questioning Blind Certainty**](questioning_blind_certainty.md).
 
-**Closedness** — the distinct P concept anchored as *the refusal to listen*. Use it when the refusal is recognized, when its recognition is uncertain, or when the focus is on the refusal itself rather than unawareness. Its definition also develops the personal and social contexts of listening. Distinguish refusal from ordinary limitations of capacity and finite attention.
+**Closedness** — the distinct P Concept anchored as *the refusal to listen*. It identifies the refusal itself, whether or not its recognition has been established; refusal remains distinguishable from limits of capacity and finite attention.
 
 *Certainty* — an ordinary-language word for regarding something as settled. It remains useful in prose and in the Epitome *Questioning Certainty*, while no separate P definition is maintained. Treating something as settled may coexist with **Blind Certainty**, but it is neither a prerequisite nor sufficient evidence of that condition.
 
@@ -224,52 +204,15 @@ If the person does not recognize that this appeal to identity has foreclosed the
 
 Recognition of the closedness interrupts that particular blindness. It does not guarantee a change in the closedness, eliminate other unnoticed limitations, settle the truth of a preferred interpretation, or remove the responsibilities arising from action. The recognition may occur unexpectedly as well as through deliberate cultivation of attention.
 
-Attributing **Blind Certainty** to another person or community requires care. Disagreement, silence, boundaries, and the inability to inspect another's inward experience provide insufficient grounds by themselves. Institutional applications must distinguish operative practices from claims about collective **Awareness**.
+Attributions of **Blind Certainty** to others remain inferential: disagreement, silence, boundaries, and the inability to inspect another's inward experience are insufficient grounds by themselves. Institutional applications concern operative practices rather than proof of a collective **Awareness**.
 
 The concept does not establish that **Blind Certainty** causes every harmful act or lies at the root of all evil. Such wider claims may be explored through Epitomes, **Saltem Hoc**, and other inquiries, but they remain further possibilities rather than consequences guaranteed by the minimal anchor.
 
 **Blind Certainty** invites questions such as: What has become closed? In what respect is the closedness unnoticed? What did a preferred story exclude before its exclusions became visible? What might recognition change without requiring a change of belief? When is a boundary justified? How might a person or institution notice closedness without compelling another to agree?
 
-## The Name, Its Lineage, and Its Minimal Dimension
+## Further Inquiry
 
-### The recognizable encounter behind the name
-
-The expression **Blind Certainty** emerged within Openness from a familiar encounter: someone appears extraordinarily sure of being right—perhaps overconfident, self-assured, smug, arrogant, haughty, contemptuous, or full of hubris—and appears unwilling to hear what another person is saying. Their demeanor may communicate that dissent is unwelcome, that their interpretation is beyond question, or that others ought to conform to it. In the most troubling cases, the person moves beyond expressing confidence to trying to compel others to accept the preferred story.
-
-This familiar experience gives **Blind Certainty** its immediate rhetorical force. It names the disturbing impression that someone is so possessed by their interpretation that listening has ceased without their noticing. But this ordinary portrait gathers several **separable** features: felt confidence, outward demeanor, refusal to listen, unawareness of the refusal, and sometimes a wish to dominate. **Only unawareness of closedness belongs to the minimum anchor.** The other features can coincide with it and make it vividly recognizable; none is required by its Foundational Definition.
-
-### David Foster Wallace and the imprisonment of interpretation
-
-David Foster Wallace's Alaskan blizzard parable, recounted in *This Is Water*, is an important **inspiration for Openness's use of the term**, rather than evidence that Wallace originated every aspect of its present technical definition. In the story, an atheist prays for help while lost in a blizzard and is later guided to safety by passing people. He treats their arrival as an entirely ordinary rescue, while a religious interlocutor sees the same experience as compatible with answered prayer.
-
-The atheist's dismissive response is the pointed illustration: in that moment he appears unable or unwilling to entertain the religious interpretation as a possibility, even though something unexpected happened after his prayer. **The arrival of rescuers is evidence that help arrived; by itself it neither proves divine intervention nor proves that divine intervention was absent.** The interpretive question remains distinct from the shared event. Wallace also recognizes that religious dogmatism can exhibit the same blindness; the example is not a verdict against atheism or in favor of religious belief.
-
-The enduring image is of a person enclosed within a way of constructing meaning while failing to notice the enclosure. This aligns with Openness's revised anchor. The danger is not simply being very certain, nor necessarily believing something false. It is **the unrecognized closure that prevents a possibility from being heard or considered in the first place**. The ordinary example is especially salient because smugness and certainty can make that refusal conspicuous; the anchor also recognizes cases with none of those outward signs.
-
-### The Epitomes and their wider possibilities
-
-The Epitome *Noticing a Blind Certainty* begins with the conspicuous behavioral sign: **“A Blind Certainty doesn't listen.”** It then develops images of refusing questions, ignoring counterevidence, merging with a choice, hardening the heart, and forgetting the sky. These images portray a recognizable, often socially painful manifestation of the concept. They do not require that every instance have **no doubts**, exhibit every behavior in the Epitome, or carry an arrogant outward attitude. The Epitome's further unfolding is deliberately richer than the minimum anchor.
-
-*Questioning Certainty* develops a more dangerous possibility: **Blind Certainty** joined with the **Libido Dominandi**, a desire to dominate, can make a preferred story a purported warrant to ridicule, manipulate, coerce, or silence others. This is a serious possibility, not a condition necessary to identify Blind Certainty. Its claim about the root of all evil can be engaged as an Epitome's provocative contemplation rather than asserted as an established implication of the anchor.
-
-### Why Blind Closedness is the minimum rather than a synonym
-
-**Blind Certainty** remains the canonical name because it recalls the familiar encounter with a person who seems imprisoned within their own certainty and may not recognize the enclosure. Its evocative force also preserves the Epitomes' language and the inspiration drawn from Wallace's account. **Blind Closedness** names one specific, foundational dimension of that inquiry: a refusal to listen that goes unrecognized. The two expressions are **not fully synonymous**.
-
-The minimum does not limit the scope of further inquiry to an immediately observable refusal. In many cases, listening is not easily assessed. A person can hear, repeat, and discuss an alternative while remaining unaware of the interpretation that prevents it from mattering. Smugness, overconfidence, contempt, or defensiveness may be meaningful signs even before the relevant refusal—if any—becomes recognizable. Their meaning is available for inquiry, not already settled by the signs.
-
-### Why appearances and behavior both deserve attention
-
-Refusals of listening can take many forms: dismissing relevant words before considering them, redirecting a question, excluding counterevidence in advance, or turning away from an unwelcome inward experience. These behaviors may be deliberate, habitual, automatic, defensive, or initially outside conscious notice. But **the appearance of listening may coexist with such a refusal**; the relevant distinction may only emerge through repeated encounters, and sometimes remains unresolved.
-
-A person's manner may offer other recognizable beginnings for inquiry. Arrogance, contempt, and insistent self-certainty can matter before we know what they imply about unrecognized Closedness. Conversely, someone may genuinely consider an objection while retaining a strongly justified conclusion or expressing themselves poorly. **Discernment** therefore examines observable conduct, felt interpersonal experience, possible interpretations, and the limits of attributing another person's inward state.
-
-Two contrasting cases show why neither demeanor nor a single conversational performance can settle the issue:
-
-- **The overconfident listener.** A person is boastful and perhaps unjustifiably confident, yet genuinely considers a criticism. Their demeanor is relevant to a wider examination, but does not establish Blind Closedness. Listening here does not establish full openness in every other respect.
-- **The unassuming nonlistener.** A person appears modest, perhaps sincerely identifies with Openness, and automatically excludes a relevant criticism without noticing. Their demeanor conceals rather than disproves the minimum dimension of Blind Certainty.
-
-**Openness's current understanding of this territory is incomplete.** Questions about hidden refusal, self-protective patterns, apparent listening, and the possible cultivation of receptivity belong to the accompanying **[Inquiry into Blind Certainty](../inquiries/questioning_blind_certainty.md)** until further conclusions warrant deliberate revision of this definition.
+The familiar image of a person imprisoned within a preferred interpretation illuminates the name **Blind Certainty**, while **Blind Closedness** names only its minimal, recognizable dimension. The relationship of this imagery to overconfidence, identity, and apparent listening is considered in [**Questioning Blind Certainty**](questioning_blind_certainty.md).
 
 ## Summary
 

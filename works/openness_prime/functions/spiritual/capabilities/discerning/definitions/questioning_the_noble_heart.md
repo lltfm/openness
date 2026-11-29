@@ -113,6 +113,10 @@ A person quietly makes room for others, cares for dependents, and admits mistake
 
 When the aspiration becomes difficult, what am I actually experiencing? What am I telling myself I should feel? What am I free to express, refuse, or postpone? What can I learn from the difference between how I wished to respond and how I did respond?
 
+## Ethical Commitments for Separate Examination
+
+The choices and responses explored here need not be settled by the Concept's defining anchor. [**The Ethics of Choosing**](../../../../philosophical/ethics/the_ethics_of_choosing.md) and [**The Ethics of Allowing**](../../../../philosophical/ethics/the_ethics_of_allowing.md) articulate Openness's separately adopted preferences, including responsible boundaries, coercion, available agency, and Nonimposition. Readers remain free to examine or reject those commitments.
+
 ## Continuing Question
 
 **When I discover that I am not yet the person I aspire to be, can I remain open to the Self I actually encounter and begin again?**

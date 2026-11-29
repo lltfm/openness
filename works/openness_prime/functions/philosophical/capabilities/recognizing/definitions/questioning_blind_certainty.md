@@ -1,17 +1,10 @@
----
-Originator: gdl
-Contributors: ChatGPT-6
-When: 2026-11-25T00:00:00Z
-Status: needs review
----
+# Questioning Blind Certainty
 
-# Inquiry into Blind Certainty
+## Opening Question
 
-## Purpose and Status
+**How might I recognize a refusal to listen that is invisible to the very Self performing it?** A central difficulty is the possibility of being unaware of the limitations through which one encounters oneself and the world. Openness therefore begins here by curating questions, possible explanations, counterexamples, and ways of looking closer, rather than declaring that it has already solved this difficulty.
 
-**Openness acknowledges that Blind Certainty is a deepening well of inquiry it does not yet fully understand.** A central difficulty is the possibility of being unaware of the limitations through which one encounters oneself and the world. Openness therefore begins here by curating questions, possible explanations, counterexamples, and ways of looking closer, rather than declaring that it has already solved this difficulty.
-
-This is a **provisional Inquiry document**, not a new **Fiat Anchor**, an authoritative psychological theory, a diagnosis, an Ethics, or an accepted **Generative Method**. It explores possibilities that may eventually deepen the [**Blind Certainty**](../definitions/defining_blind_certainty.md) and [**Closedness**](../definitions/defining_closedness.md) definitions. No entry in this Inquiry silently changes those anchors or the commitments in [**The Ethics of Closedness**](../../../ethics/the_ethics_of_closedness.md).
+This **Questioning** explores possible dimensions and limits of [**Blind Certainty**](defining_blind_certainty.md), including its relationship to [**Closedness**](defining_closedness.md). Its hypotheses and questions do not themselves change either Foundational Definition.
 
 The present minimum is straightforward yet difficult to apply:
 
@@ -118,21 +111,25 @@ Recall a concrete moment when you felt certain that another person misunderstood
 
 An unexpected discovery, continued disagreement, uncertainty, and no special discovery are all possible outcomes. The exercise does not certify the presence or absence of Blind Certainty.
 
-## 9. Curation and Promotion into Canonical Work
+## 9. Further Encounters
 
-This Inquiry can grow through distinct entries rather than having its unanswered questions quietly converted into claims. A future contribution should aim to record:
+What new experiences, alternative interpretations, counterexamples, or changes over time could expose limits in the present anchor or in a proposed further dimension? When would a newly encountered pattern be an instance of Blind Certainty, a related phenomenon, or a reason to reconsider the existing Concept?
 
-- **Question or possibility** — what is being explored?
-- **Experiential beginning** — what recognizable first-person encounter, behavior, or account prompted it?
-- **Perspective and source** — whose experience, report, interpretation, or evidence is represented?
-- **Competing possibilities** — which alternative explanations deserve consideration?
-- **Counterexample or limitation** — what might challenge the interpretation?
-- **Possible fruit** — what inquiry, practice, or new distinction might this make available?
-- **Current disposition** — open question, promising possibility, contested interpretation, ready for review, or declined proposal.
+## Naming and Further Dimensions
 
-These are editorial aids, not a mandatory Method. **Historica** can preserve the history of specific discussions and changes; this Inquiry is instead a living, reader-facing map of present uncertainties. The **Definition** remains the place for deliberately stewarded conceptual meaning; **The Ethics of Closedness** remains the place for explicitly chosen ethical commitments; independent **Methods** may eventually grow from proposals investigated here.
+The familiar image of someone imprisoned within their own interpretation—associated with David Foster Wallace's blizzard parable in *This Is Water*—helps explain why **Blind Certainty** has an evocative name even though its minimum is *an unawareness of closedness*. The Openness Epitomes *Noticing a Blind Certainty* and *Questioning Certainty* invite additional investigation of arrogance, interpretation, affiliation, and the desire to dominate.
 
-A question may remain open indefinitely. Promotion to a definition, an Ethics, or a Method should be deliberate, reviewed, and traceable, never implied merely by how often a speculation has been repeated.
+- Can someone be visibly arrogant yet genuinely receptive in the relevant respect?
+- Might an outwardly modest person remain unaware of an inward refusal?
+- When does a Preferred Story become so constitutive of an identity that alternatives cannot be heard?
+- How should an observer distinguish repeated behavioral exclusion from unknowable inward motives?
+- Which parts of the imprisoned-person metaphor illuminate the phenomenon, and which risk imposing a story upon someone else?
+
+These are questions about the figure and its possible dimensions, not added requirements for the anchor.
+
+## Ethical Questions for Separate Examination
+
+How should a person respond when a refusal is suspected, recognized, or repeated? When is disengagement preferable to renewed discussion? Can an attempt to reveal another's blindness become coercion? The adopted commitments relevant to these questions are set out in [**The Ethics of Choosing**](../../../ethics/the_ethics_of_choosing.md), [**The Ethics of Allowing**](../../../ethics/the_ethics_of_allowing.md), and [**The Ethics of Closedness**](../../../ethics/the_ethics_of_closedness.md).
 
 ## Open Horizon
 
