@@ -70,6 +70,15 @@
 - How can a person retain compassion for someone who behaves deceptively without excusing the behavior?
 - What is the relationship between recognizing an institutional pattern and inferring a single collective intention?
 
+## Learning After Broken Trust
+
+- How does recognizing a deception change what can be discerned in later encounters?
+- Does a recognized betrayal make its exact repetition less likely, and what might prevent that learning from being usable?
+- Is the irreversibility of recognition the same as an irreversible loss of every possible form of trust?
+- When does hindsight disclose a genuinely overlooked warning, and when does it manufacture a warning that was not knowable at the time?
+- Can sincere teaching or voluntary practice cultivate the same Discernment without an imposed betrayal?
+- How do severe consequences affect the ability to remember, examine, or reconsider an encounter?
+
 ## Encounters Worth Curating
 
 ### The capable manipulator

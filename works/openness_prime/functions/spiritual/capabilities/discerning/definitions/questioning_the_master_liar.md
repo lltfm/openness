@@ -1,10 +1,3 @@
----
-Originator: gdl
-Contributors: ChatGPT-6
-When: 2026-11-29T00:00:00Z
-Status: needs review
----
-
 # Questioning The Master Liar
 
 ## Opening Question
@@ -31,6 +24,12 @@ Status: needs review
 - What distinguishes developing another person's Discernment from making their freedom dependent on the teacher?
 - Can real insight coexist with a coercive method of teaching, and how should the two be distinguished?
 - When might the listener refuse the teacher's demand without discarding everything that was learned?
+
+- When the deceiver names the experience an *initiation*, does that describe the learner's experience, the deceiver's motive, or an attempt to claim ownership of the result?
+- Can the learner become more discerning while also suffering a loss that was neither necessary nor fairly imposed?
+- If original trust cannot return unchanged, what new relationships of trust or distance may still become possible?
+- Why might the Master Liar insist on taking credit for the learner's strength rather than recognizing the learner's Personal Responsibility?
+- Could any claim of teaching through betrayal be independently examined without accepting the teacher's own story about its necessity?
 
 ## The Appearance of Consent
 

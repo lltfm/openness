@@ -1,10 +1,3 @@
----
-Originator: gdl
-Contributors: ChatGPT-6
-When: 2026-11-29T00:00:00Z
-Status: needs review
----
-
 # Questioning The Noble Heart
 
 ## Opening Question
@@ -40,6 +33,11 @@ Status: needs review
 - How might grief, disgust, fear, or anger disclose what I care about without becoming the final interpreter of the encounter?
 - When does an aspiration to forgive become an imposed demand that silences the injured Self?
 - What might Love mean in an encounter where continued contact is unsafe?
+
+- Can I remain open to someone who deceived me while accepting that the earlier form of trust is gone?
+- When does calling a betrayal a source of growth honor the person's own learning, and when does it excuse the harm?
+- How does the Noble Heart resist an imposed demand to be grateful for an alleged *initiation*?
+- What forms of earned trust might grow after betrayal without pretending the original relationship has returned?
 
 ## Releasing Control Without Abandoning Life
 

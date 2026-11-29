@@ -1,10 +1,3 @@
----
-Originator: gdl
-Contributors: ChatGPT-6
-When: 2026-11-29T00:00:00Z
-Status: needs review
----
-
 # Personal Responsibility
 
 ## Prelude
@@ -86,6 +79,14 @@ I cannot always undo what happened. I may not be able to repair every consequenc
 **For I Know I Do Not Know** leaves room for what I have not yet recognized about my motives, my capacities, and the consequences of my actions. Personal Responsibility therefore includes the willingness to revise how I understand myself rather than becoming blindly certain that my present self-description is complete.
 
 This is one way of returning to **Openness**: not the recovery of total control, but renewed participation in how My Self may become.
+
+### Choosing After Deception Becomes Recognizable
+
+When I discover that I trusted and repeated a falsehood, something may change that I did not and could not choose beforehand: I now know of a deception that I previously did not recognize. The original, unbroken trust is no longer available in quite the same form. With further time and opportunity, a newly informed form of trust—or a lasting boundary—may become possible.
+
+That discovery may make future choices available: I can ask what warning signs I missed, examine why I trusted, compare sources, seek support, or choose how to speak of what happened. These questions can develop **Discernment** without implying that I caused another person's lie or that every warning was recognizable at the time. The greater the loss, the more urgent these questions may feel; the loss may also diminish my capacity to respond.
+
+**My learning after deception may be a good fruit of Personal Responsibility; it does not make the deceiver responsible for that good fruit or establish that I needed to be deceived.** Someone who claims to have initiated me into awareness by betraying me cannot turn that claim into ownership of my becoming.
 
 ### The Master Liar and The Noble Heart
 

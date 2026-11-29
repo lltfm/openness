@@ -1,10 +1,3 @@
----
-Originator: gdl
-Contributors: ChatGPT-6
-When: 2026-11-29T00:00:00Z
-Status: needs review
----
-
 # Questioning Personal Responsibility
 
 ## Opening Question
@@ -85,6 +78,13 @@ Status: needs review
 - Can acknowledging responsibility become a way of accepting blame for something that was never mine to control?
 - Can insisting that someone else *always had a choice* become an instrument of domination?
 - When do responsibility and the need for help coexist rather than compete?
+
+- What choices become newly available after I recognize a deception that once governed my understanding?
+- Which warning signs could I actually recognize at the time, and which appear obvious only in hindsight?
+- Can I learn to resist a repeated deception without making myself responsible for the first one?
+- How might severe loss strengthen a future boundary, or instead overwhelm my ability to examine what happened?
+- When someone says they deceived me *for my own good*, who decides whether that lesson was needed, and whose responsibility is the harm?
+- Does accepting help from trusted people after betrayal express Personal Responsibility rather than surrendering it?
 
 ## The Master Liar and The Noble Heart
 

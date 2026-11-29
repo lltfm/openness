@@ -1,10 +1,3 @@
----
-Originator: gdl
-Contributors: ChatGPT-6
-When: 2026-11-29T00:00:00Z
-Status: needs review
----
-
 # Blind Certainty
 
 ## Prelude
@@ -66,6 +59,8 @@ Unrecognized refusal may accompany attachment to a **Preferred Story**, confiden
 **A person can appear to listen without allowing what is heard to become a live possibility.** Hearing words, understanding another's claim, considering its relevance, changing one's confidence, and agreeing are distinguishable. Genuine receptivity does not require agreement or changed beliefs; conversely, conversational fluency and polite acknowledgment do not guarantee receptivity. This difficulty applies to one's own inward listening as well as outward conversations.
 
 A listener may sincerely consider an objection and still retain a strongly supported view. Another may repeatedly substitute their preferred version of the objection for what was actually said. Yet another may experience an unwanted feeling without allowing themselves to acknowledge what it suggests. The meaning of these patterns may emerge only across repeated encounters, and even then can remain uncertain. **Blind Certainty invites inquiry before it permits confident attribution.**
+
+A person who has recognized a deception may become more attentive to certain repeated patterns. But the conviction *I have learned how deception works, so I can no longer be fooled* may conceal a new refusal to listen. **Blind Certainty** can arise not only through naive trust but also through unquestioned confidence in one's own vigilance. Recognizing this possibility does not invalidate the learning from a prior betrayal.
 
 ### Further Questioning
 

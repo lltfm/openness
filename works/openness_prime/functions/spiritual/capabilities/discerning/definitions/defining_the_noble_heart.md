@@ -1,10 +1,3 @@
----
-Originator: gdl
-Contributors: ChatGPT-6
-When: 2026-11-29T00:00:00Z
-Status: needs review
----
-
 # The Noble Heart
 
 ## Prelude
@@ -94,6 +87,14 @@ The Noble Heart does not have to call such experiences good. It may grieve, rage
 Its aspiration is to remain willing, perhaps later, to encounter what has occurred without requiring an explanation before life can continue.
 
 The vital darkness of Not-Knowing may conceal possibilities that cannot yet be seen. Trusting that possibility is not a guarantee that insight, healing, or a desired outcome will arrive.
+
+### Trust After Deception
+
+The Noble Heart lives amid deception it cannot finally abolish or perfectly foresee. It does not require a world free of lies before striving to be open to what is. Discovering a betrayal may permanently alter its earlier trust: the Self can no longer unknow what it has encountered. If trust develops again, it arises with a different history.
+
+This transformation may bring a **good fruit** of greater Discernment, firmer boundaries, or clearer Self-Honesty. The Noble Heart need not celebrate the deception, thank its author, declare the pain necessary, or pretend that learning always follows harm. Its attention may remain free while contact ends and protection becomes necessary.
+
+To love even the deceiver need not mean assigning the deceiver credit for the growth of the one deceived. The Noble Heart may choose an open heart without returning to naive gullibility.
 
 ### The Opposed Master Liar
 

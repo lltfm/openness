@@ -1,10 +1,3 @@
----
-Originator: gdl
-Contributors: ChatGPT-6
-When: 2026-11-29T00:00:00Z
-Status: needs review
----
-
 # Questioning The Libido Dominandi
 
 ## Opening Question
@@ -65,6 +58,14 @@ Status: needs review
 - At what point does a mythopoetic description cease to clarify an encounter and begin to caricature a person?
 - Can an institution exhibit coercive practices without sharing one conscious desire?
 - Is a person who resists all interpersonal control necessarily closer to **The Noble Heart**, or might the refusal conceal other forms of domination?
+
+## Teaching Through Dominating
+
+- When does a dominating person reinterpret the harm they have caused as a necessary lesson for the person harmed?
+- Can a later gain in Discernment be evidence that the earlier deception was justified, or only evidence of the learner's response to it?
+- What would distinguish a genuine educational intention from a post-hoc excuse for control?
+- How does the possibility of voluntary teaching challenge the claim that a harmful *initiation* was indispensable?
+- Can a person who genuinely believes their methods benefit others still exhibit The Libido Dominandi?
 
 ## Encounters Worth Curating
 

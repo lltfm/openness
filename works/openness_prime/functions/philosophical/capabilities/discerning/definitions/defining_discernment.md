@@ -67,6 +67,12 @@ An intuition may bring something important to attention before its meaning can b
 
 This matters especially in encounters involving apparent kindness, deception, or possible self-deception. Someone's words, conduct, and tone may offer conflicting indications. A troubling response may arise partly from another person's conduct, partly from one's own history, or from relationships not yet understood. **Discernment** neither requires one to ignore the indication nor licenses certainty about another person's hidden intentions. It can support precautions and boundaries while an explanation remains unresolved.
 
+### Discernment After Betrayal
+
+Recognizing that a trusted account was deliberately false can make distinctions available that were not previously accessible. Words, gestures, omissions, and circumstances may be encountered differently once their misleading relationship has been recognized. The original, unbroken trust cannot be restored as though no recognition occurred, although other forms of trust may develop.
+
+This learning can be a **good fruit** of further encounter: a Self may become less vulnerable to the same deception, better able to compare testimony, or more aware of how its own desire to trust shaped the encounter. The learning is neither guaranteed nor a justification for the deception. Strong loss can deepen vigilance while also making reflection harder. **Discernment** examines what was and was not recognizable before the betrayal without converting hindsight into evidence that the person deceived ought already to have known.
+
 ### Bright Lines, Thresholds, Gray Areas, and Gradations
 
 Discernment may develop **bright lines**: distinctions sufficiently recognizable to guide a particular understanding or response. A bright line is not necessarily a permanent boundary in what is; it may be situated, chosen, practical, or dependent on how and when something is encountered.

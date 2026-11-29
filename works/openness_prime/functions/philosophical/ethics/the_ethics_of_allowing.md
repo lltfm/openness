@@ -1,10 +1,3 @@
----
-Originator: gdl
-Contributors: ChatGPT-6
-When: 2026-11-29T00:00:00Z
-Status: needs review
----
-
 # The Ethics of Allowing
 
 ## Prelude
@@ -97,7 +90,15 @@ This aspiration is available to a person who leads as well as one who follows. I
 
 The possibility of full cessation of control remains an ideal for questioning rather than a universal promise. **Imposing the relinquishment of control upon others would reproduce the problem the aspiration seeks to examine.**
 
-### 9. Permit disagreement, revision, and exit
+### 9. Reject imposed initiation through deception
+
+Openness recognizes the continued presence of lies as a feature of human life, but that recognition **does not license choosing to deceive another as a lesson**. The person who deliberately undermines someone's trust, then claims to have initiated them into realism, does not acquire educational authority through the injury. A later good fruit of discernment cannot show that the injury was necessary, nor does it belong to the one who caused it.
+
+**Allowing prefers learning through honest explanation, freely chosen inquiry, transparent simulations, and meaningful permission to question or refuse.** Voluntary fictional play or an exercise whose nature and limits are understood differs from intentionally concealing a harmful test of another's trust. This distinction may be difficult in practice; calling something an initiation does not establish consent.
+
+Openness favors protections that help individuals and communities examine propaganda, repeated deceptive narratives, and compromised consent: access to alternative accounts, meaningful avenues for correction, accountable authority, and permission to dissent without manufactured shame. Necessary protective limits should remain proportionate, accountable, and revisable. Safeguarding the vulnerable is a shared responsibility, not a demand that those deceived prove their worth through suffering.
+
+### 10. Permit disagreement, revision, and exit
 
 A relationship can allow honest disagreement without treating it as betrayal. A shared agreement can define a scope of authority and still permit its reconsideration. A community can examine criticism without requiring every member to endorse it.
 
@@ -105,7 +106,7 @@ Openness prefers opportunities for correction, transparent limits to power, inde
 
 No participant is required to achieve perfect receptivity or permanent reconciliation. Openness can be practiced through respectful disagreement, temporary separation, or a lasting boundary.
 
-### 10. Extend Nonimposition to Openness itself
+### 11. Extend Nonimposition to Openness itself
 
 Openness must remain examinable through the very distinctions it uses to examine others. A person invoking The Noble Heart may demand gratitude, forgiveness, or obedience. A person invoking The Master Liar may describe an adversary as essentially beyond redemption. A person advocating Nonimposition may attempt to control another's understanding of what allowing requires.
 

@@ -1,10 +1,3 @@
----
-Originator: gdl
-Contributors: ChatGPT-6
-When: 2026-11-29T00:00:00Z
-Status: needs review
----
-
 # Questioning Blind Certainty
 
 ## Opening Question
@@ -92,6 +85,13 @@ The following are **questions about possible practices**, not established techni
 **Q24 — Working with the pattern.** Can someone learn to recognize repeated conversational displacement and choose whether to restate, ask a question, record a disagreement, change the setting, leave, or act without further discussion?
 
 **Q25 — The limits of methods.** When might a proposed method increase entrenchment, produce compliance without genuine consideration, or impose risk on the person attempting the conversation?
+
+## Recognition, Vigilance, and New Blind Spots
+
+- When does learning from a deception make a person's attention more receptive, and when does it create an unexamined expectation of malice everywhere?
+- Could an experience of betrayal make a once-trusted story impossible to inhabit unchanged while leaving open the possibility of new trust?
+- How might someone become blindly certain that *they can never be fooled again*?
+- What evidence would challenge an interpretation that every unfamiliar narrative is another deliberate deception?
 
 ## 7. Contrasting Cases Worth Developing
 

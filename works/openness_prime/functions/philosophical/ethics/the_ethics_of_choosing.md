@@ -1,10 +1,3 @@
----
-Originator: gdl
-Contributors: ChatGPT-6
-When: 2026-11-29T00:00:00Z
-Status: needs review
----
-
 # The Ethics of Choosing
 
 ## Prelude
@@ -101,7 +94,23 @@ A person may become angry, exhausted, unwilling to forgive, or unable to love wh
 
 Returning may include reconsidering an interpretation, naming a previously hidden desire, apologizing, repairing a consequence, or discovering that no further action is available. Returning is not a promise of effortless transformation or a demand to relive injury.
 
-### 9. Remain alert to choosing as a possible instrument of domination
+### 9. Prepare for enduring deception without withdrawing from life
+
+**Openness accepts as axiomatic that people will continue to lie and deceive, including deceiving themselves.** It does not make preparedness conditional on proving that every possible future society will contain deception. The ethical fruit of this premise is **active, informed participation** rather than denial, retreat, or universal distrust.
+
+Openness invites the cultivation of Discernment before a crisis: compare consequential claims with available evidence, notice selective truths and omitted context, examine who benefits, make room for disagreement, question imposed urgency, and practice recognizing when a choice is being arranged for us. None of these establishes that an unexpected event is evidence of a hidden plot. A possibility of deception is not proof of a particular deceiver.
+
+Personal Responsibility may also involve helping family, friends, and communities learn how to examine claims and share information responsibly. No one is expected to defend themselves alone, verify everything, or remain constantly vigilant. Institutions with greater resources and power retain responsibilities that cannot be transferred onto those they mislead.
+
+### 10. Honor growth after betrayal without crediting or excusing its author
+
+When trust has been fundamentally broken by deception, its previous unbroken form cannot simply be recovered. A person may later build a different, informed trust; they may also establish lasting distance. Openness recognizes the possible emergence of more careful Discernment, a stronger boundary, or the end of naive gullibility as **good fruit** of the person's own becoming. The severity of loss may make a lesson more enduring, but can also cause lasting harm and reduce available agency. No gain is guaranteed.
+
+**The good fruit belongs to the person and their further encounters—not to the person who chose to deceive.** A deceiver cannot establish that the understanding could only have been gained through their betrayal, or could not have emerged through honest teaching or at another time. Openness rejects intentionally betraying trust, misleading, humiliating, or harming others under the justification that such treatment will make them wiser or stronger. A learning opportunity does not turn coercion into consent.
+
+Openness welcomes honest instruction, transparent exercises, freely chosen exploration, timely support, and learning from deception when it does occur. It does not require people who have been harmed to interpret that harm as a benefit, express gratitude, forgive, or announce that they have grown.
+
+### 11. Remain alert to choosing as a possible instrument of domination
 
 Language about autonomy, strength, responsibility, discipline, and awakening can itself be weaponized. **The Master Liar** may present coercion as training and insist that a person prove their freedom by submitting to the trainer's will.
 

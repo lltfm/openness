@@ -1,10 +1,3 @@
----
-Originator: gdl
-Contributors: ChatGPT-6
-When: 2026-11-29T00:00:00Z
-Status: needs review
----
-
 # The Libido Dominandi
 
 ## Prelude
@@ -54,6 +47,8 @@ A consequence may be **uninformed alignment**: another person participates in en
 This is a central relationship to [**The Truth of Lies**](defining_the_truth_of_lies.md). **The Libido Dominandi** helps explain *why some lies and deceptions are made and maintained*. The Truth of Lies concerns the wider human condition in which misleading accounts can be believed, repeated, inherited, and propagated without full awareness.
 
 Not every lie serves domination, and not every domination requires a lie.
+
+The desire may also make use of the aftermath of a successful deception. A person who has obtained another's trust under false pretenses may then portray the ensuing loss as an *initiation* that the deceived person needed. This can shift attention away from the author's choice to deceive and toward the supposed weakness of the one deceived. The fact that learning later occurs does not establish that domination was needed for it, or that the dominating person caused the learning's eventual value.
 
 ### Artifice and the Control of Meaning
 
