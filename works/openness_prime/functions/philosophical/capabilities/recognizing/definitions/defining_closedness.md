@@ -63,7 +63,7 @@ The difficulty also arises inwardly. I may notice myself listening to another pe
 
 A further question concerns the boundary between **refusal and inability**. The anchor remains *the refusal to listen* and does not automatically classify fatigue, disability, or limits of capacity as refusal. Yet people sometimes report wanting to listen while a defensive or deeply habituated pattern seems to prevent receptive attention. Whether and how to describe such a pattern as unchosen functional refusal, inability, or something else is a **live inquiry**, not a revision silently introduced into this anchor.
 
-These questions are developed in a companion **[Inquiry into Blind Certainty](../inquiries/inquiry_into_blind_certainty.md)**, where possible indicators, competing interpretations, and methods of engagement may be explored without becoming settled definitions.
+These questions are developed in a companion **[Inquiry into Blind Certainty](../inquiries/questioning_blind_certainty.md)**, where possible indicators, competing interpretations, and methods of engagement may be explored without becoming settled definitions.
 
 ### Personal closedness: inward and outward
 

@@ -80,7 +80,7 @@ A listener may sincerely consider an objection and still retain a strongly suppo
 
 **Openness does not yet fully understand the depths of Blind Certainty or how best to recognize and respond to it.** The concept itself requires that limitation to remain visible. How does a person recognize an unnoticed inner refusal? When is apparent listening a strategic performance, an automatic habit, an inability, or genuine consideration? What is the relationship between arrogant certainty and unrecognized Closedness? What approaches invite another's recognition without producing further defensive entrenchment or covertly directing agreement?
 
-These are **live questions**, not findings silently built into this Foundational Definition. Openness may curate observations, alternative interpretations, counterexamples, and possible methods in a companion **[Inquiry into Blind Certainty](../inquiries/inquiry_into_blind_certainty.md)**. That inquiry can develop independently of the stable anchor; future changes to the definition require deliberate review rather than accumulation of speculation as if it were settled meaning.
+These are **live questions**, not findings silently built into this Foundational Definition. Openness may curate observations, alternative interpretations, counterexamples, and possible methods in a companion **[Inquiry into Blind Certainty](../inquiries/questioning_blind_certainty.md)**. That inquiry can develop independently of the stable anchor; future changes to the definition require deliberate review rather than accumulation of speculation as if it were settled meaning.
 
 ## Ethical Questions and the Separate Ethics
 
@@ -269,7 +269,7 @@ Two contrasting cases show why neither demeanor nor a single conversational perf
 - **The overconfident listener.** A person is boastful and perhaps unjustifiably confident, yet genuinely considers a criticism. Their demeanor is relevant to a wider examination, but does not establish Blind Closedness. Listening here does not establish full openness in every other respect.
 - **The unassuming nonlistener.** A person appears modest, perhaps sincerely identifies with Openness, and automatically excludes a relevant criticism without noticing. Their demeanor conceals rather than disproves the minimum dimension of Blind Certainty.
 
-**Openness's current understanding of this territory is incomplete.** Questions about hidden refusal, self-protective patterns, apparent listening, and the possible cultivation of receptivity belong to the accompanying **[Inquiry into Blind Certainty](../inquiries/inquiry_into_blind_certainty.md)** until further conclusions warrant deliberate revision of this definition.
+**Openness's current understanding of this territory is incomplete.** Questions about hidden refusal, self-protective patterns, apparent listening, and the possible cultivation of receptivity belong to the accompanying **[Inquiry into Blind Certainty](../inquiries/questioning_blind_certainty.md)** until further conclusions warrant deliberate revision of this definition.
 
 ## Summary
 

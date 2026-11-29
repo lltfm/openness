@@ -111,7 +111,7 @@ The *river-truth of tears* recalls the difference between an embodied event and 
 
 The **Epitome of Awareness** points toward first-person spaciousness and the river of embodied feeling. The **Epitome of The Mystery** points toward what remains beyond present explanation. **River-Truth** does not require that we already know every source, beginning, or consequence of what we encounter. A word can point faithfully while further questions remain open.
 
-The unresolved relationships among independent reality, Awareness, identity across transformation, and the limits of representation remain available in [**Inquiry into River-Truth**](../inquiries/inquiry_into_river_truth.md).
+The unresolved relationships among independent reality, Awareness, identity across transformation, and the limits of representation remain available in [**Inquiry into River-Truth**](../inquiries/questioning_river_truth.md).
 
 ## Experiential Derivation
 
