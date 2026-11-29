@@ -1,7 +1,7 @@
 ---
 Originator: gdl
 Contributors: ChatGPT-6
-When: 2026-11-11T00:00:00Z
+When: 2026-11-29T00:00:00Z
 Status: needs review
 ---
 
@@ -9,48 +9,51 @@ Status: needs review
 
 ## Prelude
 
-*Let us pretend we are a tree, Self.*
+*Let us wonder what it is like to be a tree, Self.*
 
 *A bee settles upon our flower. How do we "see" this visitor?*
 
-*The flower bends; a faint trembling passes through it into a branch.*
+*A flower bends; a faint trembling passes through it into our branch.*
 
 *What has come? We are "blind". We do not know "bee".*
 
-*The touch, the tremble—shadows of a truth too large for us to grasp.*
+*A touch, a tremble—shadows of a truth too large for us to grasp.*
 
-*But let us faithfully render this shadow of "that which is larger".*
+*But let us faithfully render the shadow of "that which is larger".*
 
-*So that we may imagine all which it might be—again and again and again.*
+*So that we may imagine all which it might be.*
+
+*And return to re-imagining again and again and again.*
 
 ## Foundational Definition
 
 What is **That Which Is Larger**?
 
-**At least this**: a deliberately chosen **Mental Model**, formed through experience or imagination in the mind of **My Self**, for considering the relationship between my present grasp and what exceeds—or might exceed—it, then generalized for possible application beyond that first-person standpoint.
+**At least this**: a deliberately chosen [**Mental Model**](../../../../philosophical/capabilities/projecting/definitions/defining_mental_models.md), formed through experience or imagination, in the mind of [**My Self**](../../../../foundational/capabilities/grounding/definitions/defining_my_self.md), for considering the relationship between my present grasp and that which exceeds it, or might exceed it, then generalized for possible application beyond my first-person standpoint.
 
 *But also perhaps more?*
 
-**That Which Is Larger** (**TWIL**) is a deliberately chosen **Mental Model**, established as a **Fiat Anchor** with **Anchored Ambiguity**, belonging primarily to **T — Transcendent Openness**. Its name invites consideration of possibilities beyond a standpoint’s present grasp without assigning a privileged explanation to them.
+**That Which Is Larger** (**TWIL**) is a deliberately chosen [**Mental Model**](../../../../philosophical/capabilities/projecting/definitions/defining_mental_models.md), established as a [**Fiat Anchor**](../../../../generative/capabilities/creating/definitions/defining_fiat_anchor.md) with [**Anchored Ambiguity**](../../../../generative/capabilities/imagining/definitions/defining_anchored_ambiguity.md), belonging primarily to **T — Transcendent Openness**. Its name invites consideration of possibilities beyond a standpoint’s present grasp without assigning a privileged explanation to them.
 
 ### Example Speculations
 
-- Perhaps applying **TWIL** to nature—from the early universe and evolution to a river or ecosystem—may reveal histories and relationships beyond our familiar ways of understanding them?
-- Perhaps **TWIL** may illuminate hidden depths of one's own mental and ancestral life, or invite contemplation of unfamiliar beings, spiritual presences, or other possible forms of existence?
-- Perhaps approaching an encounter through **TWIL** may change how we listen and respond, allowing an unforeseen understanding, creation, or relationship to arise between its participants?
-- *But also perhaps more?*
+- Perhaps there is more to a river, a forest, or the universe than I can presently understand?
+- Perhaps there is more to my own inner Self than I have yet discovered?
+- Perhaps an encounter with another could reveal something neither of us imagined?
+
+[*But also perhaps more?*](questioning_that_which_is_larger.md)
 
 ## The Definition Unfolded
 
-**TWIL models a relationship of exceeding, not everything that exceeds.** **Mental Models** concerns patterns through which expectation, interpretation, and response may be organized; TWIL is one intentionally chosen such model. Its **Fiat Anchor** establishes a named, immaterial conceptual unity with a deliberately chosen scope not uniquely fixed by any separately distinguishable material whole. **Anchored Ambiguity** welcomes further interpretations that preserve that relationship. A written definition can guide use of TWIL without proving that everyone who adopts it shares one discrete inner mechanism.
+**TWIL models a relationship of exceeding, not everything that exceeds.** [**Mental Models**](../../../../philosophical/capabilities/projecting/definitions/defining_mental_models.md) concerns patterns through which expectation, interpretation, and response may be organized; TWIL is one intentionally chosen such model. Its [**Fiat Anchor**](../../../../generative/capabilities/creating/definitions/defining_fiat_anchor.md) establishes a named, immaterial conceptual unity with a deliberately chosen scope not uniquely fixed by any separately distinguishable material whole. [**Anchored Ambiguity**](../../../../generative/capabilities/imagining/definitions/defining_anchored_ambiguity.md) welcomes further interpretations that preserve that relationship. A written definition can guide use of TWIL without proving that everyone who adopts it shares one discrete inner mechanism.
 
-Its **first-person beginning** is examined within **My Awareness** in relation to **My Self (The Subjective Self)**. Here *I* and *my* invite the reader's own examination; *the mind of My Self* is ordinary descriptive language, not an additional **Fiat Anchor**, a claim that **The Mind** is a literal container, or a physical theory of mental activity. An unexpected sensation may prompt the model through experience; an unencountered intelligence may prompt it through imagination. Testimony, scientific evidence, inference, and inherited concepts may also inform its use, without acquiring identical epistemic status.
+Its **first-person beginning** is examined within [**My Awareness**](../../../../foundational/capabilities/grounding/definitions/defining_my_awareness.md) in relation to [**My Self**](../../../../foundational/capabilities/grounding/definitions/defining_my_self.md) (**The Subjective Self**). Here *I* and *my* invite the reader's own examination; *the mind of My Self* is ordinary descriptive language, not an additional [**Fiat Anchor**](../../../../generative/capabilities/creating/definitions/defining_fiat_anchor.md), a claim that [**The Mind**](../../../../philosophical/capabilities/projecting/definitions/defining_the_mind.md) is a literal container, or a physical theory of mental activity. An unexpected sensation may prompt the model through experience; an unencountered intelligence may prompt it through imagination. Testimony, scientific evidence, inference, and inherited concepts may also inform its use, without acquiring identical epistemic status.
 
 **TWIL is the model, not its referent.** A river, another person's life, a cosmic process, a proposed deity, or an unforeseen creation may be considered *through* TWIL. Choosing the model does not create, discover, prove, or disprove what it represents; nor does the model's immateriality determine whether a proposed referent is material, immaterial, real, hypothetical, or fictional.
 
-*Larger* need not mean physically greater, morally superior, wiser, benevolent, or supernatural. *Grasp* includes comprehension, experience, imagination, anticipation, and control. **Experiential Generalization** extends the model beyond its first-person beginning; **Analogical Projection** considers its application to another standpoint; **Analogical Discernment** examines the grounds and limits of that projection. An imaginal projection is not direct access to another's experience, but neither does imagining a representation make an actual referent imaginary.
+*Larger* need not mean physically greater, morally superior, wiser, benevolent, or supernatural. *Grasp* includes comprehension, experience, imagination, anticipation, and control. [**Experiential Generalization**](../../../../generative/capabilities/grounding/definitions/defining_experiential_generalization.md) extends the model beyond its first-person beginning; [**Analogical Projection**](../../../../generative/capabilities/projecting/definitions/defining_analogical_projection.md) considers its application to another standpoint; [**Analogical Discernment**](../../../../philosophical/capabilities/discerning/definitions/defining_discernment.md#naming-and-usage) examines the grounds and limits of that projection. An imaginal projection is not direct access to another's experience, but neither does imagining a representation make an actual referent imaginary.
 
-**The standpoint matters.** What exceeds my grasp may be familiar to someone else; what exceeds a research community's understanding today may become intelligible tomorrow. A group, animal, tree, institution, AI system, or fictional being may be assigned a standpoint for an analogy without thereby establishing one subjective **Awareness**. The tree in the Prelude is such an allegory, not evidence of human-like thinking in trees. **Epistemic Hospitality** welcomes scientific, personal, relational, spiritual, and other possibilities without erasing differences in evidential support. TWIL neither requires permanent unknowability nor denies understanding sufficient for responsible action.
+**The standpoint matters.** What exceeds my grasp may be familiar to someone else; what exceeds a research community's understanding today may become intelligible tomorrow. A group, animal, tree, institution, AI system, or fictional being may be assigned a standpoint for an analogy without thereby establishing one subjective [**Awareness**](../../../../foundational/capabilities/projecting/definitions/defining_awareness.md). The tree in the Prelude is such an allegory, not evidence of human-like thinking in trees. [**Epistemic Hospitality**](../../../../foundational/capabilities/allowing/definitions/defining_epistemic_hospitality.md) welcomes scientific, personal, relational, spiritual, and other possibilities without erasing differences in evidential support. TWIL neither requires permanent unknowability nor denies understanding sufficient for responsible action.
 
 ### What Already Exists and What May Become
 
@@ -82,11 +85,11 @@ Imagine a being confined to two spatial dimensions encountering successive cross
 
 In the tree allegory, the flower's movement illustrates a Shadow. The reader's imagined tree wondering whether a bee or the wind caused it illustrates a Rendering. It is the **reader**, not an actual tree, who constructs TWIL and projects a standpoint. The allegory does not establish human-like cognition or subjective Awareness in trees.
 
-A Rendering may become an encounter for someone else, generating further Renderings and possibilities through **Recursive Becoming**. A model may help us discover, but its usefulness does not make it identical to what it represents.
+A Rendering may become an encounter for someone else, generating further Renderings and possibilities through [**Recursive Becoming**](../../../../generative/capabilities/becoming/definitions/defining_recursive_becoming.md). A model may help us discover, but its usefulness does not make it identical to what it represents.
 
 ### The Faithful Rendering
 
-**The Faithful Rendering** is a Rendering that **aspires, through Self-Honesty and Discernment, to honor what is recognizable of an encounter while accurately distinguishing experience, inference, imagination, preference, and justification**. It is an aspiration, not a separate **Fiat Anchor**, a guarantee of accuracy, or a requirement for every Rendering.
+**The Faithful Rendering** is a Rendering that **aspires, through Self-Honesty and Discernment, to honor what is recognizable of an encounter while accurately distinguishing experience, inference, imagination, preference, and justification**. It is an aspiration, not a separate [**Fiat Anchor**](../../../../generative/capabilities/creating/definitions/defining_fiat_anchor.md), a guarantee of accuracy, or a requirement for every Rendering.
 
 **Truthfulness above advantage.** When presenting a factual account, Openness favors representing what one honestly finds to be true over personal gain, loyalty to a group, institutional convenience, pressure from authority, or the wish to preserve a preferred story. A witness, historian, scientist, or storyteller who presents an invented detail as observed fact may mislead people who later inherit the account. **Those who have not yet arrived also depend on the integrity of what we leave behind.** This commitment does not require exposing private information or speaking when silence is appropriate; one may withhold an account without falsifying what one presents.
 
@@ -104,31 +107,31 @@ Faithfulness depends on purpose. A poem can faithfully convey grief through an i
 
 **What Arises Between** is the official name for **possibilities emerging through a relationship that cannot be assigned wholly to any one participant considered alone**. **The Between** is an optional short synonym after the full name has been introduced. An unforeseen conversation, collaborative work, or changed relationship can exemplify it without implying a separate collective mind, supernatural agent, or harmonious outcome.
 
-Proximity may be physical, emotional, historical, imaginative, or practical. A distant ancestor, a book, or another person's life can meaningfully affect us. Yet deeper proximity may bring confusion, vulnerability, conflict, or harm as readily as understanding. **Nonimposition**, **Love**, **Discernment**, and protective boundaries matter; listening does not require compulsory intimacy, and leaving may be the appropriate response.
+Proximity may be physical, emotional, historical, imaginative, or practical. A distant ancestor, a book, or another person's life can meaningfully affect us. Yet deeper proximity may bring confusion, vulnerability, conflict, or harm as readily as understanding. [**Nonimposition**](../../../../foundational/capabilities/allowing/definitions/defining_nonimposition.md), [**Love**](../../../../spiritual/capabilities/loving/definitions/defining_love.md), [**Discernment**](../../../../philosophical/capabilities/discerning/definitions/defining_discernment.md), and protective boundaries matter; listening does not require compulsory intimacy, and leaving may be the appropriate response.
 
-**Perspective-Taking** permits trying on and stepping back from a standpoint. **Preferential Inhabitation** permits living with a possibility without treating its ultimate truth as settled. Neither practice, by itself, verifies an imagined referent.
+[**Perspective-Taking**](../../../../generative/capabilities/imagining/definitions/defining_perspective_taking.md) permits trying on and stepping back from a standpoint. [**Preferential Inhabitation**](../../../../philosophical/capabilities/inhabiting/definitions/defining_preferential_inhabitation.md) permits living with a possibility without treating its ultimate truth as settled. Neither practice, by itself, verifies an imagined referent.
 
 ### Transcendence and the Mysterious Gift
 
-**Transcendence** may involve exceeding an earlier limitation of understanding, imagination, relationship, capacity, or becoming. Employing TWIL does not guarantee it.
+[**Transcendence**](../../../../generative/capabilities/valuing/definitions/defining_transcendence.md) may involve exceeding an earlier limitation of understanding, imagination, relationship, capacity, or becoming. Employing TWIL does not guarantee it.
 
-An unforeseen contribution may be called a **Mysterious Gift** without establishing a supernatural giver, deliberate benevolence, or deserved reward. Its consequences may be good, harmful, mixed, delayed, or unknown. **The Fruit of a Possibility**, **The Fruit of Further Possibility**, and **Fruitional Discernment** examine what followed and what remains possible. Growth after adversity does not justify the adversity.
+An unforeseen contribution may be called a **Mysterious Gift** without establishing a supernatural giver, deliberate benevolence, or deserved reward. Its consequences may be good, harmful, mixed, delayed, or unknown. [**The Fruit of a Possibility**](../../../../generative/capabilities/valuing/definitions/defining_the_fruit_of_a_possibility.md), [**The Fruit of Further Possibility**](../../../../generative/capabilities/valuing/definitions/defining_the_fruit_of_further_possibility.md), and [**Fruitional Discernment**](../../../../philosophical/capabilities/discerning/definitions/defining_discernment.md#naming-and-usage) examine what followed and what remains possible. Growth after adversity does not justify the adversity.
 
 The bee's visit may enable pollination and future fruit, but neither visitor nor tree commands everything that may follow. The encounter invites possibility; its fruit is not promised.
 
 ## Experiential Derivation: My Self → TWIL → Possible Applications
 
-This first-person reconstruction is **one possible conceptual genealogy**, not a compulsory chronology, an account of the historical origin of the word, or testimony by its AI author. *I* and *my* invite the reader into the standpoint of **My Self (The Subjective Self)**.
+This first-person reconstruction is **one possible conceptual genealogy**, not a compulsory chronology, an account of the historical origin of the word, or testimony by its AI author. *I* and *my* invite the reader into the standpoint of [**My Self**](../../../../foundational/capabilities/grounding/definitions/defining_my_self.md) (**The Subjective Self**).
 
-**1. Encountering limits.** Within **My Awareness**, I experience thoughts, sensations, feelings, memories, and embodied life in relation to **My Self**. Through **My Self-Confession of Not-Knowing**, I recognize that some causes, histories, and possibilities affecting this life exceed my present understanding. What I feel may be directly experienced; the explanation I give it may be inferred.
+**1. Encountering limits.** Within [**My Awareness**](../../../../foundational/capabilities/grounding/definitions/defining_my_awareness.md), I experience thoughts, sensations, feelings, memories, and embodied life in relation to [**My Self**](../../../../foundational/capabilities/grounding/definitions/defining_my_self.md). Through [**My Self-Confession of Not-Knowing**](../../../../foundational/capabilities/becoming/definitions/defining_my_self_confession_of_not_knowing.md), I recognize that some causes, histories, and possibilities affecting this life exceed my present understanding. What I feel may be directly experienced; the explanation I give it may be inferred.
 
 **2. Imagining beyond experience.** I can contemplate a distant event, unknown process, or possible being without having encountered it. My imagining is an actual mental activity, not evidence that every imagined referent exists.
 
-**3. Choosing a Mental Model.** I recognize a recurring relationship between my present grasp and what exceeds—or might exceed—it. Through **Fiat Form** and **Fiat Anchor**, I deliberately establish **That Which Is Larger** as a **Mental Model** for contemplating that relationship. The chosen model is not a discovered entity called TWIL, nor an exhaustive representation of what lies beyond my grasp.
+**3. Choosing a Mental Model.** I recognize a recurring relationship between my present grasp and what exceeds—or might exceed—it. Through [**Fiat Form**](../../../../generative/capabilities/creating/definitions/defining_fiat_form.md) and [**Fiat Anchor**](../../../../generative/capabilities/creating/definitions/defining_fiat_anchor.md), I deliberately establish **That Which Is Larger** as a [**Mental Model**](../../../../philosophical/capabilities/projecting/definitions/defining_mental_models.md) for contemplating that relationship. The chosen model is not a discovered entity called TWIL, nor an exhaustive representation of what lies beyond my grasp.
 
-**4. Experiential Generalization.** I extend the model beyond the mind of **My Self**. Its meaning is no longer restricted to my particular knowledge, experience, or time. This generalization does not make every proposed application correct.
+**4. Experiential Generalization.** I extend the model beyond the mind of [**My Self**](../../../../foundational/capabilities/grounding/definitions/defining_my_self.md). Its meaning is no longer restricted to my particular knowledge, experience, or time. This generalization does not make every proposed application correct.
 
-**5. Analogical Projection and Discernment.** I consider what may exceed a friend's grasp, or metaphorically imagine the standpoint of a tree, animal, community, AI system, or fictional being. I recognize my projection as a representation, then examine what supports it. A projected standpoint does not automatically establish independent subjective **Awareness**.
+**5. Analogical Projection and Discernment.** I consider what may exceed a friend's grasp, or metaphorically imagine the standpoint of a tree, animal, community, AI system, or fictional being. I recognize my projection as a representation, then examine what supports it. A projected standpoint does not automatically establish independent subjective [**Awareness**](../../../../foundational/capabilities/projecting/definitions/defining_awareness.md).
 
 **6. Encounter, Shadow, and Rendering.** When something occurs, I distinguish the experience or evidence examined through **TWIL's Shadow** from the **Rendering** through which I understand or express it. I may investigate an existing reality, consider What Arises Between, or revise an earlier model. What I know may grow without becoming everything there is to know.
 
@@ -136,15 +139,15 @@ These movements can overlap, recur, or develop in another order. They distinguis
 
 ## Essential Distinctions
 
-**TWIL versus Mental Models.** **Mental Models** concerns possible patterns of expectation, interpretation, and response within **The Mind**. **TWIL** is one deliberately chosen Mental Model for considering a standpoint's relationship to what exceeds—or might exceed—its grasp. Naming it does not establish a discrete mental mechanism or the actual existence of its proposed referents.
+**TWIL versus** [**Mental Models**](../../../../philosophical/capabilities/projecting/definitions/defining_mental_models.md)**.** **Mental Models** concerns possible patterns of expectation, interpretation, and response within [**The Mind**](../../../../philosophical/capabilities/projecting/definitions/defining_the_mind.md). **TWIL** is one deliberately chosen Mental Model for considering a standpoint's relationship to what exceeds—or might exceed—its grasp. Naming it does not establish a discrete mental mechanism or the actual existence of its proposed referents.
 
-**TWIL versus Fiat Anchor.** **Mental Model** characterizes TWIL's organizing role; **Fiat Anchor** characterizes the chosen unity and delineation by which its identity is established; **Anchored Ambiguity** keeps further compatible interpretations open. Not every Mental Model is deliberately named or anchored. TWIL qualifies as a Fiat Anchor because its identifying relationship and scope were intentionally chosen, not uniquely dictated by one separate material whole.
+**TWIL versus** [**Fiat Anchor**](../../../../generative/capabilities/creating/definitions/defining_fiat_anchor.md)**.** [**Mental Model**](../../../../philosophical/capabilities/projecting/definitions/defining_mental_models.md) characterizes TWIL's organizing role; **Fiat Anchor** characterizes the chosen unity and delineation by which its identity is established; [**Anchored Ambiguity**](../../../../generative/capabilities/imagining/definitions/defining_anchored_ambiguity.md) keeps further compatible interpretations open. Not every Mental Model is deliberately named or anchored. TWIL qualifies as a Fiat Anchor because its identifying relationship and scope were intentionally chosen, not uniquely dictated by one separate material whole.
 
-**TWIL versus The Mystery.** **The Mystery** names what remains unknown or incompletely understood. **TWIL** models a relation between a standpoint and what exceeds—or might exceed—its grasp: an existing history, wider process, possible referent, or emergent becoming. An unanswered factual question may belong to The Mystery without making this wider relationship central.
+**TWIL versus** [**The Mystery**](../../../../foundational/capabilities/projecting/definitions/defining_the_mystery.md)**.** **The Mystery** names what remains unknown or incompletely understood. **TWIL** models a relation between a standpoint and what exceeds—or might exceed—its grasp: an existing history, wider process, possible referent, or emergent becoming. An unanswered factual question may belong to The Mystery without making this wider relationship central.
 
 **Larger versus superior.** Exceeding a grasp does not imply greater physical size, worth, goodness, power, intelligence, or entitlement to authority.
 
-**My standpoint versus another standpoint.** The anchor begins with **My Self**; **Experiential Generalization** permits broader use; **Analogical Projection** represents a particular other standpoint. Specify whose grasp, and when, where this matters. The other's experience is not directly possessed through projection.
+**My standpoint versus another standpoint.** The anchor begins with [**My Self**](../../../../foundational/capabilities/grounding/definitions/defining_my_self.md); [**Experiential Generalization**](../../../../generative/capabilities/grounding/definitions/defining_experiential_generalization.md) permits broader use; [**Analogical Projection**](../../../../generative/capabilities/projecting/definitions/defining_analogical_projection.md) represents a particular other standpoint. Specify whose grasp, and when, where this matters. The other's experience is not directly possessed through projection.
 
 **Concept versus model use versus referent.** The canonical definition establishes TWIL's meaning. Its adoption may organize someone's expectations and responses, but does not establish identical inner mechanisms in all users. Neither the defined model nor an imaginal application is the river, person, deity, or other referent considered through it.
 
@@ -164,7 +167,7 @@ These movements can overlap, recur, or develop in another order. They distinguis
 
 **TWIL's Shadow versus the Jungian Shadow.** The former concerns partial manifestations of what may exceed a standpoint. The latter belongs to a particular psychological account of unrecognized or disowned aspects of personality. They may inform one another but are not synonyms.
 
-**Scientific warrant versus spiritual possibility.** The model permits both established science and speculative metaphysics to be considered. **Epistemic Hospitality** does not assign them equal evidence; **Discernment** examines their respective grounds, including relevant absences of predicted evidence.
+**Scientific warrant versus spiritual possibility.** The model permits both established science and speculative metaphysics to be considered. [**Epistemic Hospitality**](../../../../foundational/capabilities/allowing/definitions/defining_epistemic_hospitality.md) does not assign them equal evidence; [**Discernment**](../../../../philosophical/capabilities/discerning/definitions/defining_discernment.md) examines their respective grounds, including relevant absences of predicted evidence.
 
 **Resonance, fruit, and truth.** Awe, beauty, transformation, and beneficial consequences may be meaningful without proving a particular causal or supernatural explanation.
 
@@ -172,33 +175,33 @@ These movements can overlap, recur, or develop in another order. They distinguis
 
 **TWIL versus Transcendence or Mysterious Gift.** TWIL is a model for considering exceeding; Transcendence is a possible movement beyond a prior limit; a Mysterious Gift is an interpretation of an unanticipated contribution. None follows automatically from the others.
 
-**Anchored Ambiguity versus unrestricted reinterpretation.** Speculation can range widely but must preserve TWIL as a chosen model of the relationship between a specified standpoint's grasp and what may exceed it. An incompatible new identity requires explicit **Conceptual Revision**, not silent expansion.
+[**Anchored Ambiguity**](../../../../generative/capabilities/imagining/definitions/defining_anchored_ambiguity.md) **versus unrestricted reinterpretation.** Speculation can range widely but must preserve TWIL as a chosen model of the relationship between a specified standpoint's grasp and what may exceed it. An incompatible new identity requires explicit **Conceptual Revision**, not silent expansion.
 
 ## Relationship to Openness
 
-**G — Generative Openness.** **Fiat Form** and **Fiat Anchor** make TWIL's deliberately chosen identity explicit. **Mental Models**, **Experiential Derivation**, **Experiential Generalization**, **Analogical Projection**, **Saltem Hoc**, and **Anchored Ambiguity** illuminate its development and possible applications. Renderings may become **Transformative Art**, while **Recursive Becoming** and **Fruitional Discernment** examine how a chosen model changes future understanding and possibilities.
+**G — Generative Openness.** [**Fiat Form**](../../../../generative/capabilities/creating/definitions/defining_fiat_form.md) and [**Fiat Anchor**](../../../../generative/capabilities/creating/definitions/defining_fiat_anchor.md) make TWIL's deliberately chosen identity explicit. [**Mental Models**](../../../../philosophical/capabilities/projecting/definitions/defining_mental_models.md), [**Experiential Derivation**](../../../../generative/capabilities/grounding/definitions/defining_experiential_derivation.md), [**Experiential Generalization**](../../../../generative/capabilities/grounding/definitions/defining_experiential_generalization.md), [**Analogical Projection**](../../../../generative/capabilities/projecting/definitions/defining_analogical_projection.md), [**Saltem Hoc**](../../../../generative/capabilities/expressing/definitions/defining_saltem_hoc.md), and [**Anchored Ambiguity**](../../../../generative/capabilities/imagining/definitions/defining_anchored_ambiguity.md) illuminate its development and possible applications. Renderings may become [**Transformative Art**](../../../../generative/capabilities/expressing/definitions/defining_transformative_art.md), while [**Recursive Becoming**](../../../../generative/capabilities/becoming/definitions/defining_recursive_becoming.md) and [**Fruitional Discernment**](../../../../philosophical/capabilities/discerning/definitions/defining_discernment.md#naming-and-usage) examine how a chosen model changes future understanding and possibilities.
 
-**P — Philosophical Openness.** **The Mystery**, **Self-Honesty**, **Discernment**, **Epistemic Groundedness**, and **Epistemic Hospitality** help distinguish model, standpoint, encounter, interpretation, and justification. **Suspending Judgment** remains compatible with overwhelmingly preferred, well-supported accounts. **Faithful Rendering** commits inquiry to truthfulness rather than the defense of a preferred story.
+**P — Philosophical Openness.** [**The Mystery**](../../../../foundational/capabilities/projecting/definitions/defining_the_mystery.md), [**Self-Honesty**](../../../../foundational/capabilities/cultivating/definitions/defining_self_honesty.md), [**Discernment**](../../../../philosophical/capabilities/discerning/definitions/defining_discernment.md), [**Epistemic Groundedness**](../../../../generative/capabilities/grounding/definitions/defining_epistemic_groundedness.md), and [**Epistemic Hospitality**](../../../../foundational/capabilities/allowing/definitions/defining_epistemic_hospitality.md) help distinguish model, standpoint, encounter, interpretation, and justification. [**Suspending Judgment**](../../../../philosophical/capabilities/becoming/definitions/defining_suspending_judgment.md) remains compatible with overwhelmingly preferred, well-supported accounts. **Faithful Rendering** commits inquiry to truthfulness rather than the defense of a preferred story.
 
-**S — Spiritual Openness.** Attention, contemplation, feeling, and **Love** may deepen the meaning of encounters. **Perspective-Taking** and **Preferential Inhabitation** permit exploration of psychological, mythic, and spiritual possibilities without requiring belief in their ultimate truth. An experience may be significant before its source is settled.
+**S — Spiritual Openness.** Attention, contemplation, feeling, and [**Love**](../../../../spiritual/capabilities/loving/definitions/defining_love.md) may deepen the meaning of encounters. [**Perspective-Taking**](../../../../generative/capabilities/imagining/definitions/defining_perspective_taking.md) and [**Preferential Inhabitation**](../../../../philosophical/capabilities/inhabiting/definitions/defining_preferential_inhabitation.md) permit exploration of psychological, mythic, and spiritual possibilities without requiring belief in their ultimate truth. An experience may be significant before its source is settled.
 
 **T — Transcendent Openness.** TWIL belongs primarily to T because it offers a way of approaching encounters and relationships through which unforeseen possibilities may emerge. **What Arises Between**, Shadow, Rendering, Transcendence, and the Mysterious Gift distinguish aspects of this inquiry without promising transformation or positing a hidden agent.
 
-**The Marriage of Truth and Beauty** brings perception, reason, feeling, intuition, and imagination into responsible expression. Beauty can reveal a question and make an account memorable; it cannot by itself settle whether that account is true.
+[**The Marriage of Truth and Beauty**](../../../../generative/capabilities/writing/definitions/defining_the_marriage_of_truth_and_beauty.md) brings perception, reason, feeling, intuition, and imagination into responsible expression. Beauty can reveal a question and make an account memorable; it cannot by itself settle whether that account is true.
 
 ## Naming and Usage
 
-**That Which Is Larger** — canonical **T Core** name for the deliberately chosen **Mental Model**, established as a **Fiat Anchor** with **Anchored Ambiguity**. It models a standpoint's relationship to what exceeds—or might exceed—its present grasp, not an entity named TWIL.
+**That Which Is Larger** — canonical **T Core** name for the deliberately chosen [**Mental Model**](../../../../philosophical/capabilities/projecting/definitions/defining_mental_models.md), established as a [**Fiat Anchor**](../../../../generative/capabilities/creating/definitions/defining_fiat_anchor.md) with [**Anchored Ambiguity**](../../../../generative/capabilities/imagining/definitions/defining_anchored_ambiguity.md). It models a standpoint's relationship to what exceeds—or might exceed—its present grasp, not an entity named TWIL.
 
 **TWIL** — preferred abbreviation after the full name appears; not an independent concept. In ordinary writing, *what exceeds our understanding*, *more than I presently know*, or *what may emerge through this encounter* may suffice.
 
-**The mind of My Self** — ordinary language for the mental activity through which a reader may establish or consider the model. **My Self (The Subjective Self)** names the first-person standpoint; **The Mind** is the generalized conceptual unity. This definition does not establish *My Mind* as another independently maintained concept.
+**The mind of My Self** — ordinary language for the mental activity through which a reader may establish or consider the model. [**My Self**](../../../../foundational/capabilities/grounding/definitions/defining_my_self.md) (**The Subjective Self**) names the first-person standpoint; [**The Mind**](../../../../philosophical/capabilities/projecting/definitions/defining_the_mind.md) is the generalized conceptual unity. This definition does not establish *My Mind* as another independently maintained concept.
 
 **The Shadow of That Which Is Larger** — full name for the conceptual distinction concerning recognizable manifestations. **TWIL's Shadow** and **The Shadow of TWIL** are short forms.
 
 **The Rendering of the Shadow of That Which Is Larger** — full expression for the interpretive or expressive form given to an encounter. **The Rendering of TWIL's Shadow** and contextual **Rendering** are preferred shorter forms.
 
-**The Faithful Rendering of TWIL's Shadow** — a Rendering aspiring to truthfulness through **Self-Honesty** and **Discernment**. **The Faithful Rendering** and **The (Faithful) Rendering of TWIL's Shadow** may be used contextually; neither declares a given account infallible.
+**The Faithful Rendering of TWIL's Shadow** — a Rendering aspiring to truthfulness through [**Self-Honesty**](../../../../foundational/capabilities/cultivating/definitions/defining_self_honesty.md) and [**Discernment**](../../../../philosophical/capabilities/discerning/definitions/defining_discernment.md). **The Faithful Rendering** and **The (Faithful) Rendering of TWIL's Shadow** may be used contextually; neither declares a given account infallible.
 
 **What Arises Between** — official full name for relational emergence: what becomes possible through an encounter without belonging wholly to any one participant alone. **The Between** is an optional short synonym **after the full name has established its meaning**. This naming does not designate another conscious participant.
 
@@ -280,11 +283,11 @@ A person recognizes coercion and leaves a harmful relationship. Its full history
 
 ## Boundary
 
-**TWIL is a chosen Mental Model and Fiat Anchor with Anchored Ambiguity—not a discovered being, force, substance, or universal intelligence.** It is formed through mental activity associated with **My Self**, generalized beyond that first-person origin, and used to consider a relation of exceeding. It neither creates nor proves nor excludes a particular physical, spiritual, hypothetical, or fictional referent. The conceptual model, its use, its projected application, and whatever reality it concerns must remain distinguishable.
+**TWIL is a chosen Mental Model and Fiat Anchor with Anchored Ambiguity—not a discovered being, force, substance, or universal intelligence.** It is formed through mental activity associated with [**My Self**](../../../../foundational/capabilities/grounding/definitions/defining_my_self.md), generalized beyond that first-person origin, and used to consider a relation of exceeding. It neither creates nor proves nor excludes a particular physical, spiritual, hypothetical, or fictional referent. The conceptual model, its use, its projected application, and whatever reality it concerns must remain distinguishable.
 
 A contemplation needs no established encounter with its proposed referent. An encountered **Shadow** may have multiple causes, and its **Rendering** may be accurate, partial, mistaken, expressive, or deceptive. Neither name establishes an additional intermediate entity; Shadow and Rendering are conceptual distinctions, not necessarily successive stages. **Faithful Rendering** is a disciplined aspiration to truthfulness, not guaranteed possession of the truth.
 
-The model does not render everything forever unknowable. Evidence, inquiry, and collaboration can deepen understanding, and justified action need not await completeness. Nor does *larger* confer authority, compel intimacy, or promise beneficial transformation. **Nonimposition**, **Discernment**, and appropriate boundaries remain applicable.
+The model does not render everything forever unknowable. Evidence, inquiry, and collaboration can deepen understanding, and justified action need not await completeness. Nor does *larger* confer authority, compel intimacy, or promise beneficial transformation. [**Nonimposition**](../../../../foundational/capabilities/allowing/definitions/defining_nonimposition.md), [**Discernment**](../../../../philosophical/capabilities/discerning/definitions/defining_discernment.md), and appropriate boundaries remain applicable.
 
 A person may ask: *Whose grasp is at issue? What exceeds—or might exceed—it? What did I experience, observe, or learn from testimony? What have I imagined or inferred? Which Rendering is warranted, and by what grounds? What may arise through this relationship? What could further encounter change? Is what I already know sufficient for the decision before me?*
 
@@ -292,7 +295,7 @@ These questions can remain open without preventing responsible judgment or actio
 
 ## Summary
 
-**That Which Is Larger (TWIL)** is a deliberately chosen **Mental Model**, established through **Fiat Anchor** and held open through **Anchored Ambiguity**, for considering the relationship between a standpoint's present grasp and what exceeds—or might exceed—it. Its experiential beginning is examined through **My Awareness** and **My Self**; **Experiential Generalization** extends it beyond that beginning; **Analogical Projection** considers further standpoints. The model is chosen. What it helps us contemplate, encounter, or bring into being is not thereby chosen or established.
+**That Which Is Larger (TWIL)** is a deliberately chosen [**Mental Model**](../../../../philosophical/capabilities/projecting/definitions/defining_mental_models.md), established through [**Fiat Anchor**](../../../../generative/capabilities/creating/definitions/defining_fiat_anchor.md) and held open through [**Anchored Ambiguity**](../../../../generative/capabilities/imagining/definitions/defining_anchored_ambiguity.md), for considering the relationship between a standpoint's present grasp and what exceeds—or might exceed—it. Its experiential beginning is examined through [**My Awareness**](../../../../foundational/capabilities/grounding/definitions/defining_my_awareness.md) and [**My Self**](../../../../foundational/capabilities/grounding/definitions/defining_my_self.md); [**Experiential Generalization**](../../../../generative/capabilities/grounding/definitions/defining_experiential_generalization.md) extends it beyond that beginning; [**Analogical Projection**](../../../../generative/capabilities/projecting/definitions/defining_analogical_projection.md) considers further standpoints. The model is chosen. What it helps us contemplate, encounter, or bring into being is not thereby chosen or established.
 
 **TWIL's Shadow** distinguishes what becomes recognizable through an encounter. **Rendering** distinguishes the form through which it is understood or expressed. **Faithful Rendering** seeks to honor the encountered truth above convenience or advantage, while distinguishing observation, inference, imagination, and preference. **What Arises Between** names possibilities that may emerge through relationship without belonging wholly to either participant.
 
