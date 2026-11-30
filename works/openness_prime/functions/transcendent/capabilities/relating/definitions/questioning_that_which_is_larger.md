@@ -1,7 +1,7 @@
 ---
 Originator: gdl
 Contributors: ChatGPT-6
-When: 2026-11-29T00:00:00Z
+When: 2026-11-30T00:00:00Z
 Status: needs review
 ---
 
@@ -11,7 +11,7 @@ Status: needs review
 
 **What may become recognizable when I consider what exceeds—or might exceed—my present grasp, without mistaking the model through which I consider it for the thing itself?**
 
-Together with [**Defining That Which Is Larger**](defining_that_which_is_larger.md), this **Questioning** document expresses **For I Know I Do Not Know** in two complementary practices. *Defining* speaks to the *I Know*: what Openness presently establishes about TWIL. *Questioning* speaks to the *I Do Not Know*: known questions, uncertainties, and possibilities for further inquiry. **The questions gathered here are only those we can presently recognize; they never exhaust the questions that could be asked about TWIL.** Further encounter may reveal questions we have not yet imagined, and this inquiry does not silently change the Foundational Definition.
+Together with [**Defining That Which Is Larger**](defining_that_which_is_larger.md), this **Questioning** document expresses **For I Know I Do Not Know** in two complementary practices. *Defining* speaks to the *I Know*: what Openness presently establishes about TWIL, a deliberately chosen **Mental Model** and **Fiat Form** with a definite identifying relationship. *Questioning* speaks to the *I Do Not Know*: recognized questions, uncertainties, counterexamples, and possibilities for further inquiry, including whether this classification remains adequate. **The questions gathered here are only those we can presently recognize; they never exhaust the possible questions about TWIL.** Questions may challenge the present definition, but do not silently revise it.
 
 ## The First-Person Beginning
 
@@ -30,6 +30,19 @@ Together with [**Defining That Which Is Larger**](defining_that_which_is_larger.
 - If someone claims to know everything relevant to an encounter, what might challenge that claim without requiring artificial doubt?
 - When might TWIL add little to an investigation that is already clearly grounded and well understood?
 
+## Does TWIL Need Fiat Anchor or Anchored Ambiguity?
+
+The current [**Defining That Which Is Larger**](defining_that_which_is_larger.md) treats TWIL as a deliberately chosen **Mental Model** and **Fiat Form**, with an intelligible, specifically chosen relationship of exceeding. These questions examine that classification without reopening the official definition by implication.
+
+- Is TWIL's identifying relationship sufficiently definite that further uncertainty concerns its *applications and referents*, rather than its *meaning*?
+- Does being a Mental Model whose particular referents are unknown make the kind of model itself ambiguous? Why would it?
+- What exact choice of conceptual *membership or boundary* would merit classifying TWIL as a **Fiat Anchor**, beyond the general fact that its form was deliberately chosen?
+- Under a broader formal definition of **Fiat Anchor**, might TWIL qualify technically while not benefiting from that label in its introductory classification?
+- Would **Anchored Ambiguity** permit genuinely further compatible meanings of TWIL, or merely name the model's many applications?
+- Is there any actual uncertainty about TWIL's *is-ness* as a model of a relationship of exceeding? Could future encounter disclose one?
+- Does the direct-definition format leave full room for speculation, critique, and the emergence of questions that cannot yet be formulated?
+- How should a change of classification be handled if a future Conceptual Revision reveals a genuinely arbitrary boundary?
+
 ## The Chosen Model and Its Possible Referents
 
 The model is intentionally formed. Whatever it helps us contemplate need not be.
@@ -38,7 +51,7 @@ The model is intentionally formed. Whatever it helps us contemplate need not be.
 - Does the name *larger* inadvertently invite assumptions of superior worth, greater authority, or benevolence?
 - When does a useful representation begin to govern what observations are allowed to count?
 - How can I distinguish a meaningful analogy from an assertion about the existence or capacities of its referent?
-- What would warrant revising TWIL's anchor rather than adopting a separate model?
+- What would warrant revising TWIL's defining relationship rather than adopting a separate model?
 
 ## Standpoints, Experience, and Analogical Projection
 
@@ -129,10 +142,10 @@ A Concept that once depended on an inherited explanation becomes recognizable th
 
 ## Questions About the Foundational Definition
 
-- Does the anchor establish enough to distinguish TWIL from [**The Mystery**](../../../../foundational/capabilities/projecting/definitions/defining_the_mystery.md), an unnamed unknown, and the ordinary recognition that human knowledge is limited?
+- Does the definition establish enough to distinguish TWIL from [**The Mystery**](../../../../foundational/capabilities/projecting/definitions/defining_the_mystery.md), an unnamed unknown, and the ordinary recognition that human knowledge is limited?
 - Should a proposed *referent* be possible rather than merely imaginable, and who could establish that boundary?
 - Does generalization beyond the first-person beginning preserve the model's meaning across all proposed standpoints?
-- Could a future encounter show that the present anchor is too broad or too narrow?
+- Could a future encounter show that the present definition is too broad or too narrow?
 - Which of the named internal distinctions are indispensable for recognizing TWIL itself, and which remain fruitful applications within its unfolding?
 - Can TWIL's place in Transcendent Openness remain recognizable without implying that every application produces [**Transcendence**](../../../../generative/capabilities/valuing/definitions/defining_transcendence.md)?
 
