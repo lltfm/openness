@@ -35,13 +35,14 @@ What is **That Which Is Larger**?
 
 **That Which Is Larger** (**TWIL**) is a deliberately chosen [**Mental Model**](../../../../philosophical/capabilities/projecting/definitions/defining_mental_models.md), established as a [**Fiat Anchor**](../../../../generative/capabilities/creating/definitions/defining_fiat_anchor.md) with [**Anchored Ambiguity**](../../../../generative/capabilities/imagining/definitions/defining_anchored_ambiguity.md), belonging primarily to **T — Transcendent Openness**. Its name invites consideration of possibilities beyond a standpoint’s present grasp without assigning a privileged explanation to them.
 
+The companion [**Questioning That Which Is Larger**](questioning_that_which_is_larger.md) expresses the *I Do Not Know* of **For I Know I Do Not Know**: the questions, limits, and possibilities that remain open about TWIL. This **Defining** document expresses the *I Know*: what Openness can presently articulate and establish through its chosen anchor and supporting distinctions. Together they hold present understanding and its incompleteness in view, without claiming that either is final.
+
 ### Example Speculations
 
 - Perhaps there is more to a river, a forest, or the universe than I can presently understand?
 - Perhaps there is more to my own inner Self than I have yet discovered?
-- Perhaps an encounter with another could reveal something neither of us imagined?
-
-[*But also perhaps more?*](questioning_that_which_is_larger.md)
+- Perhaps an encounter with another could reveal something neither of us could have imagined?
+- *But also perhaps more?*
 
 ## The Definition Unfolded
 

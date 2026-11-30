@@ -11,7 +11,7 @@ Status: needs review
 
 **What may become recognizable when I consider what exceeds—or might exceed—my present grasp, without mistaking the model through which I consider it for the thing itself?**
 
-[**Defining That Which Is Larger**](defining_that_which_is_larger.md) establishes **That Which Is Larger (TWIL)** as a deliberately chosen [**Mental Model**](../../../../philosophical/capabilities/projecting/definitions/defining_mental_models.md) and [**Fiat Anchor**](../../../../generative/capabilities/creating/definitions/defining_fiat_anchor.md) with [**Anchored Ambiguity**](../../../../generative/capabilities/imagining/definitions/defining_anchored_ambiguity.md). This companion curates questions about its applications, limits, and possible further meanings. The questions do not silently enlarge its anchor or establish any imagined referent.
+Together with [**Defining That Which Is Larger**](defining_that_which_is_larger.md), this **Questioning** document expresses **For I Know I Do Not Know** in two complementary practices. *Defining* speaks to the *I Know*: what Openness presently establishes about TWIL. *Questioning* speaks to the *I Do Not Know*: known questions, uncertainties, and possibilities for further inquiry. **The questions gathered here are only those we can presently recognize; they never exhaust the questions that could be asked about TWIL.** Further encounter may reveal questions we have not yet imagined, and this inquiry does not silently change the Foundational Definition.
 
 ## The First-Person Beginning
 
