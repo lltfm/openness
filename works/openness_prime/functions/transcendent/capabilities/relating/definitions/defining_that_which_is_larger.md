@@ -21,9 +21,9 @@ Status: needs review
 
 *But let us faithfully render the shadow of "that which is larger".*
 
-*So that we may imagine all which it might be.*
+*So that we may imagine all which it might be,*
 
-*And return to re-imagining it again, and again, and again.*
+*and return to re-imagining it again, and again, and again.*
 
 ## Foundational Definition
 
@@ -111,11 +111,11 @@ Proximity may be physical, emotional, historical, imaginative, or practical. A d
 
 ### Transcendence and the Mysterious Gift
 
-[**Transcendence**](../../../../generative/capabilities/valuing/definitions/defining_transcendence.md) may involve exceeding an earlier limitation of understanding, imagination, relationship, capacity, or becoming. Employing TWIL does not guarantee it.
+**TWIL offers a possible way toward [Transcendence](../../../../generative/capabilities/valuing/definitions/defining_transcendence.md).** When an encounter overwhelms or exceeds our present understanding, TWIL invites us to attend to **TWIL's Shadow**—what is encountered, experienced, or evidenced—and recognize the **Rendering** through which we interpret it. **Self-Honesty** and **Discernment** help us examine what we have observed, imagined, inferred, or inherited, allowing new explanations and more faithful Renderings to emerge. When this changes the limits of our understanding, imagination, relationship, capacity, or becoming, we may experience **Transcendence**.
 
-An unforeseen contribution may be called a **Mysterious Gift** without establishing a supernatural giver, deliberate benevolence, or deserved reward. Its consequences may be good, harmful, mixed, delayed, or unknown. [**The Fruit of a Possibility**](../../../../generative/capabilities/valuing/definitions/defining_the_fruit_of_a_possibility.md), [**The Fruit of Further Possibility**](../../../../generative/capabilities/valuing/definitions/defining_the_fruit_of_further_possibility.md), and **Fruitional Discernment** examine what followed and what remains possible. Growth after adversity does not justify the adversity.
+**The Mysterious Gift** is an unforeseen contribution that becomes available through an encounter or relationship: an unexpected insight, a newly recognized possibility, another perspective, or something that emerges beyond what anyone anticipated. TWIL helps us become receptive to such gifts by noticing what our earlier Rendering could not contain. A Mysterious Gift may open further possibilities without being something we could have planned, commanded, or fully explained.
 
-The bee's visit may enable pollination and future fruit, but neither visitor nor tree commands everything that may follow. The encounter invites possibility; its fruit is not promised.
+In the tree allegory, the flower's trembling is a **Shadow** of an encounter the imagined tree cannot fully grasp. A new **Rendering** may become possible, while the bee's visit may also bring pollination and future fruit—an unforeseen **Mysterious Gift**. [**The Fruit of a Possibility**](../../../../generative/capabilities/valuing/definitions/defining_the_fruit_of_a_possibility.md), [**The Fruit of Further Possibility**](../../../../generative/capabilities/valuing/definitions/defining_the_fruit_of_further_possibility.md), and **Fruitional Discernment** help us examine what actually follows. Neither Transcendence nor beneficial fruit is guaranteed, and growth after harm does not make the harm necessary or justified.
 
 ## Experiential Derivation: My Self → TWIL → Possible Applications
 
@@ -147,7 +147,7 @@ These movements can overlap, recur, or develop in another order. They distinguis
 
 **My standpoint versus another standpoint.** The anchor begins with **My Self**; **Experiential Generalization** permits broader use; **Analogical Projection** represents a particular other standpoint. Specify whose grasp, and when, where this matters. The other's experience is not directly possessed through projection.
 
-**Concept versus model use versus referent.** The canonical definition establishes TWIL's meaning. Its adoption may organize someone's expectations and responses, but does not establish identical inner mechanisms in all users. Neither the defined model nor an imaginal application is the river, person, deity, or other referent considered through it.
+**Concept, Shadow, Rendering, and proposed referent.** TWIL names the chosen Mental Model; applying it means considering, from a specified standpoint, what may exceed present understanding—not deciding in advance what that something is. For example, at a séance, a medium's audible words and observable behavior may be examined as TWIL's Shadow, while a deceased spirit is speaking through the medium is an imaginal-objective-reality Rendering that attributes a possible source to the encounter. The Rendering may faithfully describe an independently existing immaterial referent, or another explanation may better account for what occurred; neither the experience alone nor the act of interpreting it establishes or excludes the proposed spirit.
 
 **Contemplation versus encounter.** Considering a possibility does not establish that its proposed source has manifested. A genuine experience does not establish which explanation of its source is true.
 
@@ -173,19 +173,21 @@ These movements can overlap, recur, or develop in another order. They distinguis
 
 **TWIL versus Transcendence or Mysterious Gift.** TWIL is a model for considering exceeding; Transcendence is a possible movement beyond a prior limit; a Mysterious Gift is an interpretation of an unanticipated contribution. None follows automatically from the others.
 
-**Openness to inquiry versus ambiguity of meaning.** TWIL permits indefinitely many questions and possible applications, but these do not silently alter its defined relationship of exceeding. A proposed new identity requires explicit **Conceptual Revision**, not a presumption that every uncertainty is already part of its defining meaning.
+**Openness to inquiry versus ambiguity of meaning.** TWIL permits indefinitely many possible applications, but these do not silently alter its defined relationship of exceeding. A proposed new definition requires explicit **Conceptual Revision**.
 
 ## Relationship to Openness
 
-**G — Generative Openness.** **Fiat Form** makes TWIL's deliberately chosen identity explicit. **Mental Models**, **Experiential Derivation**, **Experiential Generalization**, **Analogical Projection**, and **Saltem Hoc** illuminate its development and possible applications. **Fiat Anchor** and **Anchored Ambiguity** remain useful comparison concepts, but TWIL does not require the latter as its formal classification. Renderings may become **Transformative Art**, while **Recursive Becoming** and **Fruitional Discernment** examine how a chosen model changes future understanding and possibilities.
+In **The Symbolic Tree of Openness**, **F** is the seed, **G** the roots, **P** the trunk, **S** the branches, leaves, and crown, and **T** the flower, fruit, and propagated seed. **TWIL** belongs primarily to **T — Transcendent Openness**, while its experiential beginning and further uses draw on all five functions.
 
-**P — Philosophical Openness.** **The Mystery**, **Self-Honesty**, **Discernment**, **Epistemic Groundedness**, and **Epistemic Hospitality** help distinguish model, standpoint, encounter, interpretation, and justification. **Suspending Judgment** remains compatible with overwhelmingly preferred, well-supported accounts. **Faithful Rendering** commits inquiry to truthfulness rather than the defense of a preferred story.
+**F — Foundational Openness (the Seed).** **My Self**, **My Awareness**, and **My Self-Confession of Not-Knowing** provide TWIL's first-person beginning: a standpoint that encounters something, recognizes limits to its present grasp, and remains able to inquire. **The Mystery** gives a name to what is not yet known or fully understood; **Self-Honesty** and **Epistemic Hospitality** support attention to the encounter without substituting an inherited or preferred explanation for it.
 
-**S — Spiritual Openness.** Attention, contemplation, feeling, and **Love** may deepen the meaning of encounters. **Perspective-Taking** and **Preferential Inhabitation** permit exploration of psychological, mythic, and spiritual possibilities without requiring belief in their ultimate truth. An experience may be significant before its source is settled.
+**G — Generative Openness (the Roots).** **Fiat Form** names TWIL's deliberate conceptual formation. **Experiential Derivation** and **Experiential Generalization** clarify its beginning and wider use; **Analogical Projection** and **Perspective-Taking** support possible applications to other standpoints. **Fiat Anchor** and **Anchored Ambiguity** remain useful comparisons, not required classifications of TWIL. **Saltem Hoc**, **The Marriage of Truth and Beauty**, and **Transformative Art** may help express and explore what is encountered; **Recursive Becoming**, **The Fruit of a Possibility**, and **The Fruit of Further Possibility** help examine and value what may emerge from it.
 
-**T — Transcendent Openness.** TWIL belongs primarily to T because it offers a way of approaching encounters and relationships through which unforeseen possibilities may emerge. **What Arises Between**, Shadow, Rendering, Transcendence, and the Mysterious Gift distinguish aspects of this inquiry without promising transformation or positing a hidden agent.
+**P — Philosophical Openness (the Trunk).** **Mental Models** situates TWIL among recognizable ways of organizing interpretation. **Perspectivity**, **Imaginality**, and **Real and Reality** help distinguish an encountered **Shadow**, the standpoint-bound or imaginal-objective **Rendering** offered of it, and any proposed referent. **Discernment**, **Epistemic Groundedness**, and **Suspending Judgment** examine competing explanations on their respective grounds. A more faithful account may revise a Rendering without dismissing what was genuinely experienced, observed, or responsibly reported.
 
-**The Marriage of Truth and Beauty** brings perception, reason, feeling, intuition, and imagination into responsible expression. Beauty can reveal a question and make an account memorable; it cannot by itself settle whether that account is true.
+**S — Spiritual Openness (the Branches, Leaves, and Crown).** **Love**, **Personal Responsibility**, and the aspiration of **The Noble Heart** may shape how a person attends and responds when an encounter exceeds present understanding. Contemplation, care, and freely chosen exploration can deepen a relationship to an experience while preserving uncertainty, discernment, and protective boundaries. A spiritual Rendering may be meaningfully considered without requiring belief that its proposed source has been established.
+
+**T — Transcendent Openness (the Flower, Fruit, and Propagated Seed).** TWIL belongs primarily to T's work of **Relating**. Attending to **TWIL's Shadow**, recognizing and testing a **Rendering**, and aspiring toward **Faithful Rendering** can open new understanding or possibility. **What Arises Between** names what may emerge through relationship. This movement offers a possible path toward **Transcendence**, or toward recognizing an unforeseen contribution as a **Mysterious Gift**; neither is assured, and what follows may provide another beginning rather than a final answer.
 
 ## Naming and Usage
 
@@ -207,77 +209,79 @@ These movements can overlap, recur, or develop in another order. They distinguis
 
 ## Examples
 
-### Example — The Bee and the Tree
+These applications of **TWIL** move among first-person, second-person, shared, attributed, and deliberately unbound standpoints. **Shadow** draws attention to what is experienced, observed, or responsibly reported; **Rendering** draws attention to the account brought to it; **Faithful Rendering** asks how that account can remain answerable to **Self-Honesty**, evidence, and further encounter. The distinctions are examinable movements, not compulsory stages or access to interpretation-free experience. In these illustrative scenarios, the reader should notice **whose** experience and **whose** Rendering are at issue.
 
-A reader imagines a bee settling upon a tree's flower. The flower bends and trembles; the reader projects a standpoint onto the tree, then imagines it wondering whether a bee, wind, or another visitor caused the movement.
+### Example — The Reader, The Bee and the Tree
 
-**TWIL** is the reader's chosen model of what exceeds that projected standpoint. The flower's response illustrates **Shadow**; the imagined explanation illustrates **Rendering**. The tree does not thereby acquire demonstrated human-like thought or subjective Awareness. Pollination may make future fruit possible, but neither visitor nor tree commands the outcome.
+A reader imagines a bee settling on a flower and imagines the branch trembling. The reader then imagines the movement *from the tree's standpoint*: a touch without the human concept of “bee.” The observed movement is available as **Shadow** to the reader; *a visitor has arrived* is a possible **Rendering** within the projected allegory. **TWIL** makes recognizable what could exceed that imagined standpoint. A **Faithful Rendering** distinguishes what was observed from what the reader supplied through imagination; it does not claim firsthand access to a tree's subjective life.
 
 ### Example — A Tsunami Across Human Epochs
 
-People witness a tsunami's rising water, force, and consequences. These are features of an encounter examined through **Shadow**. Its causes may exceed the witnesses' present understanding. Different historical explanations have invoked divine displeasure, warnings, weather, or geological processes; no single account should be imputed to every earlier community.
-
-Modern inquiry can investigate undersea earthquakes, landslides, and other mechanisms. These scientific **Renderings** differ in evidential support from supernatural explanations. **Faithful Rendering** seeks to convey the strongest warranted account without bending observation to satisfy authority or tradition.
+A coastal witness sees water withdraw, hears a roar, and watches a destructive surge arrive. Those events are examined as **Shadow** from that person's standpoint. A warning, divine displeasure, or an unfamiliar natural event may become a **Rendering**, depending on the explanations available; no single belief should be attributed to every earlier community. Centuries later, a researcher encounters deposits, seismic records, and inherited testimony—different, partly mediated **Shadows**—and develops a geological **Rendering** involving an undersea earthquake or landslide. **Faithful Rendering** preserves what witnesses reported while comparing explanations with their evidence, without treating every account as equally warranted.
 
 ### Example — Heat in a Dark Room
 
-A person feels warmth without seeing its source. The warmth is experienced; *a stove behind me* is a possible **Rendering**. Another source might explain it. Safely gathering evidence can refine the interpretation without denying the initial sensation or pretending its cause was already known.
+I feel warmth in a dark room but cannot see its source. The sensation is my encountered **Shadow**; *a stove is nearby* is an initial **Rendering**. Through **TWIL**, I notice what might exceed that explanation. When the light reveals warm air coming from a vent, I revise my account. A **Faithful Rendering** retains the original warmth as experienced and corrects its proposed source. The first explanation could be wrong without the sensation being unreal.***
 
-### Example — Pretending, Deception, and the Unseen Mask
+### Example — Pretending, Deception, and the Unseen Mask***
 
-Someone hears gracious words yet feels unease. The words, gestures, and feeling are aspects of the encounter; *this person is pretending* is a **Rendering** whose justification remains open. The person may attend to behavior over time, context, contradictions, and their own fears. A felt warning deserves attention without automatically proving another's motives. **Protective boundaries do not require a verdict on hidden intentions.**
+You hear reassuring words, notice a promise go unfulfilled, and feel uneasy. The words, conduct, and feeling are encountered from **your** standpoint as **Shadow**; *this person is pretending* is your **Rendering**, not direct access to someone else's intention. **TWIL** helps you consider what may remain ungrasped about the other person, the circumstances, and your own fears. A more **Faithful Rendering** compares statements with actions and seeks clarification where safe, without inventing motives. You may establish protective boundaries without first proving deliberate deception.
 
 ### Example — Glossolalia and a Rendering of Presence
 
-During religious worship, participants report a powerful sense of presence. Someone speaks unfamiliar sounds; another offers an interpretation understood within the congregation as a translation. The reported experience, audible speech, and subsequent words can be examined as features of an encounter and its **Rendering**.
+During worship, a participant hears unfamiliar sounds, feels a powerful atmosphere, and listens as another person offers what the congregation calls a *translation*. These sounds, utterances, and reported feelings are accessible as **Shadows** from different standpoints. *A spiritual message was translated* is one **Rendering**; cultural, linguistic, and psychological accounts offer other ways of understanding the encounter. An observer who was not present encounters testimony or a recording rather than the participant's firsthand feeling. **Faithful Rendering** respects what people report while distinguishing the offered interpretation from independently verified translation and weighing relevant evidence.
 
-The participant's term *translation* does not independently establish a foreign-language message. Religious, psychological, and cultural explanations have different grounds. **Faithful Rendering** preserves what participants experienced and said while distinguishing their interpretation from a verified account of its source.
+### Example — A Séance, a Spirit, and a Debunked Rendering
+
+At a séance, a grieving participant hears a medium speak in an altered voice and disclose apparently private details about a deceased relative. The words, gestures, and participant's responses are the encountered **Shadow**. *My relative's spirit speaks through the medium* becomes an imaginal-objective **Rendering** of their possible source. **TWIL** allows the participant to contemplate that possibility without declaring it established.
+
+Later, an investigator examines a recording showing an accomplice supplying information from public family posts, and the medium admits staging the voice. These additional encounters support another **Rendering**: **this particular séance was deceptive**. A **Faithful Rendering** acknowledges why the first explanation seemed persuasive and why the later one is now better supported. The debunking can settle an important question about this event without deciding whether spirits can exist or what caused other purported séance encounters.
 
 ### Example — AI, Aliens, and Unfamiliar Phenomena
 
-A person encounters surprising AI output or examines a report of an unidentified aerial phenomenon. The observable output or responsibly documented report may be examined through **Shadow**; explanations involving software behavior, observation error, unfamiliar natural processes, or extraterrestrial intelligence are candidate **Renderings**.
-
-*Unidentified* does not mean *extraterrestrial*, and surprising AI behavior does not establish consciousness. Neither does the TWIL model forbid extraordinary possibilities from being investigated.
+A developer reads an AI system's unexpectedly persuasive answer; a different observer watches a strange light and shares a recording. The developer directly encounters the output; the person viewing the uploaded video encounters a **mediated record**, not the original light. These are different **Shadows**, each limited by its standpoint. *The AI understands exactly as a human does* and *the light is an extraterrestrial craft* are possible **Renderings**, not observed facts. **TWIL** helps each inquirer notice the limits of current grasp. A **Faithful Rendering** tests software behavior, observation conditions, alternative identifications, and additional evidence without turning surprise into proof of consciousness or extraterrestrial origin.
 
 ### Example — Cosmic History and the Evolution of Life
 
-Cosmological observations and biological evidence offer partial access to processes extending far beyond one person's experience. Scientific theories are **Renderings** accountable to evidence, method, and scope. Evolution's substantial evidential grounding should not be flattened into the same status as unsettled questions about life's earliest origins—or unverified metaphysical explanations. TWIL permits contemplating all three without confusing them.
+Researchers examine telescope spectra, fossil strata, genetic comparisons, and measurements collected by other observers. Each works from particular instruments, records, and methods; none directly experiences the entire history under investigation. These accessible traces and reports are **Shadows** through which **TWIL** can make the limits of a standpoint recognizable. Scientific accounts of cosmic history and biological evolution are **Renderings** tested against converging evidence. **Faithful Rendering** preserves the strong grounds for evolutionary conclusions while distinguishing them from more unsettled questions about life's earliest origins and from metaphysical possibilities unsupported by those measurements. Partial access can still yield substantial knowledge.
 
 ### Example — The Subconscious, Family History, and Ancestry
 
-A strong emotional response may prompt inquiry into remembered events, bodily patterns, family stories, and ancestral circumstances. The feeling is experienced; its proposed history may be partly inferred. Psychological, personal, and symbolic **Renderings** can be explored without treating every explanation as equally supported or a recovered feeling as proof of a particular past event.
+A familiar smell brings me sudden fear and an indistinct memory. A relative later tells a story about our family. My sensations and recollections are firsthand **Shadow**; the relative's testimony is an additional, mediated encounter, not my firsthand access to the past. *This fear comes from inherited family trauma* is one **Rendering**; personal learning and other causes remain possible. **TWIL** makes that ungrasped history available for inquiry. A **Faithful Rendering** compares memories, testimony, and independently available information without taking an intense feeling as proof of a particular forgotten event or ancestral mechanism.
 
 ### Example — A City or Economy
 
-A person participates in a city without observing all its decisions, infrastructures, histories, and relationships. A disruption or act of cooperation can disclose something of this larger organization. Maps, economic models, and stories are different **Renderings**; the city need not be one conscious being for its interactions to exceed any participant's grasp.
+Across a city, market shelves empty while trucks wait at a distribution center; delivery notices circulate, neighbors speculate, and officials issue a statement. Shortages reach different neighborhoods at different times. *The city is failing* spreads as an explanation, while a temporary logistics disruption offers another. Each **Rendering** gathers some of the visible and reported **Shadows** into a larger story. **TWIL** makes recognizable the wider system exceeding any one participant's grasp; a **Faithful Rendering** compares records, affected people's testimony, and alternative causes before treating a citywide explanation as warranted.
+
+**Perspectival disclosure.** The preceding paragraph deliberately adopts an *unbound imaginal-objective-reality* standpoint: it narrates several places at once without inhabiting any one shopper's, driver's, or official's firsthand experience. Its apparent overview is an **imaginal Rendering** assembled for the reader, not an all-seeing report. A shopper's empty shelf, a driver's queue, and an official's records would each provide different, partial encounters; the narrative must not conceal that movement of perspective.***
 
 ### Example — The Full History of Another Life
 
-A friend falls silent during a difficult conversation. The silence is encountered; *my friend is angry* is an interpretation. The friend's memories, motives, and circumstances exceed the listener's account. Further listening may improve understanding without granting direct possession of the friend's first-person life.
+During a difficult conversation, a friend goes silent. From the listener's standpoint, the pause, the friend's expression, and the listener's own worry are available as **Shadow**. *My friend is angry with me* is the listener's first **Rendering**. Through **TWIL**, the listener recognizes memories and circumstances they cannot directly access. When the friend later describes receiving distressing news, that testimony permits a more **Faithful Rendering**, though it does not grant possession of the friend's inner life. Listening changes the interpretation while preserving the other's privacy.
 
 ### Example — Egregores, Astrology, and the Collective Unconscious
 
-Someone explores an egregore, an astrological account, or the collective unconscious as a possible way of understanding patterns beyond an individual's grasp. Such **Renderings** may be symbolic, psychological, social, or metaphysical. Their expressive meaning does not establish their proposed causal mechanisms. Nor does being a chosen concept alone prove a referent impossible. Specific claims remain answerable to relevant evidence, including absent effects they predict.
+A member of a group sees participants act in striking unison; a reader notices recurring images across several stories; another person is offered an astrological chart explaining recent events. The behaviors, texts, chart, and personal responses are encounters available as **Shadows** from different standpoints. *An egregore directs the group*, *the collective unconscious produces these images*, and *planetary positions cause the events* are distinct **Renderings** that **TWIL** permits people to contemplate. **Faithful Rendering** distinguishes symbolic or psychological usefulness from claims about independently operating causes and investigates relevant evidence, including failed predictions. Imaginal description neither proves nor rules out a proposed referent.
 
 ### Example — Gods, Spirits, and Possible Beings
 
-Someone contemplates God, a goddess, an angel, ghost, or unfamiliar intelligence without claiming an encounter. TWIL can organize this contemplation **without an actual Shadow being established**. If a felt presence is later reported, its reality as an experience differs from the truth of any proposed cause. A spiritual account may be considered, investigated, or preferentially inhabited without being certified by the feeling's intensity.
+A reader studies an account of an angel, imagines a deity, and hears a neighbor describe an encounter with a spirit. The reading, imagining, and neighbor's testimony are genuine experiences of **information and imagination** from the reader's standpoint; they are **not** a firsthand **Shadow** of the proposed beings. The reader's imagery and the neighbor's explanation are distinguishable **Renderings**. Through **TWIL**, both possible referents and the limits of access may be contemplated. **Faithful Rendering** identifies what was imagined, what another person reported, and what—if anything—has been independently established, without closing inquiry by definition.
 
 ### Example — A Felt Presence and Its Faithful Rendering
 
-An unexpected feeling of presence arises during contemplation. A **Faithful Rendering** might say: *I experienced a vivid sense of presence, but I do not know its source.* The person may explore spiritual, psychological, and other possibilities while preserving the experience's significance and its unresolved explanation.
+While alone in contemplation, I feel a vivid presence and notice my breathing change. Those sensations are my encountered **Shadow**. *A spirit is near* is one **Rendering**; psychological or physiological explanations may be others. **TWIL** invites me to notice that the experience exceeds my present explanation without dismissing it. A **Faithful Rendering** might begin: *I experienced a strong sense of presence, but I do not yet know its source.* That account preserves the encounter's significance while leaving the proposed cause open to further Discernment.
 
 ### Example — An Unexpected Collaboration
 
-Two people meet to exchange ideas and discover a project neither had imagined in its resulting form. Their actual conversation and work can be examined through **Shadow**; their accounts of what occurred are **Renderings**. **What Arises Between** names the new relational possibility without declaring the relationship a separate mind or guaranteeing its success.
+We meet to exchange ideas. One colleague asks an unanticipated question; another sketches a response, and together we develop a project neither had previously imagined in its resulting form. Our words, drawings, and work are encountered **Shadows**, though each of us remembers them from a different standpoint. *The project was waiting to be discovered* is one poetic **Rendering**; *we created something through the encounter* is another. Through **TWIL**, we consider what exceeded our earlier grasp. **Faithful Rendering** acknowledges both contributions and the uncertain outcome. **What Arises Between** names the relational possibility without making our collaboration a separate mind.***
 
 ### Example — The Misleading Rendering
 
-A narrator accurately quotes a witness but omits context that reverses the words' apparent meaning. The quotation is factually real; the selected account is misleading. **Faithful Rendering** demands more than the literal accuracy of fragments. A candidly fictional poem, by contrast, need not be a factual report to be faithful to its expressive purpose.
+A witness gives an answer with an important qualification. A reporter quotes one sentence accurately but omits the qualifying words; a reader sees the headline and concludes that the witness endorsed its claim. The witness's recorded answer and the published excerpt are distinct **Shadows** accessible through testimony and text, but *the witness endorsed that claim* is a misleading **Rendering** encouraged by the omission. **TWIL** invites the reader to consider what the excerpt leaves beyond their grasp. A more **Faithful Rendering** restores the context and distinguishes an accurate fragment from a truthful account. A disclosed fictional poem need not make factual claims to be faithful to its expressive purpose.***
 
 ### Example — A Harmful Relationship and Its Limits
 
-A person recognizes coercion and leaves a harmful relationship. Its full history may exceed their grasp, but enough can already be known to justify withdrawal. New capacities or relationships may emerge later without making the coercion necessary, benevolent, or owed gratitude. TWIL does not require further proximity.
+A person repeatedly hears threats, experiences isolation, and fears further harm. The words, conduct, and reactions are encountered **Shadow** from that person's standpoint; *this relationship is coercive* is a **Rendering** that can be examined against the pattern of behavior. **TWIL** acknowledges that the other person's full intentions and history may remain unknown. A **Faithful Rendering** attends to what can be substantiated without minimizing harm or inventing hidden motives. The person may leave and seek protection on the evidence already available. Any later growth does not make the coercion necessary, benevolent, or deserving of gratitude.***
 
 ## Boundary
 
