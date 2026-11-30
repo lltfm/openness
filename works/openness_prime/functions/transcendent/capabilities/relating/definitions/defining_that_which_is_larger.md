@@ -35,13 +35,11 @@ What is **That Which Is Larger**?
 
 The companion [**Questioning That Which Is Larger**](questioning_that_which_is_larger.md) expresses the *I Do Not Know* of **For I Know I Do Not Know**: the questions, limits, and possibilities that remain open about TWIL. This **Defining** document expresses the *I Know*: what Openness can presently articulate and establish through its chosen defining relationship and supporting distinctions. Together they hold present understanding and its incompleteness in view, without claiming that either is final.
 
-### Illustrative Applications
+### Example Application
 
-- A river, forest, or the universe may exceed my present understanding without the model specifying exactly what remains unknown.
-- My own inner life may have dimensions I have not discovered; the model makes this relationship available for consideration, without asserting a particular hidden structure.
-- An encounter with another may disclose or create something neither participant had anticipated.
+**A river.** I stand beside a river, watching its current and hearing its sound. I recognize that these encounters cannot reveal all that the river *is*, and apply **TWIL** to that exceeding. I attend to these sights and sounds as **TWIL's Shadow**, and notice my **Rendering**—the *imaginal-objective-reality* account I form of “the river,” shaped partly by expectations and inherited stories. Through **Self-Honesty**, I examine where that account may be incomplete or misleading, especially when what I encounter conflicts with what I have been told, and aspire toward a **Faithful Rendering**. *What else might be true of this river?*
 
-These are possible **applications** of TWIL's defined relationship, not alternative meanings of the model. *What other applications might become recognizable?*
+Other applications and their limits are developed in **Examples** below.
 
 ## The Definition Unfolded
 
