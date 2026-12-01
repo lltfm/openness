@@ -20,7 +20,7 @@ In the spirit of **For I Know I Do Not Know**, this document explores questions 
 - How can fear, insecurity, pride, ambition, attachment, and survival interact with the desire to dominate?
 - Can an institutional role cultivate the desire even if its occupant initially sought only to serve?
 - What difference is there between wanting agreement, wanting influence, wanting obedience, and wanting another person's freedom to end?
-- When does an ordinary desire to affect a shared outcome become The Libido Dominandi?
+- When does an ordinary desire to affect a shared outcome become **The Libido Dominandi**?
 
 ## The Unchosen Desire
 
@@ -28,7 +28,7 @@ In the spirit of **For I Know I Do Not Know**, this document explores questions 
 - If such a desire arises, which responses, if any, become available for deliberate choosing?
 - Can someone acknowledge a strong controlling desire without acting upon it?
 - Might resistance to domination itself become a desire to control the one who dominates?
-- What does **Self-Honesty** reveal before a person can name the source of their desire?
+- What does [**Self-Honesty**](../../../../foundational/capabilities/cultivating/definitions/defining_self_honesty.md) reveal before a person can name the source of their desire?
 
 ## The Forms That Make Domination Possible
 
@@ -51,6 +51,8 @@ In the spirit of **For I Know I Do Not Know**, this document explores questions 
 
 ## The Libido Dominandi and Blind Certainty
 
+- How might [**Blind Certainty**](../../../../philosophical/capabilities/recognizing/definitions/defining_blind_certainty.md) accompany the desire to dominate, and how might either occur without the other?
+
 - Can a manipulator fully understand the falsehood of a tactical lie while remaining blindly certain of their larger entitlement to govern?
 - May a person be blindly closed to correction yet have no desire to control anyone else?
 - Could someone openly admit their desire to dominate and still be unable to recognize another form of closedness?
@@ -69,10 +71,10 @@ In the spirit of **For I Know I Do Not Know**, this document explores questions 
 ## Teaching Through Dominating
 
 - When does a dominating person reinterpret the harm they have caused as a necessary lesson for the person harmed?
-- Can a later gain in Discernment be evidence that the earlier deception was justified, or only evidence of the learner's response to it?
+- Can a later gain in [**Discernment**](../../../../philosophical/capabilities/discerning/definitions/defining_discernment.md) be evidence that the earlier deception was justified, or only evidence of the learner's response to it?
 - What would distinguish a genuine educational intention from a post-hoc excuse for control?
 - How does the possibility of voluntary teaching challenge the claim that a harmful *initiation* was indispensable?
-- Can a person who genuinely believes their methods benefit others still exhibit The Libido Dominandi?
+- Can a person who genuinely believes their methods benefit others still exhibit **The Libido Dominandi**?
 
 ## Encounters Worth Curating
 
@@ -88,7 +90,7 @@ A leader repeatedly revises an account whenever it no longer secures compliance.
 
 Someone declines to take charge of a vulnerable group. Is that relinquishment of control, a failure of care, or an acknowledgment of their actual capacity?
 
-### The wish within My Self
+### The wish within My Self (first-person)
 
 I notice myself imagining ways to make a critic concede. What has been encountered? What has merely been imagined? What, if anything, will I choose to enact?
 
@@ -106,7 +108,7 @@ Members repeat a misleading story. Some believe it, some know it is misleading, 
 
 ## Ethical Questions Held Separately
 
-What commitments does Openness choose when it recognizes this desire? How far should a person attempt to relinquish control? When is intervention warranted against coercion? [**The Ethics of Choosing**](../../../../philosophical/ethics/the_ethics_of_choosing.md) and [**The Ethics of Allowing**](../../../../philosophical/ethics/the_ethics_of_allowing.md) articulate adopted preferences without making them conditions of the Concept's anchor.
+What commitments does Openness choose when it recognizes this desire? How far should a person attempt to relinquish control? When is intervention warranted against coercion? [**The Ethics of Choosing**](../../../ethics/the_ethics_of_choosing.md) and [**The Ethics of Allowing**](../../../ethics/the_ethics_of_allowing.md) articulate adopted preferences without making them conditions of the Concept's anchor.
 
 ## Returning to Experience
 
