@@ -1,7 +1,7 @@
 ---
 Originator: gdl
 Contributors: ChatGPT-6
-When: 2026-11-30T00:00:00Z
+When: 2026-12-01T00:00:00Z
 Status: needs review
 ---
 
@@ -29,6 +29,14 @@ Together with [**Defining That Which Is Larger**](defining_that_which_is_larger.
 - Can a standpoint fully grasp a particular subject for a limited purpose while TWIL remains fruitful for other purposes?
 - If someone claims to know everything relevant to an encounter, what might challenge that claim without requiring artificial doubt?
 - When might TWIL add little to an investigation that is already clearly grounded and well understood?
+
+## Why Define TWIL as a Mental Model?
+
+TWIL is especially recognizable as a deliberately chosen [**Mental Model**](../../../../philosophical/capabilities/projecting/definitions/defining_mental_models.md): an interpretive *lens* through which we consider the relationship between a standpoint's present grasp and what exceeds—or might exceed—it. The subject may change while the pattern of interpretation remains. This illustrates the use of [**The Lens of Openness**](../../../../generative/capabilities/imagining/definitions/defining_the_lens_of_openness.md); neither identifying a relationship nor helping us see differently is alone sufficient to classify a concept as a Mental Model.
+
+By contrast, [**Love**](../../../../spiritual/capabilities/loving/definitions/defining_love.md) and [**The Mind**](../../../../philosophical/capabilities/projecting/definitions/defining_the_mind.md) reimagine inherited meanings while preserving their familiar *is-ness*: freely given attention and mental life, respectively. Their chosen delineations make [**Fiat Anchor**](../../../../generative/capabilities/creating/definitions/defining_fiat_anchor.md) with [**Anchored Ambiguity**](../../../../generative/capabilities/imagining/definitions/defining_anchored_ambiguity.md) illuminating. We can form models of either, or imagine distinct *love-like* and *mind-like* lenses for examining resemblance, without redefining the phenomena as models. TWIL's relatively new technical identity affords greater freedom to establish it as an instrument; novelty alone does not determine classification.
+
+TWIL's definite identifying relationship and open applications favor **Mental Model** and [**Fiat Form**](../../../../generative/capabilities/creating/definitions/defining_fiat_form.md). It may technically qualify as a **Fiat Anchor**, but that label adds little unless it illuminates a meaningful choice of boundaries. Uncertainty about what the lens reveals does not itself constitute **Anchored Ambiguity** in the lens. This preference remains open to inquiry and explicit Conceptual Revision.
 
 ## Does TWIL Need Fiat Anchor or Anchored Ambiguity?
 
