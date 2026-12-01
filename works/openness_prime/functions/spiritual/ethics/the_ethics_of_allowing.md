@@ -1,3 +1,10 @@
+---
+Originator: gdl
+Contributors: ChatGPT-6
+When: 2026-12-01T00:00:00Z
+Status: needs review
+---
+
 # The Ethics of Allowing
 
 ## Prelude
@@ -10,7 +17,7 @@
 
 ## Purpose and Status
 
-**The Ethics of Allowing** gathers Openness's **freely offered, revisable ethical commitments** concerning how a Self, group, or institution relates to the autonomy, experiences, and possible becoming of others. It develops the chosen aspiration of **Nonimposition**—to permit the greatest meaningful latitude for another to be as they are—without declaring all influence, authority, or protective constraint to be domination.
+**The Ethics of Allowing** belongs to **S — Spiritual Openness** and gathers Openness's **freely offered, revisable ethical commitments** concerning how a Self, group, or institution relates to the autonomy, experiences, and possible becoming of others. It develops the chosen aspiration of **Nonimposition**—to permit the greatest meaningful latitude for another to be as they are—without declaring all influence, authority, or protective constraint to be domination.
 
 This document states Openness's ethical orientation, not the minimal meaning of **Closedness**, **Blind Certainty**, **The Libido Dominandi**, **The Master Liar**, **The Noble Heart**, or **Personal Responsibility**. A reader can understand those Concepts without adopting this ethics, and remains free to examine or reject the commitments here.
 
@@ -92,7 +99,7 @@ The possibility of full cessation of control remains an ideal for questioning ra
 
 ### 9. Reject imposed initiation through deception
 
-Openness recognizes the continued presence of lies as a feature of human life, but that recognition **does not license choosing to deceive another as a lesson**. The person who deliberately undermines someone's trust, then claims to have initiated them into realism, does not acquire educational authority through the injury. A later good fruit of discernment cannot show that the injury was necessary, nor does it belong to the one who caused it.
+Through [**Preferential Inhabitation**](../../philosophical/capabilities/inhabiting/definitions/defining_preferential_inhabitation.md), Openness chooses to live from the expectation in **The Truth of Lies** that human deception will never finally cease. Inhabiting this possibility **does not license choosing to deceive another as a lesson**. The person who deliberately undermines someone's trust, then claims to have initiated them into realism, does not acquire educational authority through the injury. A later good fruit of discernment cannot show that the injury was necessary, nor does it belong to the one who caused it.
 
 **Allowing prefers learning through honest explanation, freely chosen inquiry, transparent simulations, and meaningful permission to question or refuse.** Voluntary fictional play or an exercise whose nature and limits are understood differs from intentionally concealing a harmful test of another's trust. This distinction may be difficult in practice; calling something an initiation does not establish consent.
 
@@ -112,19 +119,19 @@ Openness must remain examinable through the very distinctions it uses to examine
 
 **Openness rejects the demand that others assent to its ethical aspirations simply because Openness names them.** They are offered for voluntary adoption, independent evaluation, and revision. The legitimacy of a boundary or intervention must be considered through its circumstances, not the virtue claimed by the person enforcing it.
 
-## Allowing and the Six Concepts
+## Allowing and Related Concepts
 
-**[Discernment](../capabilities/discerning/definitions/defining_discernment.md)** makes the facts, grounds, uncertainties, and consequences of a proposed constraint examinable. It cannot guarantee that every ethical tension has one correct solution.
+**[Discernment](../../philosophical/capabilities/discerning/definitions/defining_discernment.md)** makes the facts, grounds, uncertainties, and consequences of a proposed constraint examinable. It cannot guarantee that every ethical tension has one correct solution.
 
-**[Blind Certainty](../capabilities/recognizing/definitions/defining_blind_certainty.md)** makes unnoticed refusal to listen recognizable. Allowing does not make every refusal blameworthy and does not turn another's apparent confidence into proof of their inner state.
+**[Blind Certainty](../../philosophical/capabilities/recognizing/definitions/defining_blind_certainty.md)** makes unnoticed refusal to listen recognizable. Allowing does not make every refusal blameworthy and does not turn another's apparent confidence into proof of their inner state.
 
-**[The Libido Dominandi](../capabilities/recognizing/definitions/defining_the_libido_dominandi.md)** identifies the desire to subordinate. Allowing offers an ethical preference against unnecessary domination, while maintaining a distinction between that desire and ordinary necessary control.
+**[The Libido Dominandi](../capabilities/discerning/definitions/defining_the_libido_dominandi.md)** identifies the desire to subordinate. Allowing offers an ethical preference against unnecessary domination, while maintaining a distinction between that desire and ordinary necessary control.
 
-**[The Master Liar](../../spiritual/capabilities/discerning/definitions/defining_the_master_liar.md)** dramatizes manipulation that manufactures the appearance of willing assent. **[The Noble Heart](../../spiritual/capabilities/discerning/definitions/defining_the_noble_heart.md)** dramatizes an unfinished aspiration to Love and to allow without possessing.
+**[The Master Liar](../capabilities/discerning/definitions/defining_the_master_liar.md)** dramatizes manipulation that manufactures the appearance of willing assent. **[The Noble Heart](../capabilities/discerning/definitions/defining_the_noble_heart.md)** dramatizes an unfinished aspiration to Love and to allow without possessing.
 
-**[Personal Responsibility](../../spiritual/capabilities/choosing/definitions/defining_personal_responsibility.md)** makes first-person agency recognizable, while the ethic protects against treating one's own freedom to choose as ownership of another's.
+**[Personal Responsibility](../capabilities/choosing/definitions/defining_personal_responsibility.md)** makes first-person agency recognizable, while the ethic protects against treating one's own freedom to choose as ownership of another's.
 
-**[The Truth of Lies](../capabilities/recognizing/definitions/defining_the_truth_of_lies.md)** distinguishes deliberate deception, sincere error, inherited stories, and unwitting repetition. Allowing examines how those different relationships can affect meaningful consent, freedom to question, and the consequences of imposing a misleading account.
+**[The Truth of Lies](../capabilities/discerning/definitions/defining_the_truth_of_lies.md)** distinguishes deliberate deception, sincere error, inherited stories, and unwitting repetition. Allowing examines how those different relationships can affect meaningful consent, freedom to question, and the consequences of imposing a misleading account.
 
 ## Tensions That Remain Open
 

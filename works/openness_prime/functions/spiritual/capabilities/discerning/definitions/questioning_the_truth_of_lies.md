@@ -1,30 +1,37 @@
+---
+Originator: gdl
+Contributors: ChatGPT-6
+When: 2026-12-01T00:00:00Z
+Status: needs review
+---
+
 # Questioning The Truth of Lies
 
 ## Opening Question
 
 **How can I live openly among lies and deceptions that I may never fully recognize, without surrendering either my freedom to trust or my freedom to question?**
 
-[**Defining The Truth of Lies**](defining_the_truth_of_lies.md) establishes the present Concept. This questioning preserves the uncertainties, possible extensions, counterexamples, and difficult encounters that do not need to be resolved within its Foundational Definition.
+In the spirit of **For I Know I Do Not Know**, this document explores questions arising from and reaching beyond the understanding and spiritual orientation expressed in [**Defining The Truth of Lies**](defining_the_truth_of_lies.md). The questions we recognize can never exhaust the questions that might be asked, including those we have yet to imagine.
 
 ## The Human Condition of Deception
 
-**Openness adopts as foundational that human lying and deception, including self-deception, will never finally cease.** This Questioning document remains free to examine even that axiom; doing so does not suspend the practical commitments made in response to it.
+**Openness preferentially inhabits the expectation that human lying and deception, including self-deception, will never finally cease.** The recognizable condition and the choice to live from this expectation are distinguishable. Both remain available for inquiry.
 
-- What distinguishes a deliberately adopted axiom from a demonstrable prediction about every possible human future?
+- What distinguishes a deliberately chosen Preferential Inhabitation from a demonstrable prediction about every possible human future?
 - How do language, imagination, fear, desire, social organization, and imperfect understanding participate differently in the persistence of deception?
 - Can a person live without intentionally lying while unwittingly sustaining misleading stories?
-- What forms of evidence or future experience might lead a reader to question, refine, or reject the axiom?
+- What forms of evidence or future experience might lead a reader to question, refine, or relinquish this expectation?
 - If we discovered a society with very little deliberate lying, which parts of the anchor would remain recognizable?
 - Does being human entail the capacity to deceive, the inevitability of being deceived, or only the possibility of both?
 
-## Questioning a Foundational Axiom
+## Questioning the Preferential Inhabitation
 
-- Why adopt the expectation of enduring deception as foundational rather than wait for an impossible guarantee about every future encounter?
+- Why choose to live from the expectation of enduring deception rather than wait for an impossible guarantee about every future encounter?
 - Can Openness affirm a lifelong practical stance without claiming to have already observed humanity's entire future?
 - Would the possibility of a future society without deception invalidate today's need for discernment? Why or why not?
-- What does the axiom *not* tell us about the trustworthiness of a particular claim, person, community, or institution?
+- What does this chosen expectation *not* tell us about the trustworthiness of a particular claim, person, community, or institution?
 - Could a commitment to expect deception become a Preferred Story so strong that genuine evidence of trustworthiness is refused?
-- What would be lost if skepticism about the axiom prevented its immediate application to everyday protection and learning?
+- What might be gained or lost by inhabiting, declining, or revising this expectation in everyday protection and learning?
 
 ## What Is a Lie?
 
@@ -50,7 +57,7 @@
 
 - Can a Self intentionally deceive itself, or is self-deception necessarily a relationship among partially unrecognized motives, memories, or desires?
 - Can a knowingly false statement to another eventually become part of the speaker's sincerely believed self-description?
-- What is the relationship between a Preferred Story and **Blind Certainty**, whose minimum is an unawareness of Closedness?
+- What is the relationship between a Preferred Story and [**Blind Certainty**](../../../../philosophical/capabilities/recognizing/definitions/defining_blind_certainty.md), whose minimum is an unawareness of Closedness?
 - How might fear, shame, longing for approval, or a wish for control make a self-explanation feel complete when it is not?
 - When I insist I acted solely from care, what else might be recognizable without concluding that care was unreal?
 - What can emotional or bodily experience disclose, and what cannot it establish about the causes of my response?
@@ -58,7 +65,7 @@
 
 ## The Libido Dominandi and the Master Liar
 
-[**The Libido Dominandi**](defining_the_libido_dominandi.md) names a desire to subordinate another's agency. [**The Master Liar**](../../../../spiritual/capabilities/discerning/definitions/defining_the_master_liar.md) embodies an intensified mythopoetic relationship among domination, self-deception, and the control of meaning.
+[**The Libido Dominandi**](defining_the_libido_dominandi.md) names a desire to subordinate another's agency. [**The Master Liar**](defining_the_master_liar.md) embodies an intensified mythopoetic relationship among domination, self-deception, and the control of meaning.
 
 - When is misleading another person a means to domination, and when is its chief purpose avoidance, protection, belonging, advantage, or something else?
 - Can a dominating actor knowingly lie about particulars while remaining blindly certain of their entitlement to direct others?
@@ -80,7 +87,7 @@
 
 ## Personal Responsibility Without Transferred Blame
 
-[**Personal Responsibility**](../../../../spiritual/capabilities/choosing/definitions/defining_personal_responsibility.md) concerns situated choosing wherever choosing is genuinely possible. Its ethical relationships are explored in [**The Ethics of Choosing**](../../../ethics/the_ethics_of_choosing.md) and [**The Ethics of Allowing**](../../../ethics/the_ethics_of_allowing.md).
+[**Personal Responsibility**](../../choosing/definitions/defining_personal_responsibility.md) concerns situated choosing wherever choosing is genuinely possible. Its ethical relationships are explored in [**The Ethics of Choosing**](../../../../philosophical/ethics/the_ethics_of_choosing.md) and [**The Ethics of Allowing**](../../../../philosophical/ethics/the_ethics_of_allowing.md).
 
 - If I repeat a lie while sincerely believing it, what did I actually know, suspect, or have reason to investigate?
 - How does the availability of later evidence change the choices available for correction or reconsideration?
@@ -121,7 +128,7 @@
 
 ## The Noble Heart and an Open Heart in the House of Lies
 
-- How might **The Noble Heart** recognize deception without making permanent suspicion into an identity?
+- How might [**The Noble Heart**](defining_the_noble_heart.md) recognize deception without making permanent suspicion into an identity?
 - Can I attend to someone who deceived me without endorsing their conduct or permitting further access?
 - When does a desire to love everyone become a refusal to recognize my own fear, anger, or need for protection?
 - Can the desire to be the one who sees through lies become the same self-deception I hoped to escape?
@@ -168,7 +175,7 @@ A family or institution continues to use an old term after its use in the wider 
 - Does the current anchor sufficiently distinguish lies and deception from mistakes and incomplete but faithful accounts?
 - Is unrecognized participation essential to this Concept, or one important further dimension?
 - What must be added, if anything, to make deliberate deception we ourselves practice recognizable?
-- Can the claim of inevitable future deception remain an imaginative Epitome without becoming a necessary empirical condition of the minimum anchor?
+- How can the chosen expectation of enduring deception remain a Preferential Inhabitation without becoming a necessary empirical condition of the minimum anchor?
 - Which counterexample would show that the anchor has become too broad or too narrow?
 
 ## Returning to Experience

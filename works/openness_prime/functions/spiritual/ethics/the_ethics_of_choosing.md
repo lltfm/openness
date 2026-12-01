@@ -1,3 +1,10 @@
+---
+Originator: gdl
+Contributors: ChatGPT-6
+When: 2026-12-01T00:00:00Z
+Status: needs review
+---
+
 # The Ethics of Choosing
 
 ## Prelude
@@ -12,11 +19,11 @@
 
 ## Purpose and Status
 
-**The Ethics of Choosing** gathers Openness's **freely offered, revisable ethical commitments** concerning the agency of each Self: inward examination, expressive choice, aspiration, action, accountability, and return after failure. It does not redefine **Personal Responsibility**, **Discernment**, **Blind Certainty**, or the mythopoetic figures of **The Master Liar** and **The Noble Heart**. It articulates how Openness *prefers to live* in response to what these Concepts make recognizable.
+**The Ethics of Choosing** belongs to **S — Spiritual Openness** and gathers Openness's **freely offered, revisable ethical commitments** concerning the agency of each Self: inward examination, expressive choice, aspiration, action, accountability, and return after failure. It does not redefine **Personal Responsibility**, **Discernment**, **Blind Certainty**, or the mythopoetic figures of **The Master Liar** and **The Noble Heart**. It articulates how Openness *prefers to live* in response to what these Concepts make recognizable.
 
 A reader can understand any of the underlying Concepts without adopting this ethics, and may choose or question its commitments individually. No ethical document grants Openness ownership of another person's inward life. In particular, **choosing is meaningful wherever choosing is genuinely possible; it is not presumed possible everywhere, at every moment, or in every form.**
 
-Choosing belongs in living relationship with [**The Ethics of Allowing**](the_ethics_of_allowing.md): what I undertake with my agency cannot be separated from how my actions affect the freedom of others. [**The Ethics of Closedness**](the_ethics_of_closedness.md) and [**The Ethics of Perspectivity**](the_ethics_of_perspectivity.md) elaborate related commitments concerning inquiry, listening, speaking, and encountering perspectives.
+Choosing belongs in living relationship with [**The Ethics of Allowing**](the_ethics_of_allowing.md): what I undertake with my agency cannot be separated from how my actions affect the freedom of others. [**The Ethics of Closedness**](../../philosophical/ethics/the_ethics_of_closedness.md) and [**The Ethics of Perspectivity**](../../philosophical/ethics/the_ethics_of_perspectivity.md) elaborate related commitments concerning inquiry, listening, speaking, and encountering perspectives.
 
 ## The Commitments of Openness
 
@@ -96,7 +103,7 @@ Returning may include reconsidering an interpretation, naming a previously hidde
 
 ### 9. Prepare for enduring deception without withdrawing from life
 
-**Openness accepts as axiomatic that people will continue to lie and deceive, including deceiving themselves.** It does not make preparedness conditional on proving that every possible future society will contain deception. The ethical fruit of this premise is **active, informed participation** rather than denial, retreat, or universal distrust.
+Through [**Preferential Inhabitation**](../../philosophical/capabilities/inhabiting/definitions/defining_preferential_inhabitation.md), **Openness chooses to live from the expectation expressed in The Truth of Lies: we have been lied to, we will be lied to, and human deception, including self-deception, will never finally cease.** Preparedness need not await proof about every possible future society; the inhabited expectation remains open to inquiry and revision. The ethical fruit of this orientation is **active, informed participation** rather than denial, retreat, or universal distrust.
 
 Openness invites the cultivation of Discernment before a crisis: compare consequential claims with available evidence, notice selective truths and omitted context, examine who benefits, make room for disagreement, question imposed urgency, and practice recognizing when a choice is being arranged for us. None of these establishes that an unexpected event is evidence of a hidden plot. A possibility of deception is not proof of a particular deceiver.
 
@@ -118,19 +125,19 @@ Openness values the person's **freedom to question the lesson and its teacher**,
 
 Neither Openness nor someone teaching it acquires authority over another Self merely by explaining Personal Responsibility. The freedom to decline Openness remains part of its ethical stance.
 
-## Choosing and the Six Concepts
+## Choosing and Related Concepts
 
-**[Discernment](../capabilities/discerning/definitions/defining_discernment.md)** makes encountered facts, feelings, interpretations, grounds, and potential consequences examinable; this ethics concerns how one may undertake a response without requiring Discernment to end in a choice.
+**[Discernment](../../philosophical/capabilities/discerning/definitions/defining_discernment.md)** makes encountered facts, feelings, interpretations, grounds, and potential consequences examinable; this ethics concerns how one may undertake a response without requiring Discernment to end in a choice.
 
-**[Blind Certainty](../capabilities/recognizing/definitions/defining_blind_certainty.md)** makes an unnoticed refusal to listen recognizable; this ethics favors the possibility of renewed Self-Honesty without presuming that another's unawareness can be observed directly.
+**[Blind Certainty](../../philosophical/capabilities/recognizing/definitions/defining_blind_certainty.md)** makes an unnoticed refusal to listen recognizable; this ethics favors the possibility of renewed Self-Honesty without presuming that another's unawareness can be observed directly.
 
-**[The Libido Dominandi](../capabilities/recognizing/definitions/defining_the_libido_dominandi.md)** names the desire to subordinate; this ethics opposes using the appearance of individual choice to excuse imposed control.
+**[The Libido Dominandi](../capabilities/discerning/definitions/defining_the_libido_dominandi.md)** names the desire to subordinate; this ethics opposes using the appearance of individual choice to excuse imposed control.
 
-**[The Master Liar](../../spiritual/capabilities/discerning/definitions/defining_the_master_liar.md)** dramatizes how the teaching of responsibility can become a demand for obedience. **[The Noble Heart](../../spiritual/capabilities/discerning/definitions/defining_the_noble_heart.md)** dramatizes its opposing, unfinished aspiration.
+**[The Master Liar](../capabilities/discerning/definitions/defining_the_master_liar.md)** dramatizes how the teaching of responsibility can become a demand for obedience. **[The Noble Heart](../capabilities/discerning/definitions/defining_the_noble_heart.md)** dramatizes its opposing, unfinished aspiration.
 
-**[Personal Responsibility](../../spiritual/capabilities/choosing/definitions/defining_personal_responsibility.md)** makes situated, first-person undertaking recognizable; this ethics articulates Openness's preferred ways of exercising it.
+**[Personal Responsibility](../capabilities/choosing/definitions/defining_personal_responsibility.md)** makes situated, first-person undertaking recognizable; this ethics articulates Openness's preferred ways of exercising it.
 
-**[The Truth of Lies](../capabilities/recognizing/definitions/defining_the_truth_of_lies.md)** makes inherited deception, unwitting repetition, and self-deception recognizable; this ethics distinguishes those conditions from responsibility for choices actually available.
+**[The Truth of Lies](../capabilities/discerning/definitions/defining_the_truth_of_lies.md)** makes inherited deception, unwitting repetition, and self-deception recognizable; this ethics distinguishes those conditions from responsibility for choices actually available.
 
 ## Tensions That Remain Open
 

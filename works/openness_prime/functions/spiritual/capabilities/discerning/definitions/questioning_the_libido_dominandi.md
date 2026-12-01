@@ -1,10 +1,17 @@
+---
+Originator: gdl
+Contributors: ChatGPT-6
+When: 2026-12-01T00:00:00Z
+Status: needs review
+---
+
 # Questioning The Libido Dominandi
 
 ## Opening Question
 
 **How may I recognize the desire to subordinate another's freedom—including within myself—without making my interpretation another instrument of domination?**
 
-[**Defining The Libido Dominandi**](defining_the_libido_dominandi.md) establishes its present anchor. This questioning explores further possibilities, apparent counterexamples, and limits of recognizing the desire in lived encounters.
+In the spirit of **For I Know I Do Not Know**, this document explores questions arising from and reaching beyond the present understanding expressed in [**Defining The Libido Dominandi**](defining_the_libido_dominandi.md). The questions we recognize can never exhaust the questions that might be asked, including those we have yet to imagine.
 
 ## What Is the Desire?
 
@@ -52,12 +59,12 @@
 
 ## The Archetypal Intensification
 
-[**The Master Liar**](../../../../spiritual/capabilities/discerning/definitions/defining_the_master_liar.md) imagines the desire joined with self-deception, mastery of persuasion, and claims of superior knowledge.
+[**The Master Liar**](defining_the_master_liar.md) imagines the desire joined with self-deception, mastery of persuasion, and claims of superior knowledge.
 
 - What does the archetype illuminate about a recognizable desire that its more ordinary instances do not?
 - At what point does a mythopoetic description cease to clarify an encounter and begin to caricature a person?
 - Can an institution exhibit coercive practices without sharing one conscious desire?
-- Is a person who resists all interpersonal control necessarily closer to **The Noble Heart**, or might the refusal conceal other forms of domination?
+- Is a person who resists all interpersonal control necessarily closer to [**The Noble Heart**](defining_the_noble_heart.md), or might the refusal conceal other forms of domination?
 
 ## Teaching Through Dominating
 
@@ -99,7 +106,7 @@ Members repeat a misleading story. Some believe it, some know it is misleading, 
 
 ## Ethical Questions Held Separately
 
-What commitments does Openness choose when it recognizes this desire? How far should a person attempt to relinquish control? When is intervention warranted against coercion? [**The Ethics of Choosing**](../../../ethics/the_ethics_of_choosing.md) and [**The Ethics of Allowing**](../../../ethics/the_ethics_of_allowing.md) articulate adopted preferences without making them conditions of the Concept's anchor.
+What commitments does Openness choose when it recognizes this desire? How far should a person attempt to relinquish control? When is intervention warranted against coercion? [**The Ethics of Choosing**](../../../../philosophical/ethics/the_ethics_of_choosing.md) and [**The Ethics of Allowing**](../../../../philosophical/ethics/the_ethics_of_allowing.md) articulate adopted preferences without making them conditions of the Concept's anchor.
 
 ## Returning to Experience
 

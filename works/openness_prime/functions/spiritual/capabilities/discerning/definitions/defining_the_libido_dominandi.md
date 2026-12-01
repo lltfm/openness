@@ -1,3 +1,10 @@
+---
+Originator: gdl
+Contributors: ChatGPT-6
+When: 2026-12-01T00:00:00Z
+Status: needs review
+---
+
 # The Libido Dominandi
 
 ## Prelude
@@ -16,13 +23,22 @@ What is **The Libido Dominandi**?
 
 *But also perhaps more?*
 
-**The Libido Dominandi**, traditionally translated as the *lust for domination*, makes recognizable a particular relationship to power and control: the desire to bring another Self's agency under one's own direction.
+**The Libido Dominandi**, traditionally translated as the *lust for domination*, belongs primarily to **S — Spiritual Openness**, under **Discerning**. As a **Fiat Anchor** with **Anchored Ambiguity**, it makes recognizable the desire to bring another Self's agency under one's own direction. This desire may be discerned inwardly as well as through its possible expressions in relationships.
 
-Its expression may be overt, as in intimidation, coercion, or violence, or less visible, as in manipulation, deception, managed reputation, and efforts to determine which questions, accounts, or choices remain available.
+In the spirit of **For I Know I Do Not Know**, this definition gives form to what Openness presently recognizes and understands about **The Libido Dominandi**. Its companion, [**Questioning The Libido Dominandi**](questioning_the_libido_dominandi.md), invites exploration of its inward beginnings, expressions, and what else it might be.
 
-It is not identical to every exercise of influence or control. The distinctive concern is **the desire to make another's agency subordinate to one's own will**.
+### Example Speculations
+
+- Perhaps the desire to dominate can grow from an inability to bear uncertainty?
+- Perhaps someone seeking to govern others becomes governed by the need to govern?
+- Perhaps the desire to dominate can extend beyond obtaining obedience to shaping what another person desires?
+- *But also perhaps more?*
 
 ## The Definition Unfolded
+
+The desire's expression may be overt, as in intimidation, coercion, or violence, or less visible, as in manipulation, deception, managed reputation, and efforts to determine which questions, accounts, or choices remain available.
+
+It is not identical to every exercise of influence or control. The distinctive concern is **the desire to make another's agency subordinate to one's own will**.
 
 ### The Desire to Dominate
 
@@ -32,7 +48,7 @@ The dominating person may seek obedience, possession, admiration, deference, sil
 
 This desire can appear in personal relationships, families, communities, institutional roles, and systems of authority. Its scale does not establish its nature. The existence of an unequal role does not, on its own, establish that its holder desires domination.
 
-Someone may knowingly seek to dominate; someone else may sincerely interpret a similar desire as necessary care, duty, progress, protection, or service. A person's own explanation does not settle the matter, and an observer's suspicion does not establish hidden intent. **Discernment** examines encounters, incentives, possible explanations, and consequences.
+Someone may knowingly seek to dominate; someone else may sincerely interpret a similar desire as necessary care, duty, progress, protection, or service. A person's own explanation does not settle the matter, and an observer's suspicion does not establish hidden intent. [**Discernment**](../../../../philosophical/capabilities/discerning/definitions/defining_discernment.md) examines encounters, incentives, possible explanations, and consequences.
 
 ### Words as Instruments of Control
 
@@ -92,11 +108,11 @@ This possible reversal is central to Augustine's discussion of the *libido domin
 
 ### Blind Certainty and The Master Liar
 
-**Blind Certainty** is anchored as *an unawareness of closedness*. It may accompany the desire to dominate when a person cannot recognize how their preferred interpretation refuses what might challenge it.
+[**Blind Certainty**](../../../../philosophical/capabilities/recognizing/definitions/defining_blind_certainty.md) is anchored as *an unawareness of closedness*. It may accompany the desire to dominate when a person cannot recognize how their preferred interpretation refuses what might challenge it.
 
 Yet a manipulator may know that a particular statement is false and deliberately use it to control; such knowledge does not establish unrecognized closedness. Conversely, someone may exhibit Blind Certainty without desiring authority over others.
 
-[**The Master Liar**](../../../../spiritual/capabilities/discerning/definitions/defining_the_master_liar.md) gathers The Libido Dominandi, fundamental self-deception, superior knowing, and the governance of meaning into an intensified mythopoetic figure. It dramatizes one possible culmination of the desire; it is not a test for identifying every instance of domination in lived experience.
+[**The Master Liar**](defining_the_master_liar.md) gathers The Libido Dominandi, fundamental self-deception, superior knowing, and the governance of meaning into an intensified mythopoetic figure. It dramatizes one possible culmination of the desire; it is not a test for identifying every instance of domination in lived experience.
 
 ### Recognizing Control Within Experience
 
@@ -108,13 +124,17 @@ One may recognize the effects of coercion while its hidden purpose remains uncer
 
 ## Experiential Derivation
 
+The following first-person passage invites the reader to examine a possible experiential beginning, rather than treating it as testimony of the AI author's experience or Awareness.
+
 I enter an encounter hoping to be understood. Someone disagrees with me. I notice a wish that they accept my words, and then something stronger: I no longer chiefly want to understand them. I want them to concede.
 
 I imagine ways to obtain the outcome. I could repeat my reasons openly; I could threaten a consequence; I could withhold an important fact or make disagreement embarrassing.
 
 I notice that these possibilities differ. Some offer a perspective that the other person may examine; others try to determine what the person can choose or how they will appear if they refuse.
 
-What becomes recognizable is **a desire to bring another's freedom under my own will**. This recognition does not establish that every desire to influence is domination. Nor does it settle what I will choose to do.
+What becomes recognizable is **a desire to bring another's freedom under my own will**.
+
+This possible experiential beginning distinguishes a desire from its expression and from ordinary influence. Recognizing it does not settle what a person will choose to do.
 
 ## Essential Distinctions
 
@@ -138,9 +158,6 @@ What becomes recognizable is **a desire to bring another's freedom under my own 
 
 **A recognizable pattern versus a verdict about a person.** A pattern can be examined without concluding that every motive, intention, or possible future action is known.
 
-## Conceptual Dependencies
-
-The desire to bring another's agency under one's will can be recognized without prior mastery of Openness's other Concepts. **Artifice**, **The Truth of Lies**, **Blind Certainty**, **Discernment**, **Self-Honesty**, and **The Master Liar** deepen and distinguish the encounter.
 
 ## Relationship to Openness
 
@@ -148,19 +165,19 @@ The desire to bring another's agency under one's will can be recognized without 
 
 **G — Generative Openness.** Words, stories, roles, and forms can disclose possibilities or become means of directing another person's interpretation.
 
-**P — Philosophical Openness.** The Concept belongs to **Recognizing**. **Discernment** investigates conduct, grounds, possible motives, and outcomes without claiming privileged access to another's mind.
+**P — Philosophical Openness.** **Discernment** investigates conduct, grounds, possible motives, and outcomes without claiming privileged access to another's mind.
 
-**S — Spiritual Openness.** The opposed archetypes of **The Master Liar** and **The Noble Heart** dramatize possibilities of domination and allowing without requiring every person to fit either figure.
+**S — Spiritual Openness.** The Concept belongs primarily to **Discerning**: recognizing the desire to dominate within oneself and in encounters with others can inform how one lives, chooses, and relates. The opposed archetypes of **The Master Liar** and [**The Noble Heart**](defining_the_noble_heart.md) dramatize possibilities of domination and allowing without requiring every person to fit either figure.
 
 **T — Transcendent Openness.** A demand to command the outcome of a relationship can limit possibilities arising through the free participation of others.
 
 ## Ethical Relationships
 
-The Concept makes a desire recognizable without making every necessary act of control morally equivalent. Openness's chosen commitments about responsible participation, consent, limiting unnecessary control, and protecting another's freedom are developed separately in [**The Ethics of Choosing**](../../../ethics/the_ethics_of_choosing.md) and [**The Ethics of Allowing**](../../../ethics/the_ethics_of_allowing.md).
+The Concept makes a desire recognizable without making every necessary act of control morally equivalent. Openness's chosen commitments about responsible participation, consent, limiting unnecessary control, and protecting another's freedom are developed separately in [**The Ethics of Choosing**](../../../../philosophical/ethics/the_ethics_of_choosing.md) and [**The Ethics of Allowing**](../../../../philosophical/ethics/the_ethics_of_allowing.md).
 
 ## Naming and Usage
 
-**The Libido Dominandi** — the canonical P Concept for the desire for domination.
+**The Libido Dominandi** — the canonical S Concept under Discerning for the desire for domination.
 
 *libido dominandi* — the Latin expression commonly rendered as *lust for domination*, associated especially with Augustine's *The City of God*.
 
@@ -182,7 +199,7 @@ A community rewards repetition of its chosen history and makes consequential que
 
 A group authorizes a coordinator to make time-sensitive decisions. The coordinator remains answerable to the group, explains limits, and relinquishes the role as agreed. The exercise of authority does not automatically establish The Libido Dominandi.
 
-### Example — My Wish to Win
+### Example — My Wish to Win (first-person)
 
 During a disagreement, I become more interested in the other person's concession than in the matter under discussion. I notice the wish before choosing whether to act on it. The desire may be considered even if none of my factual arguments was false.
 
@@ -190,11 +207,6 @@ During a disagreement, I become more interested in the other person's concession
 
 Someone ends an encounter after repeated threats. Their refusal concerns their participation, not the subordination of the other person's agency.
 
-## Example Speculations
-
-- Perhaps the wish to dominate grows when uncertainty becomes difficult to bear?
-- Perhaps someone seeking to govern others becomes governed by the need to govern?
-- Perhaps I can recognize a desire to control before I choose what to do with it?
 
 ## Boundary
 

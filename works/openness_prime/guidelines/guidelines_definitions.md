@@ -1,10 +1,3 @@
----
-Originator: gdl
-Contributors: ChatGPT-6
-When: 2026-11-30T00:00:00Z
-Status: needs review
----
-
 # Openness Definition Guidelines
 
 ## Purpose
@@ -23,7 +16,9 @@ A concept needs a clear identifying meaning, intended scope, and sufficient dist
 
 **Precision does not require eliminating ambiguity.** It requires identifying where ambiguity is permitted and what remains fixed. Meaningful openness is not permission for arbitrary reinterpretation.
 
-**A deliberately adopted axiom is not identical to a demonstrated empirical generalization.** When Openness explicitly establishes a foundational premise—for example, its commitment in **The Truth of Lies** that deception will remain a human condition—name its status and practical significance honestly. Do not require an impossible proof about every future case before discussing its chosen fruits; equally, do not treat the axiom as proof that any particular person, group, or institution is deceiving. Questioning remains free to challenge the premise itself.
+**A deliberately adopted axiom is not identical to a demonstrated empirical generalization.** When Openness explicitly establishes a foundational premise, name its status and practical significance honestly. Do not treat the axiom as proof of any particular empirical claim; Questioning remains free to challenge the premise itself.
+
+**Preferential Inhabitation is a distinct choice.** In [**The Truth of Lies**](../functions/spiritual/capabilities/discerning/definitions/defining_the_truth_of_lies.md), Openness chooses to live from the expectation that human deception will never finally cease, rather than adopting that expectation as an axiom. As with [**Love**](../functions/spiritual/capabilities/loving/definitions/defining_love.md), distinguish the maintained anchor, the grounds for the chosen orientation, its possible fruits, and the reader's freedom to examine or decline it. A practical commitment need not await exhaustive knowledge, but it is not evidence that any particular person or institution is deceiving.
 
 ### 2. Anchor Integrity and Bounded Ambiguity
 
@@ -159,6 +154,8 @@ Use current approved canonical names and formal relationships:
 
 **A derivation is more than removing *My*.** Explain what is encountered, provisionally organized, generalized, imaginatively applied, and justified. Favor ordinary language in prose and **Naming and Usage** when technical capitalization would imply conceptual commitments not made.
 
+**S / Discerning alignment.** [**The Libido Dominandi**](../functions/spiritual/capabilities/discerning/definitions/defining_the_libido_dominandi.md) and [**The Truth of Lies**](../functions/spiritual/capabilities/discerning/definitions/defining_the_truth_of_lies.md) belong primarily to Spiritual Openness, under Discerning, alongside **The Master Liar** and **The Noble Heart**. Philosophical **Discernment** remains a cross-functional resource for examining their grounds, applications, and limits. Openness preferentially inhabits The Truth of Lies; recognizing The Libido Dominandi is distinct from endorsing or inhabiting the desire it names.
+
 **Recent P / Recognizing alignment.** [**Closedness**](../functions/philosophical/capabilities/recognizing/definitions/defining_closedness.md) is anchored in *the refusal to listen*, not merely inability, fatigue, finite attention, or focus. [**Blind Certainty**](../functions/philosophical/capabilities/recognizing/definitions/defining_blind_certainty.md) is *an unawareness of closedness*, not a requirement of confidence or a particular demeanor. **Certainty** need not be reinstated as a separate maintained P / Recognizing definition merely because it appears in ordinary prose. The separate **Ethics of Closedness** expresses commitments that should not be smuggled into definitions as conceptual membership rules.
 
 ### 10. Generative Architecture: Frame, Stance, Methods, Art, and Fruit
@@ -242,9 +239,17 @@ This editorial convention belongs to the guidelines; Openness's chosen ethical r
 
 Every maintained Openness Concept has two Markdown companions in the **same `definitions/` directory**: `defining_x.md` and `questioning_x.md`. When asked for a Concept's “definition,” deliver **both** files. They must link directly to one another and preserve the Concept's canonical name, with filename stems matched exactly. `questioning_x.md` replaces the former `inquiry_into_x.md` convention.
 
-The pair is a structural practice of **Precise Ambiguity**, deliberately enacting **For I Know I Do Not Know**. This does not make every direct Foundational Definition an **Anchored Ambiguity**. **Defining** expresses the *I Know*: what is presently articulated and deliberately established through the anchor, derivations, distinctions, and recognizable examples. **Questioning** expresses the *I Do Not Know*: currently recognizable unanswered questions, limitations, counterexamples, and possible directions for further inquiry. This is a correspondence of practices, **not** a claim that defining establishes ultimate or exhaustive knowledge, or that all questions are already known.
+The pair is a structural practice of **Precise Ambiguity**, arising from the spirit of **For I Know I Do Not Know**. Both **Defining** and **Questioning** express the confession as a whole; do not assign *I Know* to one document and *I Do Not Know* to the other. Defining gives form to what Openness presently recognizes, understands, or deliberately chooses to establish. Questioning explores questions arising from and reaching beyond that understanding, including its foundations. Each practice recognizes the incompleteness of present understanding, and each can contribute to further knowing. This does not make every direct Foundational Definition an **Anchored Ambiguity**.
 
-**Required reciprocal prose and placement:** In every `defining_x.md`, include **one short paragraph immediately after the initial orienting or summary paragraph beneath the Foundational Definition** (or immediately after the Foundational Definition, including any anchor-specific *But also perhaps more?*, when no introductory paragraph is used). It must link to `questioning_x.md` and explicitly explain the *I Know / I Do Not Know* relationship. Place it **before** any `### Example Speculations`, `### Illustrative Applications`, synopsis table, or `## The Definition Unfolded`; **do not defer it to the final `## Summary`**. This reciprocal paragraph is a distinct document-navigation convention and **does not count toward** the one-paragraph, five-sentence, 750-character limit on the optional orienting prose. Within the opening of every `questioning_x.md`, include **one corresponding paragraph** linking to `defining_x.md`, explaining the same relationship from the standpoint of Questioning and stating expressly that **the known questions curated there can never exhaust all the possible questions about X**, including questions not yet recognized. Do not add a second Foundational Definition or duplicate the anchor in Questioning.
+**Required reciprocal prose and placement:** In every `defining_x.md`, include **one short paragraph immediately after the initial orienting or summary paragraph beneath the Foundational Definition** (or immediately after the Foundational Definition, including any anchor-specific *But also perhaps more?*, when no introductory paragraph is used). Link directly to `questioning_x.md`. Place the paragraph **before** any `### Example Speculations`, `### Illustrative Applications`, synopsis table, or `## The Definition Unfolded`; **do not defer it to the final `## Summary`**. This reciprocal paragraph is a distinct document-navigation convention and **does not count toward** the one-paragraph, five-sentence, 750-character limit on the optional orienting prose. Within the opening of every `questioning_x.md`, include **one corresponding short paragraph** linking directly to `defining_x.md`. Do not add a second Foundational Definition or duplicate the anchor in Questioning.
+
+**Shared spirit, distinct invitations.** Begin both reciprocal paragraphs with *In the spirit of* **For I Know I Do Not Know**. In Defining, briefly identify what the definition gives form to and invite exploration through its Questioning companion. In Questioning, invite inquiry arising from and reaching beyond the understanding expressed in its Defining companion. Adapt the wording to the actual generative intention of the concept: a chosen conceptual unity, a preferentially inhabited orientation, a deliberately established Mental Model, or another kind of form. Do not imply that a deliberate stipulation is a discovery or that the two documents partition the confession into separate epistemic states. Keep the prose welcoming, brief, and reader-facing; administrative explanations of anchor integrity and Conceptual Revision belong in these guidelines rather than in the reciprocal blurbs.
+
+**Common Questioning refrain.** End each reciprocal paragraph in Questioning with this sentence, preserving its wording:
+
+> The questions we recognize can never exhaust the questions that might be asked, including those we have yet to imagine.
+
+This refrain acknowledges the limits of our capacity to recognize what remains unknown. It is distinct from *But also perhaps more?*, which invites further compatible possibilities around an established anchor. Both arise from the confession as a whole. See Section V for examples of the shared pattern and concept-specific variations.
 
 **The short speculation convention also remains required:** when an Anchored Ambiguity includes `### Example Speculations`, use at most three brief substantive speculative questions **and then a separate final bullet** `- *But also perhaps more?*`. This final bullet is mandatory **whenever the section appears**, even if fewer than three examples are offered. It invites readers to imagine possibilities beyond those provided; it does not count toward the three-question limit. It is separate from the post-anchor *But also perhaps more?* and from the open questions curated in the companion Questioning document.
 
@@ -262,7 +267,7 @@ Use [**The Mind**](../functions/philosophical/capabilities/projecting/definition
 | `## Prelude` | **Optional** | Offer a brief, nonbinding poetic or imaginative invitation. |
 | `## Foundational Definition` | **Required** | State the official identifying meaning; use an Anchored Ambiguity only when intended. |
 | Post-anchor orienting paragraph | **Conditional; strictly limited** | One paragraph, no more than five sentences **and** 750 characters, explaining status or purpose without adding criteria. |
-| Post-introduction reciprocal paragraph | **Required; immediately after the initial orientation** | Link to sibling `questioning_x.md` and explain **Defining = I Know**, **Questioning = I Do Not Know**; place directly after the anchor if no orienting paragraph is used, always before examples or later sections. |
+| Post-introduction reciprocal paragraph | **Required; immediately after the initial orientation** | In the spirit of **For I Know I Do Not Know**, identify what the definition gives form to and invite exploration through sibling `questioning_x.md`; place directly after the anchor if no orientation is used, always before examples or later sections. |
 | `### Example Speculations` | **Optional; Anchored Ambiguity only** | At most three brief, distinct, compatible speculative questions, **followed by the required final bullet** `- *But also perhaps more?*`. Further inquiry belongs primarily in Questioning. |
 | `#### Examples` / synopsis table | **Optional** | Offer 2–3 short, diverse orientation cases; not binding. |
 | `## The Definition Unfolded` | **Recommended** | Explain the anchor, grounding, relationships, applications, and uncertainty without adding defining conditions. |
@@ -456,7 +461,7 @@ Every maintained `defining_x.md` is paired with `questioning_x.md` in the **same
 A practical starting pattern is:
 
 1. **Title and opening question.** Use `# Questioning X` and, when useful, `## Opening Question` with a genuine question that makes the inquiry recognizable.
-2. **Reciprocal opening paragraph — required.** Link to `[**Defining X**](defining_x.md)`. Explain that Defining expresses *I Know*, while Questioning expresses *I Do Not Know*, in **For I Know I Do Not Know**; state expressly that the *known questions curated here can never exhaust the possible questions about X*.
+2. **Reciprocal opening paragraph — required.** Link to `[**Defining X**](defining_x.md)`. Begin in the spirit of **For I Know I Do Not Know**, inviting inquiry arising from and reaching beyond the present understanding expressed in Defining. End with the common Questioning refrain in Section I.16.
 3. **Substantive questions and encounters.** Curate grounded ambiguities, alternative interpretations, internal tensions, boundary cases, counterexamples, methods of further examination, and questions about implications or possible revision. Organize these through meaningful headings, not a mandatory questionnaire.
 4. **Status of claims.** Distinguish an observation, a question, a speculation, a critique of an anchor, a counterexample, and a proposed ethical commitment. Do not present a speculative explanation as already established or assert privileged access to others' motives.
 5. **Continuing horizon (optional).** Close with a resonant question or invitation that remains genuinely open.
@@ -478,7 +483,8 @@ A practical starting pattern is:
 | **General Anchored Ambiguity** | May lack a first-person derivation or proposed independent entity | Recognizable anchor, compatible further meaning, fit test, separate revision |
 | **Writing convention**, such as **Semantic Compression** | Brief direct definition, editing tests, examples of good and bad craft | Principle of expression versus Method, no automatic Engine membership |
 | **Conceptual architecture or role** | Placement, use, naming, and editorial checks may matter more than metaphysics | Its actual type, authority, stewardship, and distinction from a Core Concept or Method |
-| **Foundationally adopted axiom**, such as the enduring-deception premise in **The Truth of Lies** | Explicitly named chosen premise and practical significance | Axiom versus established observation; application to particular cases still demands evidence; the premise remains question-able |
+| **Foundationally adopted axiom** | Explicitly named chosen premise and practical significance | Axiom versus established observation; application to particular cases still demands evidence; the premise remains question-able |
+| **Preferentially inhabited orientation**, such as **Love** or **The Truth of Lies** | An identifying anchor and a separately articulated, chosen orientation toward living | Grounds, chosen commitment, possible fruits, and openness to reconsideration; no obligation for readers to adopt it |
 | **Mythopoetic archetype**, such as **The Master Liar** or **The Noble Heart** | Exemplary extremes, recurring internal tensions, and illustrative storytelling | Analogy versus diagnosis; the archetype is not a verdict on a person or whole culture |
 
 Each variation still requires a companion **Questioning** document, including a directly stipulated instrument. The companion may question reasons for the stipulation, fit, use, limits, or alternative choices without inventing doubt about well-supported facts.
@@ -519,8 +525,8 @@ Before proposing publication, ask:
 14. **Examples:** Do examples test meaning and boundaries instead of decorating the account? Are familiar, strange, fictional, and negative cases used only where they add genuine insight?
 15. **Ethics and integrity:** Are constitutive ethical meanings preserved in normative definitions, while extended downstream ethical analysis links to the appropriate Ethics document? Are resonance, outcome, and truth kept separate?
 16. **Perspectival integrity:** When a new standpoint is consequential, does its first use make the shift inspectable? Are **Real** and **Reality** introduced with their precise forms when readers are newcomers, reused only within their fixed sense, and re-expanded when a claim sounds like certified existence? Are an imaginal perspective, evidential support, and reader assent separate? Are accusations such as *propaganda* treated as contestable judgments rather than definitional verdicts?
-17. **Pairing and the Confession:** Do `defining_x.md` and `questioning_x.md` coexist in the same `definitions/` directory with matching stems and reciprocal working links? Does Defining place its required *I Know / I Do Not Know* paragraph **immediately after the initial orienting paragraph** (or anchor if none), **before** speculation or examples, and **not** after the final Summary? Does Questioning include its opening counterpart and explicitly say that its currently recognized questions never exhaust the possible questions?
-18. **Axioms and interpretation:** Are chosen foundational axioms stated as such, with concrete applications examined on their own grounds? Does the Questioning file welcome even foundational criticism without quietly changing the anchor?
+17. **Pairing and the Confession:** Do `defining_x.md` and `questioning_x.md` coexist in the same `definitions/` directory with matching stems and reciprocal working links? Does Defining place its short reciprocal paragraph **immediately after the initial orienting paragraph** (or anchor if none), **before** speculation or examples, and **not** after the final Summary? Do both opening blurbs arise from the spirit of the whole confession, without assigning its separate phrases to the two documents? Does Questioning end its reciprocal paragraph with the common refrain in Section I.16? Are the blurbs brief, concept-appropriate invitations rather than administrative explanations?
+18. **Axioms, Preferential Inhabitation, and interpretation:** Are chosen foundational axioms stated as such, and preferentially inhabited orientations distinguished from axioms and from their anchors? Are concrete applications examined on their own grounds? Does the Questioning file welcome even foundational criticism without quietly changing the anchor?
 19. **Revision, links, and provenance:** Are changed anchors and dependent concepts traceable? Do hyperlinks cover appropriate capitalized canonical names and unambiguous singular/plural forms without extending to merely related phrases or distinct formal terms? Are quotes, tables, same-document headings, Prelude/Coda, and close repetitions protected? Are source-relative destinations and planned `.txt` migrations verified, metadata preserved, and originator approval neither invented nor assumed?
 
 ## V. Preferred Markdown Patterns for Both Documents
@@ -550,7 +556,7 @@ that standpoint.
 [Optional orienting paragraph: ONE paragraph, no more than five
 sentences and no more than 750 visible characters. Omit if unneeded.]
 
-The companion [**Questioning The Mind**](questioning_the_mind.md) expresses the *I Do Not Know* within **For I Know I Do Not Know**: questions, limits, and possibilities beyond this maintained understanding. **Defining** expresses the *I Know*: what Openness can presently articulate and establish. Together the two documents hold understanding and its incompleteness in view.
+In the spirit of **For I Know I Do Not Know**, this definition gives form to what Openness presently understands and chooses to establish about **The Mind**. Its companion, [**Questioning The Mind**](questioning_the_mind.md), invites exploration of what remains open, including the foundations of this understanding.
 
 ### Example Speculations
 
@@ -623,7 +629,7 @@ not uniquely determined by a separately distinguishable material whole.
 [Optional: one paragraph of orientation, no more than five sentences
 and 750 visible characters.]
 
-The companion [**Questioning Fiat Anchor**](questioning_fiat_anchor.md) explores the *I Do Not Know* within **For I Know I Do Not Know**; this **Defining** document expresses the *I Know* established through the present stipulation.
+In the spirit of **For I Know I Do Not Know**, this definition gives form to **Fiat Anchor** as a deliberately established conceptual instrument. Its companion, [**Questioning Fiat Anchor**](questioning_fiat_anchor.md), invites exploration of its meaning, uses, limits, and foundations.
 
 #### Examples
 
@@ -672,10 +678,7 @@ and **Fiat Form**, belonging primarily to **T — Transcendent Openness**.
 Its identifying relationship is definite even while its applications,
 possible referents, and further encounters remain open.
 
-The companion [**Questioning That Which Is Larger**](questioning_that_which_is_larger.md)
-expresses the *I Do Not Know* of **For I Know I Do Not Know**: the questions,
-limits, and possibilities still open about TWIL. This **Defining** document
-expresses the *I Know*: the chosen model and its present distinctions.
+In the spirit of **For I Know I Do Not Know**, this definition gives form to **That Which Is Larger** (TWIL) as a deliberately chosen **Mental Model**. Its companion, [**Questioning That Which Is Larger**](questioning_that_which_is_larger.md), invites exploration of its possibilities, applications, limits, and the foundations of the model itself.
 
 ### Illustrative Applications
 
@@ -708,7 +711,7 @@ The illustrative model is **definite in meaning and open in application**. A pro
 
 **What remains unsettled about X, including what the established definition may have overlooked?**
 
-Together with [**Defining X**](defining_x.md), this **Questioning** document expresses **For I Know I Do Not Know**. **Defining** expresses the *I Know*: the maintained identifying meaning and what Openness can presently articulate. **Questioning** expresses the *I Do Not Know*: questions, limits, and possible further understanding. **These known questions never exhaust the possible questions about X**, including those not yet recognized. They do not silently revise the anchor.
+In the spirit of **For I Know I Do Not Know**, this document explores questions arising from and reaching beyond the present understanding expressed in [**Defining X**](defining_x.md). The questions we recognize can never exhaust the questions that might be asked, including those we have yet to imagine.
 
 ## Questions About the Anchor and Its Limits
 
@@ -724,6 +727,34 @@ Together with [**Defining X**](defining_x.md), this **Questioning** document exp
 ```
 
 The example is deliberately brief. Substantive Questioning may be richer, shorter, more narrative, or organized around other themes. Do not manufacture doubts or duplicate Defining merely to fill a template.
+
+### E. Additional Reciprocal Paragraph Exemplars
+
+The following examples complement the Defining patterns above. Preserve the common spirit and Questioning refrain while adapting the invitation to the nature of the concept. The relative links in these Markdown examples are written for use inside each concept's own `definitions/` directory.
+
+**Questioning The Mind**
+
+```markdown
+In the spirit of **For I Know I Do Not Know**, this document explores questions arising from and reaching beyond the present understanding expressed in [**Defining The Mind**](defining_the_mind.md). The questions we recognize can never exhaust the questions that might be asked, including those we have yet to imagine.
+```
+
+**Defining Love**
+
+```markdown
+In the spirit of **For I Know I Do Not Know**, this definition gives form to what Openness presently understands and chooses to preferentially inhabit as **Love**. Its companion, [**Questioning Love**](questioning_love.md), invites exploration of what remains open, including what else Love might be and the foundations of this chosen understanding.
+```
+
+**Questioning Love**
+
+```markdown
+In the spirit of **For I Know I Do Not Know**, this document explores questions arising from and reaching beyond the understanding and spiritual orientation expressed in [**Defining Love**](defining_love.md). The questions we recognize can never exhaust the questions that might be asked, including those we have yet to imagine.
+```
+
+**Questioning That Which Is Larger**
+
+```markdown
+In the spirit of **For I Know I Do Not Know**, this document explores questions arising from and reaching beyond the chosen Mental Model and present understanding expressed in [**Defining That Which Is Larger**](defining_that_which_is_larger.md). The questions we recognize can never exhaust the questions that might be asked, including those we have yet to imagine.
+```
 
 ## VI. Guiding Standard
 
@@ -741,8 +772,8 @@ An Openness definition should be:
 **Accessible without surrendering necessary depth.**  
 **As deep as the concept requires, and no deeper.**
 
-**The paired files enact For I Know I Do Not Know: Defining expresses what Openness presently establishes; Questioning curates what remains recognized as unresolved while acknowledging that further unknown questions may yet arise. When Example Speculations are offered, their last bullet—*But also perhaps more?*—returns the imaginative initiative to the reader.**
+**Both paired files arise from the spirit of For I Know I Do Not Know. Defining gives form to present understanding and deliberate choices; Questioning explores questions arising from and reaching beyond them. Both recognize that understanding remains incomplete. When Example Speculations are offered, their last bullet—*But also perhaps more?*—returns the imaginative initiative to the reader. Questioning's common refrain acknowledges that even our recognized questions cannot exhaust what might be asked.**
 
-**The Prelude invites without binding. The Foundational Definition establishes. A short optional orientation identifies the purpose; immediately afterward the reciprocal paragraph points to Questioning and expresses *For I Know I Do Not Know*. Example Speculations, where appropriate, demonstrate at most three compatible possibilities and end with the reader's own invitation, *But also perhaps more?*. The Definition Unfolded explains. Distinctions clarify and defend. Internal terms remain discoverable without unnecessary reification. Further exploration continues in Questioning. Developed examples test. The Boundary protects both meaning and open possibilities. The Summary gathers and closes the definition.**
+**The Prelude invites without binding. The Foundational Definition establishes. A short optional orientation identifies the purpose; immediately afterward the reciprocal paragraph invites further inquiry through Questioning in the spirit of *For I Know I Do Not Know*. Example Speculations, where appropriate, demonstrate at most three compatible possibilities and end with the reader's own invitation, *But also perhaps more?*. The Definition Unfolded explains. Distinctions clarify and defend. Internal terms remain discoverable without unnecessary reification. Further exploration continues in Questioning. Developed examples test. The Boundary protects both meaning and open possibilities. The Summary gathers and closes the definition.**
 
 **Define precisely enough to make inquiry possible, and question openly enough that a defined beginning never pretends to be the end. Affirm what is recognized, welcome what remains genuinely possible, and distinguish what has been established. Express economically without concealing what matters. Let readers reach the idea, examine its depths, and imagine what further might become—without silently changing the meaning that made the inquiry possible.**
