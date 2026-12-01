@@ -17,7 +17,7 @@ In the spirit of **For I Know I Do Not Know**, this document explores questions 
 
 **Openness preferentially inhabits the expectation that human lying and deception, including self-deception, will never finally cease.** The recognizable condition and the choice to live from this expectation are distinguishable. Both remain available for inquiry.
 
-- What distinguishes a deliberately chosen Preferential Inhabitation from a demonstrable prediction about every possible human future?
+- What distinguishes a deliberately chosen [**Preferential Inhabitation**](../../../../philosophical/capabilities/inhabiting/definitions/defining_preferential_inhabitation.md) from a demonstrable prediction about every possible human future?
 - How do language, imagination, fear, desire, social organization, and imperfect understanding participate differently in the persistence of deception?
 - Can a person live without intentionally lying while unwittingly sustaining misleading stories?
 - What forms of evidence or future experience might lead a reader to question, refine, or relinquish this expectation?
@@ -30,7 +30,7 @@ In the spirit of **For I Know I Do Not Know**, this document explores questions 
 - Can Openness affirm a lifelong practical stance without claiming to have already observed humanity's entire future?
 - Would the possibility of a future society without deception invalidate today's need for discernment? Why or why not?
 - What does this chosen expectation *not* tell us about the trustworthiness of a particular claim, person, community, or institution?
-- Could a commitment to expect deception become a Preferred Story so strong that genuine evidence of trustworthiness is refused?
+- Could a commitment to expect deception become a [**Preferred Story**](../../../../philosophical/capabilities/inhabiting/definitions/defining_preferred_stories.md) so strong that genuine evidence of trustworthiness is refused?
 - What might be gained or lost by inhabiting, declining, or revising this expectation in everyday protection and learning?
 
 ## What Is a Lie?
@@ -41,25 +41,25 @@ In the spirit of **For I Know I Do Not Know**, this document explores questions 
 - What distinguishes knowingly shared fiction, metaphor, irony, play, and performance from deceptive pretense?
 - Can an actor seek to mislead while sincerely believing every explicit statement made?
 - How should we describe a person whose statement has a misleading effect they neither foresaw nor intended?
-- Can a word's changing meaning create a deception without a liar?
+- Can a word's changing meaning produce a misleading understanding without a liar?
 
 ## The Truth of Lies, Truth, and River-Truth
 
-- How does the unfolding named by **River-Truth** relate to the provisional truths expressed through words and definitions?
+- How does the unfolding named by [**River-Truth**](../../../../philosophical/capabilities/recognizing/definitions/defining_river_truth.md) relate to the provisional truths expressed through words and definitions?
 - If *apple*, *sin*, *capitalism*, or *atom* changes in meaning over time, when is the old term still useful, when is it inaccurate, and when might its use be deliberately misleading?
 - Can a precise but incomplete model be fully truthful for a specified purpose?
 - What is the difference between mistaken application, outdated convention, deliberate equivocation, and deception through a fixed form?
-- Can returning through **Experiential Derivation** expose an inherited error without deciding whether its originator intended deception?
-- How might **The Faithful Rendering** of an encounter be distinguished from an interpretation that conceals what it could reasonably have disclosed?
-- Might the very desire to expose a falsehood create a Preferred Story that screens out further experience?
+- Can returning through [**Experiential Derivation**](../../../../generative/capabilities/grounding/definitions/defining_experiential_derivation.md) expose an inherited error without deciding whether its originator intended deception?
+- How might [**The Faithful Rendering**](../../../../transcendent/capabilities/relating/definitions/defining_that_which_is_larger.md#the-faithful-rendering) of an encounter be distinguished from an interpretation that conceals what it could reasonably have disclosed?
+- Might the very desire to expose a falsehood create a [**Preferred Story**](../../../../philosophical/capabilities/inhabiting/definitions/defining_preferred_stories.md) that screens out further experience?
 
 ## Self-Deception and the Unrecognized Self
 
-- Can a Self intentionally deceive itself, or is self-deception necessarily a relationship among partially unrecognized motives, memories, or desires?
+- Can a [**Self**](../../../../foundational/capabilities/projecting/definitions/defining_the_self.md) intentionally deceive itself, or is self-deception necessarily a relationship among partially unrecognized motives, memories, or desires?
 - Can a knowingly false statement to another eventually become part of the speaker's sincerely believed self-description?
-- What is the relationship between a Preferred Story and [**Blind Certainty**](../../../../philosophical/capabilities/recognizing/definitions/defining_blind_certainty.md), whose minimum is an unawareness of Closedness?
+- What is the relationship between a [**Preferred Story**](../../../../philosophical/capabilities/inhabiting/definitions/defining_preferred_stories.md) and [**Blind Certainty**](../../../../philosophical/capabilities/recognizing/definitions/defining_blind_certainty.md), whose minimum is an unawareness of [**Closedness**](../../../../philosophical/capabilities/recognizing/definitions/defining_closedness.md)?
 - How might fear, shame, longing for approval, or a wish for control make a self-explanation feel complete when it is not?
-- When I insist I acted solely from care, what else might be recognizable without concluding that care was unreal?
+- When I insist I acted solely from care, what else might be recognizable without concluding that the care was insincere?
 - What can emotional or bodily experience disclose, and what cannot it establish about the causes of my response?
 - What observation would lead me to reconsider a suspicion of self-deception?
 
@@ -69,10 +69,10 @@ In the spirit of **For I Know I Do Not Know**, this document explores questions 
 
 - When is misleading another person a means to domination, and when is its chief purpose avoidance, protection, belonging, advantage, or something else?
 - Can a dominating actor knowingly lie about particulars while remaining blindly certain of their entitlement to direct others?
-- What makes the Master Liar's lesson especially deceptive when some of its warnings are genuinely insightful?
+- What makes [**The Master Liar**](defining_the_master_liar.md)'s lesson especially deceptive when some of its warnings are genuinely insightful?
 - Can apparent consent be manufactured without a single false statement?
 - What signs of hidden coordination would be evidentially meaningful, and which might merely reflect ordinary repetition or shared incentives?
-- How can a mythopoetic archetype illuminate an encounter without becoming a claim that a hidden Master Liar caused it?
+- How can a mythopoetic archetype illuminate an encounter without becoming a claim that a hidden agent embodying [**The Master Liar**](defining_the_master_liar.md) caused it?
 - When does accusing someone else of manipulation become an attempt to control what listeners believe about them?
 
 ## Consent, Trust, and the Freedom to Choose
@@ -87,14 +87,14 @@ In the spirit of **For I Know I Do Not Know**, this document explores questions 
 
 ## Personal Responsibility Without Transferred Blame
 
-[**Personal Responsibility**](../../choosing/definitions/defining_personal_responsibility.md) concerns situated choosing wherever choosing is genuinely possible. Its ethical relationships are explored in [**The Ethics of Choosing**](../../../../philosophical/ethics/the_ethics_of_choosing.md) and [**The Ethics of Allowing**](../../../../philosophical/ethics/the_ethics_of_allowing.md).
+[**Personal Responsibility**](../../choosing/definitions/defining_personal_responsibility.md) concerns situated choosing wherever choosing is genuinely possible. Its ethical relationships are explored in [**The Ethics of Choosing**](../../../ethics/the_ethics_of_choosing.md) and [**The Ethics of Allowing**](../../../ethics/the_ethics_of_allowing.md).
 
 - If I repeat a lie while sincerely believing it, what did I actually know, suspect, or have reason to investigate?
 - How does the availability of later evidence change the choices available for correction or reconsideration?
 - Can someone reasonably be expected to verify every account before repeating it?
 - When are the originator of a lie and its unwitting messenger responsible for different consequences?
-- How might a coercer turn the teaching of Personal Responsibility into a claim that a deceived person freely chose their mistreatment?
-- How can accountability recognize real choices under constraint without treating the constraint itself as chosen?
+- How might a coercer turn the teaching of [**Personal Responsibility**](../../choosing/definitions/defining_personal_responsibility.md) into a claim that a deceived person freely chose their mistreatment?
+- How can accountability recognize genuinely available choices under constraint without treating the constraint itself as chosen?
 - When might an apparently voluntary choice be substantially governed by alternatives the chooser did not know had been withheld?
 - Can an aspiration to correct a misleading account be pursued without compelling another person to adopt the correction?
 
@@ -111,7 +111,7 @@ In the spirit of **For I Know I Do Not Know**, this document explores questions 
 ## The Master Liar's Claim of Initiation
 
 - What happens when a deceiver calls betrayal an *initiation* and demands gratitude for making someone less gullible?
-- If real learning follows the harm, whose accomplishment is that learning?
+- If genuine learning follows the harm, whose accomplishment is that learning?
 - Can the deceiver know the lesson would not have appeared through a less harmful encounter or in the learner's own time?
 - What distinguishes the consequences of a deception from the deceiver's alleged intention to teach?
 - When could a transparent, voluntary exercise using fictional misdirection teach the same distinction without violating trust?
@@ -132,7 +132,7 @@ In the spirit of **For I Know I Do Not Know**, this document explores questions 
 - Can I attend to someone who deceived me without endorsing their conduct or permitting further access?
 - When does a desire to love everyone become a refusal to recognize my own fear, anger, or need for protection?
 - Can the desire to be the one who sees through lies become the same self-deception I hoped to escape?
-- How might a Noble Heart return after discovering that it repeated, concealed, or benefited from a falsehood?
+- How might someone aspiring toward [**The Noble Heart**](defining_the_noble_heart.md) return after discovering that it repeated, concealed, or benefited from a falsehood?
 - What does it mean to allow another person's freedom while refusing to participate in their deception?
 
 ## Preparedness Without Closing the Heart
@@ -141,7 +141,7 @@ In the spirit of **For I Know I Do Not Know**, this document explores questions 
 - How do verification, cross-checking, protective boundaries, communal accountability, and healthy trust complement one another?
 - How can a family, school, or institution develop defenses without manufacturing deceptive ordeals for its members?
 - Can a person recognize deception as possible while still enjoying play, fiction, testimony, expertise, and ordinary trust?
-- How might preparedness become Blind Certainty if it insists that an unseen deceiver must explain every unexpected event?
+- How might preparedness become [**Blind Certainty**](../../../../philosophical/capabilities/recognizing/definitions/defining_blind_certainty.md) if it insists that an unseen deceiver must explain every unexpected event?
 
 ## Encounters Worth Curating
 
@@ -175,7 +175,7 @@ A family or institution continues to use an old term after its use in the wider 
 - Does the current anchor sufficiently distinguish lies and deception from mistakes and incomplete but faithful accounts?
 - Is unrecognized participation essential to this Concept, or one important further dimension?
 - What must be added, if anything, to make deliberate deception we ourselves practice recognizable?
-- How can the chosen expectation of enduring deception remain a Preferential Inhabitation without becoming a necessary empirical condition of the minimum anchor?
+- How can the chosen expectation of enduring deception remain a [**Preferential Inhabitation**](../../../../philosophical/capabilities/inhabiting/definitions/defining_preferential_inhabitation.md) without becoming a necessary empirical condition of the minimum anchor?
 - Which counterexample would show that the anchor has become too broad or too narrow?
 
 ## Returning to Experience
