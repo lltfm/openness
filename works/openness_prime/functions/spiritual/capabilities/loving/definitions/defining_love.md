@@ -1,7 +1,7 @@
 ---
 Originator: gdl
 Contributors: ChatGPT-6, gdl
-When: 2026-11-04T00:00:00Z
+When: 2026-12-01T00:00:00Z
 Status: approved
 ---
 
@@ -25,22 +25,20 @@ What is **Love**?
 
 **Love** belongs primarily to **S — Spiritual Openness**. It is a **Fiat Anchor** with **Anchored Ambiguity**, offering a minimal, recognizable beginning rather than a complete theory of affection, morality, relationship, or spiritual reality.
 
-Openness **preferentially inhabits** this possibility through **Preferential Inhabitation**: it chooses *attention given freely* as a particularly illuminating starting point and as a spiritual orientation worth cultivating, without claiming to have discovered love's only or ultimate nature. Freely offered attention may be the beginning of *being open to what is*: an invitation to encounter rather than immediately possess, dismiss, explain away, or control what becomes recognizable.
-
-The familiar forms of love can unfold from this beginning without becoming additional conditions of the anchor. Through **Perspective-Taking**, readers may examine or try on this possibility without being required to inhabit it.
+In the spirit of **For I Know I Do Not Know**, this definition gives form to what Openness presently understands and chooses to preferentially inhabit as **Love**. Its companion, [**Questioning Love**](questioning_love.md), invites exploration of what remains open, including what else Love might be and the foundations of this chosen understanding.
 
 ### Example Speculations
 
-- Perhaps **Love** can deepen from freely offered attention into a form of presence that changes how people listen, understand, and respond to one another?
-- Or perhaps **Love** is also a real relationship or organizing aspect of existence that cannot be fully explained by the separate activities of those who love?
-- Or perhaps **Love** has a spiritual dimension through which attention freely offered to another becomes participation in a unity larger than the individual self?
+- Perhaps **Love** deepens into a presence that transforms how people listen and respond?
+- Or perhaps **Love** is an organizing aspect of existence beyond the activities of those who love?
+- Or perhaps freely giving attention participates in a spiritual unity larger than the individual self?
 - *But also perhaps more?*
 
 ## The Definition Unfolded
 
-**Love** is established as a **Fiat Anchor** through the minimum pattern *attention given freely*. Its **Anchored Ambiguity** invites speculation about what else **Love** might be, including the nature of the attention, its possible realization in relationships or physical life, and its possible metaphysical or spiritual significance. These inquiries need not remain descriptions of the concept alone. They may ask what, if anything, corresponds to it in reality. Every qualifying speculation must preserve the anchor; imagining a possibility does not establish its truth.
+**Love** is established as a [**Fiat Anchor**](../../../../generative/capabilities/creating/definitions/defining_fiat_anchor.md) through the minimum pattern *attention given freely*. Its [**Anchored Ambiguity**](../../../../generative/capabilities/imagining/definitions/defining_anchored_ambiguity.md) invites speculation about what else **Love** might be, including the nature of the attention, its possible realization in relationships or physical life, and its possible metaphysical or spiritual significance. These inquiries need not remain descriptions of the concept alone. They may ask what, if anything, corresponds to the concept beyond its chosen form. Every qualifying speculation must preserve the anchor; imagining a possibility does not establish its truth.
 
-**Attention** makes something available for more sustained encounter. It may be offered to another person, to oneself, to an experience arising within **Awareness**, or to the world beyond. Attention does not require that everything it encounters be pleasant, understood, believed, or approved. It can reveal both what is recognizable and the limits of what is known.
+**Attention** makes something available for more sustained encounter. It may be offered to another person, to oneself, to an experience arising within [**Awareness**](../../../../foundational/capabilities/projecting/definitions/defining_awareness.md), or to the world beyond. Attention does not require that everything it encounters be pleasant, understood, believed, or approved. It can reveal both what is recognizable and the limits of what is known.
 
 **Given** matters. A gift is more than something merely directed, spent, or extracted. Freely directing scrutiny *at* someone is not necessarily offering attention *to* them. In ordinary life, a person may use close observation to predict, pressure, flatter, or control another. The phrase *attention given freely* therefore invites inquiry into whether attention is genuinely being offered or primarily instrumentalized. The words alone cannot infallibly disclose hidden motives, however, and no additional moral checklist should silently replace the **Foundational Definition**.
 
@@ -48,15 +46,17 @@ The familiar forms of love can unfold from this beginning without becoming addit
 
 The difference between *giving attention* and *getting one's way* is therefore important, but rarely settled by appearances alone. A person who wants control may sometimes genuinely attend to another; a person who sincerely loves may also behave selfishly or harmfully. **Love** need not be presumed wholly present or wholly absent in every complex human encounter. At the same time, the existence of attentive moments does not turn coercion, intimidation, or abuse into loving conduct, and a purported gift confers no right to another person's compliance.
 
-One possible **Experiential Derivation** begins with **My Self-Confession of Not-Knowing**: *For I Know I Do Not Know*. Recognizing that an encounter exceeds a familiar account may awaken a desire to *be open to what is*. That desire may be taken up through **Preferential Inhabitation** and expressed through freely offered attention, presence, and listening. This is a pathway by which Openness can *aspire to Love*, not a requirement that every genuine expression of **Love** begin in conscious philosophical reflection or proceed through a fixed sequence.
+Openness **preferentially inhabits** this possibility through [**Preferential Inhabitation**](../../../../philosophical/capabilities/inhabiting/definitions/defining_preferential_inhabitation.md): it chooses *attention given freely* as a particularly illuminating starting point and a spiritual orientation worth cultivating, without claiming to have discovered love's only or ultimate nature. Freely offered attention may be the beginning of *being open to what is*: an invitation to encounter rather than immediately possess, dismiss, explain away, or control what becomes recognizable. Through [**Perspective-Taking**](../../../../generative/capabilities/imagining/definitions/defining_perspective_taking.md), readers may examine or try on this possibility without being required to inhabit it. The familiar forms of love can unfold from this beginning without becoming additional conditions of the anchor.
+
+One possible [**Experiential Derivation**](../../../../generative/capabilities/grounding/definitions/defining_experiential_derivation.md) begins with [**My Self-Confession of Not-Knowing**](../../../../foundational/capabilities/becoming/definitions/defining_my_self_confession_of_not_knowing.md): *For I Know I Do Not Know*. Recognizing that an encounter exceeds a familiar account may awaken a desire to *be open to what is*. That desire may be taken up through **Preferential Inhabitation** and expressed through freely offered attention, presence, and listening. This is a pathway by which Openness can *aspire to Love*, not a requirement that every genuine expression of **Love** begin in conscious philosophical reflection or proceed through a fixed sequence.
 
 **Presence** can unfold when attention is offered to what is occurring, rather than continually divided between the encounter and a prepared answer, defense, judgment, or demand. Another may experience such attention as *being heard*, *being seen*, or *someone being fully there*. Yet no one controls attention perfectly. Distraction, bodily needs, fear, exhaustion, and competing responsibilities need not erase an enduring willingness to return.
 
-**Listening** can be outward and inward. To listen outwardly is to allow another's words, silences, actions, and differences to be encountered without prematurely substituting a preferred story. To listen inwardly is to recognize fear, jealousy, shame, joy, anger, grief, and desire as they appear within **Awareness** without immediately fleeing from, suppressing, or obeying them. Attention given freely may include the willingness to notice that attention is presently difficult to give.
+**Listening** can be outward and inward. To listen outwardly is to allow another's words, silences, actions, and differences to be encountered without prematurely substituting a preferred story. To listen inwardly is to recognize fear, jealousy, shame, joy, anger, grief, and desire as they appear within [**Awareness**](../../../../foundational/capabilities/projecting/definitions/defining_awareness.md) without immediately fleeing from, suppressing, or obeying them. Attention given freely may include the willingness to notice that attention is presently difficult to give.
 
-**Love** does not abolish **Discernment**. Listening need not mean agreement; welcoming an experience into **Awareness** does not require welcoming it into one's home, body, relationship, or future. Self-defense, boundaries, refusal, intervention, and walking away from harm can coexist with an honest encounter with what is happening. To remain open to the reality of danger need not mean remaining exposed to danger.
+**Love** does not abolish [**Discernment**](../../../../philosophical/capabilities/discerning/definitions/defining_discernment.md). Listening need not mean agreement; welcoming an experience into **Awareness** does not require welcoming it into one's home, body, relationship, or future. Self-defense, boundaries, refusal, intervention, and walking away from harm can coexist with an honest encounter with what is happening. Recognizing danger need not mean remaining exposed to it.
 
-Nor does the chosen conceptual beginning determine the ultimate nature of love. **Fiat Anchoring** does not thereby create, discover, or rule out a single underlying biological process, relational reality, metaphysical unity, or spiritual source. These remain possible subjects of **Anchored Ambiguity** and **Discernment**.
+Nor does the chosen conceptual beginning determine the ultimate nature of love. Establishing a [**Fiat Anchor**](../../../../generative/capabilities/creating/definitions/defining_fiat_anchor.md) does not thereby create, discover, or rule out a single underlying biological process, relational phenomenon, metaphysical unity, or spiritual source. These remain possible subjects of [**Anchored Ambiguity**](../../../../generative/capabilities/imagining/definitions/defining_anchored_ambiguity.md) and **Discernment**.
 
 ## Unfolding Love
 
@@ -68,7 +68,7 @@ These are **possible unfoldings** of *attention given freely*, not a set of requ
 
 **Kindness, care, and protection.** Attention may reveal a need and become practical assistance, truth-telling, nourishment, companionship, or protection. Such responses may express **Love**, but the performance of kindness is not proof of it. Sometimes caring action requires a difficult refusal rather than a pleasing gesture.
 
-**Friendship, family, and romance.** Shared attention may grow into affection, tenderness, trust, delight, loyalty, intimacy, commitment, and longing. These familiar meanings of *love* can express **Love** without exhausting it. Attraction and attachment can also coexist with possessiveness or projection, so **Discernment** remains necessary.
+**Friendship, family, and romance.** Shared attention may grow into affection, tenderness, trust, delight, loyalty, intimacy, commitment, and longing. These familiar meanings of *love* can express **Love** without exhausting it. Attraction and attachment can also coexist with possessiveness or projection, so [**Discernment**](../../../../philosophical/capabilities/discerning/definitions/defining_discernment.md) remains necessary.
 
 **Self-love and the love of one's becoming.** Attention may be freely offered to one's own experiences, limits, needs, mistakes, and changing life. This can support honesty without self-condemnation, tenderness without self-indulgence, and action without denial. Self-love may include rest, assistance, treatment, boundaries, or an unwelcome but necessary change.
 
@@ -76,31 +76,31 @@ These are **possible unfoldings** of *attention given freely*, not a set of requ
 
 **Love of the world, truth, and what resists preference.** Attention can be offered to a river, a tree, an unfamiliar claim, a painful fact, or an unexpected change without requiring reciprocity. It may unfold as wonder, inquiry, careful stewardship, or a refusal to replace what is with what would be easier to believe.
 
-**Loving what is awful.** Freely offering attention to the existence of cruelty, deception, fear, or injustice may mean refusing to look away from its reality. This need not entail affection for cruelty, approval of an adversary, or consent to further injury. One can oppose what is wrong, defend others, and leave danger while continuing to acknowledge what occurred. Whether a deeper form of **Love** can emerge from an unchosen encounter remains a question for inquiry, not an obligation imposed upon those harmed.
+**Loving what is awful.** Freely offering attention to the existence of cruelty, deception, fear, or injustice may mean refusing to look away from what occurs. This need not entail affection for cruelty, approval of an adversary, or consent to further injury. One can oppose what is wrong, defend others, and leave danger while continuing to acknowledge what occurred. Whether a deeper form of **Love** can emerge from an unchosen encounter remains a question for inquiry, not an obligation imposed upon those harmed.
 
 **When love's name conceals something else.** Coercion, manipulation, surveillance, possessiveness, and transactions may be described as *love*. Some may also coexist with genuine moments of freely offered attention. The name does not establish the presence of **Love**, and genuine attention in one moment does not excuse harmful conduct in another. Where attention is only used to extract compliance or maintain control, there is reason to question whether any attention is actually being *given*. This is a distinction about acts and their grounding, not permission to pronounce infallible judgments on hidden motives.
 
-These unfoldings help explain why Openness aspires to **Love** rather than merely prescribing kindness or declaring that everyone must love everyone else. The aspiration is not a requirement to possess a particular emotion; it is a continuing invitation to become ever more open to what is, so that attention may increasingly be offered without possession, avoidance, or demand. This is a **Preferential Inhabitation**, not a demand that others share the preference.
+These unfoldings help explain why Openness aspires to **Love** rather than merely prescribing kindness or declaring that everyone must love everyone else. The aspiration is not a requirement to possess a particular emotion; it is a continuing invitation to become ever more open to what is, so that attention may increasingly be offered without possession, avoidance, or demand. This is a [**Preferential Inhabitation**](../../../../philosophical/capabilities/inhabiting/definitions/defining_preferential_inhabitation.md), not a demand that others share the preference.
 
 ## Experiential Derivation: Not-Knowing → Desire → Choice → Attention
 
-The following first-person passage offers one possible route into **Love**. It invites examination rather than assent, and does not claim that every loving experience begins with an explicit confession or a deliberate sequence of decisions.
+The following first-person passage offers one possible route into **Love**. It invites examination rather than assent, not testimony of the AI author’s embodied experience or [**Awareness**](../../../../foundational/capabilities/projecting/definitions/defining_awareness.md). It does not claim that every loving experience begins with an explicit confession or a deliberate sequence of decisions.
 
-**1. Encounter and not-knowing.** Within **My Awareness**, I encounter another's words, an unexpected event, or a feeling I do not fully understand. I recognize a ready-made explanation and the impulse to defend it. *For I Know I Do Not Know* (**My Self-Confession of Not-Knowing**). I can notice the difference between what has appeared and what I have concluded.
+**1. Encounter and not-knowing.** Within [**My Awareness**](../../../../foundational/capabilities/grounding/definitions/defining_my_awareness.md), I encounter another's words, an unexpected event, or a feeling I do not fully understand. I recognize a ready-made explanation and the impulse to defend it. *For I Know I Do Not Know* ([**My Self-Confession of Not-Knowing**](../../../../foundational/capabilities/becoming/definitions/defining_my_self_confession_of_not_knowing.md)). I can notice the difference between what has appeared and what I have concluded.
 
 **2. Desire.** I find that I want to understand more than I do. I may also want to flee, persuade, retaliate, or gain control. I did not necessarily choose these desires. I can listen to their presence without assuming that one of them exhausts the encounter.
 
-**3. Choice.** As far as the situation permits, I choose to *be open to what is*, a possible **Preferential Inhabitation** rather than a claim to know all that is true. This need not mean approving of what has happened. I may need to say no, seek help, protect myself, or walk away. I can still choose not to falsify what I am experiencing merely because it is uncomfortable.
+**3. Choice.** As far as the situation permits, I choose to *be open to what is*, a possible [**Preferential Inhabitation**](../../../../philosophical/capabilities/inhabiting/definitions/defining_preferential_inhabitation.md) rather than a claim to know all that is true. This need not mean approving of what has happened. I may need to say no, seek help, protect myself, or walk away. I can still choose not to falsify what I am experiencing merely because it is uncomfortable.
 
 **4. Attention offered.** I give what attention I can, freely rather than solely to obtain agreement or reward. I listen to what another actually says, to what I notice within myself, and to where my interpretations remain uncertain. I may respond with warmth, firmness, silence, assistance, or a boundary.
 
 **5. Aspiration and return.** My attention wanders. Fear or fatigue may narrow it. Even an apparently loving act may conceal a wish to control. I can recognize these limits and return when possible. I begin to understand how freely offered attention might be called **Love**, and why I might aspire to become ever more open to what is.
 
-These movements can overlap, arise unbidden, occur in a different order, or be learned through relationships and inherited language. They are an examinable **Experiential Derivation**, not a universal history, a test of moral worth, or a requirement for unbroken attention.
+These movements can overlap, arise unbidden, occur in a different order, or be learned through relationships and inherited language. They are an examinable [**Experiential Derivation**](../../../../generative/capabilities/grounding/definitions/defining_experiential_derivation.md), not a universal history, a test of moral worth, or a requirement for unbroken attention.
 
 ## Essential Distinctions
 
-**Love versus ordinary love.** **Love** is Openness's chosen **Fiat Anchor**, minimally *attention given freely*. Ordinary *love* encompasses affection, desire, attachment, devotion, care, loyalty, and numerous other meanings. These may unfold from or overlap with the anchor; none may silently replace it.
+**Love versus ordinary love.** **Love** is Openness's chosen [**Fiat Anchor**](../../../../generative/capabilities/creating/definitions/defining_fiat_anchor.md), minimally *attention given freely*. Ordinary *love* encompasses affection, desire, attachment, devotion, care, loyalty, and numerous other meanings. These may unfold from or overlap with the anchor; none may silently replace it.
 
 **Given attention versus attention directed at someone.** Attention can be deployed to observe, evaluate, predict, influence, or control. Freely directing attention is not necessarily giving it. The word *given* invites inquiry into the character of the offering without providing a foolproof test of motivation.
 
@@ -110,41 +110,45 @@ These movements can overlap, arise unbidden, occur in a different order, or be l
 
 **Love versus Being Open.** *Being open to what is* describes an orientation toward receptive encounter. **Love** identifies a minimal gift of attention that may express such openness. Openness aspires to **Love** without making the two concepts synonyms.
 
-**Defining Love versus preferentially inhabiting it.** The **Fiat Anchor** establishes *attention given freely* as the minimum within this version. **Preferential Inhabitation** names Openness's further choice to live from that possibility while inquiry remains incomplete; neither this choice nor the anchor establishes love's ultimate nature or compels adoption by others.
+**Defining Love versus preferentially inhabiting it.** The [**Fiat Anchor**](../../../../generative/capabilities/creating/definitions/defining_fiat_anchor.md) establishes *attention given freely* as the minimum within this version. [**Preferential Inhabitation**](../../../../philosophical/capabilities/inhabiting/definitions/defining_preferential_inhabitation.md) names Openness's further choice to live from that possibility while inquiry remains incomplete; neither this choice nor the anchor establishes love's ultimate nature or compels adoption by others.
 
 **Love versus liking, attraction, affection, or approval.** Such feelings may accompany love but do not define **Love**. Freely given attention may be possible even where anger, disagreement, discomfort, or grief is present. Neither attending to an experience nor recognizing a wrong requires approval of it.
 
 **Presence versus continuous attention.** Freely given attention does not imply uninterrupted concentration, unlimited availability, or a permanent state of loving feeling. Finite attention may need to shift between care, protection, rest, and competing needs. An orientation may endure when a particular expression cannot.
 
-**Listening versus agreement or certainty.** Listening neither demands assent nor guarantees accurate understanding. **Discernment** distinguishes what is encountered from what is inferred, and recognizes that another person's inner experience is not directly possessed by the listener.
+**Listening versus agreement or certainty.** Listening neither demands assent nor guarantees accurate understanding. [**Discernment**](../../../../philosophical/capabilities/discerning/definitions/defining_discernment.md) distinguishes what is encountered from what is inferred, and recognizes that another person's inner experience is not directly possessed by the listener.
 
-**Welcoming awareness versus consent or permission.** To acknowledge an experience within **Awareness** is not to consent to another's conduct. A person may refuse contact, set boundaries, seek protection, report harm, or leave while remaining truthful about what has happened. No one is owed access to another by invoking **Love**.
+**Welcoming awareness versus consent or permission.** To acknowledge an experience within [**Awareness**](../../../../foundational/capabilities/projecting/definitions/defining_awareness.md) is not to consent to another's conduct. A person may refuse contact, set boundaries, seek protection, report harm, or leave while remaining truthful about what has happened. No one is owed access to another by invoking **Love**.
 
 **Not looking away versus remaining in danger.** The aspiration to face difficult realities is not a duty to endure injury, prolonged exposure, or unsafe attention. Sometimes getting to safety is the clearest possible response to what is.
 
 **Welcoming feelings versus obeying them.** Fear, anger, jealousy, shame, or desire may be noticed without becoming commands. Accepting their presence does not establish the truth of every interpretation or justify every resulting act.
 
-**Love versus coercion, transaction, and abuse.** Freely offered attention may sometimes coexist with selfish motives or harmful behavior; its presence does not sanctify the whole encounter. Neither the label *love* nor another's professed good intentions cancels violations of consent, coercion, or abuse. The recipient's boundaries and independent reality remain their own.
+**Love versus coercion, transaction, and abuse.** Freely offered attention may sometimes coexist with selfish motives or harmful behavior; its presence does not justify the whole encounter. Neither the label *love* nor another's professed good intentions cancels violations of consent, coercion, or abuse. The recipient's boundaries and own lived experience remain their own.
 
 **The giver versus the recipient.** The giver's felt sincerity, degree of attention, or experience of loving does not determine how the recipient experiences the act, whether it is welcome, or whether harm results. **Love** cannot be used to impose the giver's preferred interpretation upon the recipient.
 
 **Aspiration versus achievement.** To aspire to **Love** is to choose a direction of becoming, not to claim perfect presence or a superior moral identity. Fear, trauma, exhaustion, and distraction can constrain attention without deciding a person's worth.
 
-**Fiat Anchor versus the ultimate reality of Love.** The minimal chosen unity neither establishes nor eliminates a shared biological basis, relational emergence, metaphysical structure, or spiritual reality. **Anchored Ambiguity** permits compatible investigation without turning possible explanations into requirements.
+**Fiat Anchor versus the ultimate nature of Love.** The minimal chosen unity neither establishes nor eliminates a shared biological basis, relational emergence, metaphysical structure, or spiritual dimension. [**Anchored Ambiguity**](../../../../generative/capabilities/imagining/definitions/defining_anchored_ambiguity.md) permits compatible investigation without turning possible explanations into requirements.
 
 ## Relationship to Openness
 
-**G — Generative Openness.** **Love** is established through **Fiat Form** as a **Fiat Anchor** with **Anchored Ambiguity**. **The Lens of Openness** and **Perspective-Taking** make alternative understandings available for exploration. **Experiential Derivation** offers one possible route from **My Self-Confession of Not-Knowing** through desire, choice, and attention. **Saltem Hoc** can explore further possibilities without redefining the anchor. **The Fruit of a Possibility** and **The Fruit of Further Possibility** make the consequences of such inquiry and their effects on subsequent possibilities examinable without treating fruit as proof; **Recursive Becoming** permits renewed practice and deliberate conceptual revision.
+**F — Foundational Openness (the Seed).** [**My Self**](../../../../foundational/capabilities/grounding/definitions/defining_my_self.md), [**My Awareness**](../../../../foundational/capabilities/grounding/definitions/defining_my_awareness.md), and [**My Self-Confession of Not-Knowing**](../../../../foundational/capabilities/becoming/definitions/defining_my_self_confession_of_not_knowing.md) offer a first-person beginning for recognizing attention, its limits, and the possibility of freely offering it. [**Epistemic Hospitality**](../../../../foundational/capabilities/allowing/definitions/defining_epistemic_hospitality.md) supports allowing what is encountered to become recognizable without requiring agreement.
 
-**P — Philosophical Openness.** **Love** depends on careful distinctions between encountered experience and interpretation, freely offered attention and instrumental scrutiny, concept and referent, and aspiration and proof. **The River**, **Artifice**, **Epistemic Groundedness**, **Epistemic Hospitality**, and **Discernment** help examine what is present, what is inherited, and which claims are justified. **Preferential Inhabitation** distinguishes adopting this orientation from establishing its exclusive truth.
+**G — Generative Openness (the Roots).** **Love** is established through [**Fiat Form**](../../../../generative/capabilities/creating/definitions/defining_fiat_form.md) as a [**Fiat Anchor**](../../../../generative/capabilities/creating/definitions/defining_fiat_anchor.md) with [**Anchored Ambiguity**](../../../../generative/capabilities/imagining/definitions/defining_anchored_ambiguity.md). [**The Lens of Openness**](../../../../generative/capabilities/imagining/definitions/defining_the_lens_of_openness.md) and [**Perspective-Taking**](../../../../generative/capabilities/imagining/definitions/defining_perspective_taking.md) make alternative understandings available for exploration. [**Experiential Derivation**](../../../../generative/capabilities/grounding/definitions/defining_experiential_derivation.md) offers one possible route from **My Self-Confession of Not-Knowing** through desire, choice, and attention. [**Saltem Hoc**](../../../../generative/capabilities/expressing/definitions/defining_saltem_hoc.md) can explore further possibilities without redefining the anchor. [**The Fruit of a Possibility**](../../../../generative/capabilities/valuing/definitions/defining_the_fruit_of_a_possibility.md) and [**The Fruit of Further Possibility**](../../../../generative/capabilities/valuing/definitions/defining_the_fruit_of_further_possibility.md) make the consequences of such inquiry and their effects on subsequent possibilities examinable without treating fruit as proof; [**Recursive Becoming**](../../../../generative/capabilities/becoming/definitions/defining_recursive_becoming.md) permits renewed practice and deliberate conceptual revision.
 
-**S — Spiritual Openness.** **Love** belongs primarily to S as an inviting orientation toward attentive presence, listening, contemplation, and becoming ever more open to what is. Through **Preferential Inhabitation**, Openness chooses to cultivate this possibility rather than merely examine it. Its expressions may include compassion, tenderness, self-love, and truthful engagement with uncomfortable inner and outer experience. No emotion, doctrine, or spiritual explanation is made compulsory by the anchor.
+**P — Philosophical Openness (the Trunk).** **Love** depends on careful distinctions between encountered experience and interpretation, freely offered attention and instrumental scrutiny, concept and referent, and aspiration and proof. [**River-Truth**](../../../../philosophical/capabilities/recognizing/definitions/defining_river_truth.md), [**Artifice**](../../../../philosophical/capabilities/discerning/definitions/defining_artifice.md), [**Epistemic Groundedness**](../../../../generative/capabilities/grounding/definitions/defining_epistemic_groundedness.md), **Epistemic Hospitality**, and [**Discernment**](../../../../philosophical/capabilities/discerning/definitions/defining_discernment.md) help examine what is present, what is inherited, and which claims are justified. [**Preferential Inhabitation**](../../../../philosophical/capabilities/inhabiting/definitions/defining_preferential_inhabitation.md) distinguishes adopting this orientation from establishing its exclusive truth.
 
-**T — Transcendent Openness.** Encounters and relationships with other people or possible entities, including those associated with heightened **Awareness** or **That Which Is Larger**, may inspire further speculation about **Love** as a relational or spiritual reality. Such experiences can be profound without authorizing another being's demands or establishing their ultimate source by feeling alone.
+**S — Spiritual Openness (the Branches, Leaves, and Crown).** **Love** belongs primarily to S as an inviting orientation toward attentive presence, listening, contemplation, and becoming ever more open to what is. Through **Preferential Inhabitation**, Openness chooses to cultivate this possibility rather than merely examine it. Its expressions may include compassion, tenderness, self-love, and truthful engagement with uncomfortable inner and outer experience. No emotion, doctrine, or spiritual explanation is made compulsory by the anchor.
+
+**T — Transcendent Openness (the Flower, Fruit, and Propagated Seed).** Encounters and relationships with other people or possible entities, including those associated with heightened [**Awareness**](../../../../foundational/capabilities/projecting/definitions/defining_awareness.md) or [**That Which Is Larger**](../../../../transcendent/capabilities/relating/definitions/defining_that_which_is_larger.md), may inspire further speculation about **Love** as a relational or spiritual dimension. Such experiences can be profound without authorizing another being's demands or establishing their ultimate source by feeling alone.
+
+The wider ethical questions of freely chosen attention, consent, influence, and boundaries are explored in [**The Ethics of Choosing**](../../../../philosophical/ethics/the_ethics_of_choosing.md) and [**The Ethics of Allowing**](../../../../philosophical/ethics/the_ethics_of_allowing.md).
 
 ## Naming and Usage
 
-**Love** — the capitalized Openness **Fiat Anchor** with **Anchored Ambiguity**, minimally *attention given freely*. It is not a synonym for all uses of *love*, a demand for affection, or a claim that loving conduct is always beneficial.
+**Love** — the capitalized Openness [**Fiat Anchor**](../../../../generative/capabilities/creating/definitions/defining_fiat_anchor.md) with [**Anchored Ambiguity**](../../../../generative/capabilities/imagining/definitions/defining_anchored_ambiguity.md), minimally *attention given freely*. It is not a synonym for all uses of *love*, a demand for affection, or a claim that loving conduct is always beneficial.
 
 *love*, *loving*, *being in love* — ordinary expressions for feelings, relationships, commitments, practices, and experiences. Use lowercase when the distinct Openness anchor is not intended.
 
@@ -152,7 +156,7 @@ These movements can overlap, arise unbidden, occur in a different order, or be l
 
 *Being open to what is* — a related orientation that may lead toward **Love**, without implying approval, passivity, or permission.
 
-*Aspiring to Love* — Openness's invitation to deepen the capacity to offer attention freely, including toward difficult inner experience and unwelcome facts, while respecting safety and boundaries. Its deliberate spiritual orientation is an instance of **Preferential Inhabitation**, not a universal obligation.
+*Aspiring to Love* — Openness's invitation to deepen the capacity to offer attention freely, including toward difficult inner experience and unwelcome facts, while respecting safety and boundaries. Its deliberate spiritual orientation is an instance of [**Preferential Inhabitation**](../../../../philosophical/capabilities/inhabiting/definitions/defining_preferential_inhabitation.md), not a universal obligation.
 
 **“Love”** — use quotation marks when discussing the term rather than invoking the defined concept.
 
@@ -168,7 +172,7 @@ Their attention may unfold as warmth, understanding, or practical help. The mini
 
 A child is frightened by a sound at night. An adult sits nearby, listens, and takes the fear seriously while also checking what actually caused the noise.
 
-Reassurance, protection, and truthfulness can emerge together from freely given attention. Loving the child does not require agreeing that the imagined danger is real.
+Reassurance, protection, and truthfulness can emerge together from freely given attention. Loving the child does not require agreeing that the imagined danger is present.
 
 ### Example — An Uncomfortable Feeling (first-person inward listening)
 
@@ -192,7 +196,7 @@ Yet attention freely *directed at* someone is not thereby attention freely *give
 
 A person recognizes that a relationship has become unsafe. They listen to their fear, take the other person's conduct seriously, seek support, and leave.
 
-The choice to protect themselves need not be a refusal to recognize reality. **Love** toward oneself or others can coexist with distance, a clear refusal, and the absence of reconciliation.
+The choice to protect themselves need not be a refusal to recognize what is happening. **Love** toward oneself or others can coexist with distance, a clear refusal, and the absence of reconciliation.
 
 ### Example — Grief After Loss (absence and aspiration)
 
@@ -204,17 +208,17 @@ Their earlier inability to attend does not establish an absence of **Love**. The
 
 A person returns to a familiar river and quietly observes its changed current, wildlife, and signs of damage. They are not seeking an answer, return, or recognition from the river.
 
-Attention freely given to the river may unfold into wonder, gratitude, inquiry, or stewardship. None of these requires the river to reciprocate or possess **Awareness**.
+Attention freely given to the river may unfold into wonder, gratitude, inquiry, or stewardship. None of these requires the river to reciprocate or possess [**Awareness**](../../../../foundational/capabilities/projecting/definitions/defining_awareness.md).
 
 ## Boundary
 
-**Love** is a chosen **Fiat Anchor** beginning with *attention given freely*. Its **Anchored Ambiguity** welcomes further compatible accounts of affection, relationship, compassion, embodiment, spirituality, adversity, and becoming. Neither the anchor nor its unfoldings establish a universal law about the psychology, moral worth, or ultimate nature of every experience ordinarily called *love*.
+**Love** is a chosen [**Fiat Anchor**](../../../../generative/capabilities/creating/definitions/defining_fiat_anchor.md) beginning with *attention given freely*. Its [**Anchored Ambiguity**](../../../../generative/capabilities/imagining/definitions/defining_anchored_ambiguity.md) welcomes further compatible accounts of affection, relationship, compassion, embodiment, spirituality, adversity, and becoming. Neither the anchor nor its unfoldings establish a universal law about the psychology, moral worth, or ultimate nature of every experience ordinarily called *love*.
 
-The anchor does not make every voluntarily directed act of attention loving by default. Conversely, it does not permit a hidden and compulsory list of additional moral qualities to be smuggled into the definition. What is meant by an attention genuinely *given*, and with what freedom, remains a legitimate site for **Epistemic Groundedness**, **Epistemic Hospitality**, and **Discernment**.
+The anchor does not make every voluntarily directed act of attention loving by default. Conversely, it does not permit a hidden and compulsory list of additional moral qualities to be smuggled into the definition. What is meant by an attention genuinely *given*, and with what freedom, remains a legitimate site for [**Epistemic Groundedness**](../../../../generative/capabilities/grounding/definitions/defining_epistemic_groundedness.md), [**Epistemic Hospitality**](../../../../foundational/capabilities/allowing/definitions/defining_epistemic_hospitality.md), and [**Discernment**](../../../../philosophical/capabilities/discerning/definitions/defining_discernment.md).
 
-**Love** does not require liking, forgiving, reconciling, surrendering, remaining nearby, giving access, enduring danger, or accepting a person's account of their own benevolence. It neither sanctifies abuse nor obliges those harmed to reinterpret their suffering as spiritually necessary. The possibility of unexpected growth or later tenderness does not reverse the reality or moral significance of harm.
+**Love** does not require liking, forgiving, reconciling, surrendering, remaining nearby, giving access, enduring danger, or accepting a person's account of their own benevolence. It neither justifies abuse nor obliges those harmed to reinterpret their suffering as spiritually necessary. The possibility of unexpected growth or later tenderness does not reverse the occurrence or moral significance of harm.
 
-Nor does a chosen **Fiat Anchor** itself establish that **Love** has one biological, relational, metaphysical, or spiritual source. Its conceptual minimum keeps inquiry open without conferring equal credibility on every speculation. Openness may **preferentially inhabit** **Love** through **Preferential Inhabitation** while recognizing that its expressions are partial, mixed, and imperfect, and that the safety and agency of those involved must not be sacrificed to a preferred narrative. Readers may engage the inquiry through **Perspective-Taking** without being required to adopt its spiritual orientation.
+Nor does a chosen [**Fiat Anchor**](../../../../generative/capabilities/creating/definitions/defining_fiat_anchor.md) itself establish that **Love** has one biological, relational, metaphysical, or spiritual source. Its conceptual minimum keeps inquiry open without conferring equal credibility on every speculation. Openness may **preferentially inhabit** **Love** through [**Preferential Inhabitation**](../../../../philosophical/capabilities/inhabiting/definitions/defining_preferential_inhabitation.md) while recognizing that its expressions are partial, mixed, and imperfect, and that the safety and agency of those involved must not be sacrificed to a preferred narrative. Readers may engage the inquiry through [**Perspective-Taking**](../../../../generative/capabilities/imagining/definitions/defining_perspective_taking.md) without being required to adopt its spiritual orientation.
 
 ## Summary
 

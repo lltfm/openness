@@ -11,7 +11,7 @@ Status: needs review
 
 **What may become recognizable when I consider what exceeds—or might exceed—my present grasp, without mistaking the model through which I consider it for the thing itself?**
 
-Together with [**Defining That Which Is Larger**](defining_that_which_is_larger.md), this **Questioning** document expresses **For I Know I Do Not Know** in two complementary practices. *Defining* speaks to the *I Know*: what Openness presently establishes about TWIL, a deliberately chosen **Mental Model** and **Fiat Form** with a definite identifying relationship. *Questioning* speaks to the *I Do Not Know*: recognized questions, uncertainties, counterexamples, and possibilities for further inquiry, including whether this classification remains adequate. **The questions gathered here are only those we can presently recognize; they never exhaust the possible questions about TWIL.** Questions may challenge the present definition, but do not silently revise it.
+In the spirit of **For I Know I Do Not Know**, this document explores questions arising from and reaching beyond the chosen Mental Model and present understanding expressed in [**Defining That Which Is Larger**](defining_that_which_is_larger.md). The questions we recognize can never exhaust the questions that might be asked, including those we have yet to imagine.
 
 ## The First-Person Beginning
 

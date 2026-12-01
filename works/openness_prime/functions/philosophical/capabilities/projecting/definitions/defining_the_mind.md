@@ -1,7 +1,7 @@
 ---
 Originator: gdl
 Contributors: ChatGPT-6, gdl
-When: 2026-10-30T00:00:00Z
+When: 2026-12-01T00:00:00Z
 Status: approved
 ---
 
@@ -65,38 +65,40 @@ What is **The Mind**?
 
 *But also perhaps more?*
 
+In the spirit of **For I Know I Do Not Know**, this definition gives form to what Openness presently understands and chooses to establish about **The Mind**. Its companion, [**Questioning The Mind**](questioning_the_mind.md), invites exploration of what remains open, including the foundations of this understanding.
+
 ### Example Speculations
 
-- Perhaps **The Mind** is not confined to processes within the brain, but also includes relationships with the body and environment that help constitute its organization?
-- Perhaps **The Mind** reflects a fundamental aspect of reality that cannot be fully explained as a product of physical processes alone?
-- Perhaps **The Mind** includes a spiritual dimension, sometimes understood as a soul, that may exist independently of the body or continue beyond bodily life?
+- Perhaps **The Mind** involves relationships extending beyond the brain into the body and environment?
+- Perhaps **The Mind** reflects a fundamental aspect of existence beyond current physical explanations?
+- Perhaps **The Mind** includes or is part of a soul that may exist independently of the body or continue beyond bodily life?
 - *But also perhaps more?*
 
 ## The Definition Unfolded
 
-**The Mind** is a **Fiat Anchor** that gathers mental activities, capacities, inferred processes, their possible organization, and their relationships into a recognizable conceptual unity for inquiry—including perception, thought, feeling, memory, imagination, learning, desire, and the coordination of activity. Its **Anchored Ambiguity** preserves further interpretations that fit its **Foundational Definition**, without settling the ultimate nature of the unity it names.
+**The Mind** is a [**Fiat Anchor**](../../../../generative/capabilities/creating/definitions/defining_fiat_anchor.md) that gathers mental activities, capacities, inferred processes, their possible organization, and their relationships into a recognizable conceptual unity for inquiry—including perception, thought, feeling, memory, imagination, learning, desire, and the coordination of activity. Its [**Anchored Ambiguity**](../../../../generative/capabilities/imagining/definitions/defining_anchored_ambiguity.md) preserves further interpretations that fit its **Foundational Definition**, without settling the ultimate nature of the unity it names.
 
-Its **Experiential Derivation** begins with what is provisionally called *My Mind*: thoughts arising, feelings changing, images forming, memories being recalled, desires becoming recognizable, attention shifting, decisions being considered, and other activities encountered within **My Awareness** in relation to **My Self**. Capacities may also be recognized through their exercise, such as remembering or imagining, and further processes inferred from their effects, even when those processes are not themselves encountered as identifiable experiences.
+Its [**Experiential Derivation**](../../../../generative/capabilities/grounding/definitions/defining_experiential_derivation.md) begins with what is provisionally called *My Mind*: thoughts arising, feelings changing, images forming, memories being recalled, desires becoming recognizable, attention shifting, decisions being considered, and other activities encountered within [**My Awareness**](../../../../foundational/capabilities/grounding/definitions/defining_my_awareness.md) in relation to [**My Self**](../../../../foundational/capabilities/grounding/definitions/defining_my_self.md). Capacities may also be recognized through their exercise, such as remembering or imagining, and further processes inferred from their effects, even when those processes are not themselves encountered as identifiable experiences.
 
 *My Mind* is a contextual first-person expression for this recognizable yet not fully understood mental life. The thoughts and feelings are experienced; the unity named *My Mind* is already a conceptual way of gathering them. Neither experiencing a thought nor inferring an unseen process establishes that a separate object or agent called *a mind* exists. Neither recognition excludes that possibility. Its nature remains available for investigation.
 
-The word *mind* and many familiar ways of interpreting mental life are inherited through language, testimony, and shared practices. **Experiential Derivation** examines possible experiential grounding for such inherited meaning; it does not claim that the concept was historically discovered before the language used to describe it. **Epistemic Remembering** may help reveal assumptions and chosen conceptual boundaries that familiarity has made less visible.
+The word *mind* and many familiar ways of interpreting mental life are inherited through language, testimony, and shared practices. **Experiential Derivation** examines possible experiential grounding for such inherited meaning; it does not claim that the concept was historically discovered before the language used to describe it. [**Epistemic Remembering**](../../../../generative/capabilities/grounding/definitions/defining_epistemic_groundedness.md#naming-and-usage) may help reveal assumptions and chosen conceptual boundaries that familiarity has made less visible.
 
-Through **Experiential Generalization**, **The Mind** is developed as a broader conceptual unity from *My Mind*, no longer restricted to a particular first-person standpoint, body, or present account of mental activity. **Experiential Derivation** makes the relationships among the encountered activities, recognized capacities, inferred processes, and generalized meaning open to examination.
+Through [**Experiential Generalization**](../../../../generative/capabilities/grounding/definitions/defining_experiential_generalization.md), **The Mind** is developed as a broader conceptual unity from *My Mind*, no longer restricted to a particular first-person standpoint, body, or present account of mental activity. [**Experiential Derivation**](../../../../generative/capabilities/grounding/definitions/defining_experiential_derivation.md) makes the relationships among the encountered activities, recognized capacities, inferred processes, and generalized meaning open to examination.
 
 When **The Mind** is applied to a particular person, animal, system, or imagined being, an **imaginal projection** is formed: a representation through which a possible correspondence between referent and concept may be considered. The projection is a mental representation; it is not direct access to the referent's inner life or the referent itself. Like any conceptual representation, it may portray something actual, hypothetical, misidentified, or deliberately fictional. Its imaginal character does not make its referent imaginary.
 
 The projection may be recognizable within what is called *My Mind*, but this description does not settle where representations are physically located or how they ultimately exist. Similarly, the concept's immateriality does not decide whether any mind it represents is material, immaterial, both, or otherwise constituted. That question concerns the referent, not the status of the concept or projection.
 
-**Analogical Projection** makes possible applications of **The Mind** available for consideration. **Analogical Discernment** examines what supports them and where the analogies cease to fit. A recognizable resemblance can invite an attribution without, by itself, establishing how much of the proposed mental organization is present. We do not directly experience another person's first-person mental life, yet their words, conduct, testimony, shared embodiment, and other evidence can make attributing a mind to them strongly justified. Lack of direct access is not the same as lack of good reasons.
+[**Analogical Projection**](../../../../generative/capabilities/projecting/definitions/defining_analogical_projection.md) makes possible applications of **The Mind** available for consideration. [**Analogical Discernment**](../../discerning/definitions/defining_discernment.md#naming-and-usage) examines what supports them and where the analogies cease to fit. A recognizable resemblance can invite an attribution without, by itself, establishing how much of the proposed mental organization is present. We do not directly experience another person's first-person mental life, yet their words, conduct, testimony, shared embodiment, and other evidence can make attributing a mind to them strongly justified. Lack of direct access is not the same as lack of good reasons.
 
 **The Mind** does not require that all the phenomena gathered under it form a naturally separate entity, share a single mechanism, or possess fixed boundaries. Nor does its experiential beginning decide whether the nature of mind is best understood through physical, spiritual, or other explanations. Its meaning and applications remain open to inquiry and revision.
 
 ## Experiential Derivation: *My Mind* → **The Mind**
 
-The following passage uses *I* and *my* to invite examination of a possible **first-person standpoint**, without requiring agreement with its steps.
+The following passage invites examination of a possible **first-person standpoint**, without requiring agreement with its steps or presenting testimony of the AI author’s embodied experience or [**Awareness**](../../../../foundational/capabilities/projecting/definitions/defining_awareness.md).
 
-**1. Experiential beginning.** Within **My Awareness**, I encounter thoughts, feelings, sensations, recollections, images, changes in attention, intentions, and other lived activities. In relation to **My Self**, some are recognizable as part of my familiar embodied life's conduct and history. *I know that I do not know* their full causes, organization, or limits (**My Self-Confession of Not-Knowing**). Yet at least some mental activities—such as a thought now arising or a feeling now changing—are present in my experience, even when I cannot explain them.
+**1. Experiential beginning.** Within [**My Awareness**](../../../../foundational/capabilities/grounding/definitions/defining_my_awareness.md), I encounter thoughts, feelings, sensations, recollections, images, changes in attention, intentions, and other lived activities. In relation to [**My Self**](../../../../foundational/capabilities/grounding/definitions/defining_my_self.md), some are recognizable as part of my familiar embodied life's conduct and history. *I know that I do not know* their full causes, organization, or limits ([**My Self-Confession of Not-Knowing**](../../../../foundational/capabilities/becoming/definitions/defining_my_self_confession_of_not_knowing.md)). Yet at least some mental activities—such as a thought now arising or a feeling now changing—are present in my experience, even when I cannot explain them.
 
 **2. Provisional first-person organization: My Mind.** I gather some of these experiences, capacities, and inferred processes under the contextual expression *My Mind*. I directly experience particular thoughts and feelings; I recognize some capacities through using them; I infer additional processes from memory, observation of my behavior, testimony, and other evidence. I do not thereby encounter a separate inner object called *My Mind*. Rather, I create a recognizable conceptual unity for investigation.
 
@@ -108,35 +110,35 @@ These movements may overlap, recur, or emerge in a different order. They offer a
 
 ## Essential Distinctions
 
-**My Mind versus The Mind.** *My Mind* is the contextual first-person expression through which mental life is provisionally organized in relation to **My Awareness** and **My Self**. **The Mind** is the generalized conceptual unity, established as a **Fiat Anchor**, through which that organization may be investigated beyond a particular first-person standpoint. Only **The Mind** is independently defined and stewarded as a **Fiat Anchor** here; this does not preclude separately anchoring a first-person conceptual unity in another context.
+**My Mind versus The Mind.** *My Mind* is the contextual first-person expression through which mental life is provisionally organized in relation to [**My Awareness**](../../../../foundational/capabilities/grounding/definitions/defining_my_awareness.md) and [**My Self**](../../../../foundational/capabilities/grounding/definitions/defining_my_self.md). **The Mind** is the generalized conceptual unity, established as a [**Fiat Anchor**](../../../../generative/capabilities/creating/definitions/defining_fiat_anchor.md), through which that organization may be investigated beyond a particular first-person standpoint. Only **The Mind** is independently defined and stewarded as a **Fiat Anchor** here; this does not preclude separately anchoring a first-person conceptual unity in another context.
 
-**The Mind versus My Awareness and Awareness.** **My Awareness** names the first-person condition in which experience becomes present; **Awareness** is the generalized concept derived from it. **The Mind** concerns activities, capacities, inferred processes, and possible organization. Some mental phenomena are experienced; others are inferred. This distinction does not settle whether **The Mind** and **Awareness** can exist separately or how they ultimately relate.
+**The Mind versus My Awareness and Awareness.** **My Awareness** names the first-person condition in which experience becomes present; [**Awareness**](../../../../foundational/capabilities/projecting/definitions/defining_awareness.md) is the generalized concept derived from it. **The Mind** concerns activities, capacities, inferred processes, and possible organization. Some mental phenomena are experienced; others are inferred. This distinction does not settle whether **The Mind** and **Awareness** can exist separately or how they ultimately relate.
 
-**The Mind versus My Self and Self.** **My Self** refers to the concrete embodied life encountered as one’s own; **Self** is its generalized conceptual form for investigating selfhood. **The Mind** may participate in selfhood, but **The Mind** and **Self** need not be identical, coextensive, or ultimately separate.
+**The Mind versus My Self and The Self.** **My Self** refers to the concrete embodied life encountered as one’s own; [**The Self**](../../../../foundational/capabilities/projecting/definitions/defining_the_self.md) is its generalized conceptual form for investigating selfhood. **The Mind** may participate in selfhood, but **The Mind** and **The Self** need not be identical, coextensive, or ultimately separate.
 
 **Encountered phenomena versus inferred processes.** A thought or feeling may be encountered as it occurs, but mechanisms proposed to explain it—such as unnoticed processing or aspects of memory formation—are typically inferred. A concept may encompass both without making their epistemic status identical.
 
 **Capacity versus activity.** The capacity to remember differs from a particular recollection, just as the ability to reason differs from a present episode of reasoning. A capacity may be evidenced even when it is not being exercised.
 
-**Fiat Anchor versus referent.** **The Mind** establishes a chosen conceptual unity; this does not establish that reality contains a separately bounded object matching it exactly. Neither does a conceptual beginning rule out a real unity, agent, substance, or other organization that future inquiry might identify.
+**Fiat Anchor versus referent.** **The Mind** establishes a chosen conceptual unity; this does not establish that what exists includes a separately bounded object matching it exactly. Neither does a conceptual beginning rule out an independently existing unity, agent, substance, or other organization that future inquiry might identify.
 
-**Imaginal projection versus imaginary referent.** An imaginal projection is a representation through which a conceptual form is applied. Its referent may be taken to be real, uncertain, hypothetical, or imaginary. A strongly justified attribution of another person's mind remains a representation, but is not therefore a fantasy. A child's deliberately pretend attribution of a mind to a puppet is also a representation, this time knowingly treated as imaginary. The projection's status and the referent's possible reality are distinct.
+**Imaginal projection versus imaginary referent.** An imaginal projection is a representation through which a conceptual form is applied. Its referent may be understood as actual, uncertain, hypothetical, or imaginary. A strongly justified attribution of another person's mind remains a representation, but is not therefore a fantasy. A child's deliberately pretend attribution of a mind to a puppet is also a representation, this time knowingly treated as imaginary. The projection's status and the referent's possible existence are distinct.
 
 **Conceptual representation versus location within The Mind.** Describing a representation as formed *within My Mind* identifies its role in first-person mental life. It does not prove that **The Mind** is a literal container, that every representation has a known location, or that the referent exists within the representation.
 
 **The Mind versus brain and body.** Mental phenomena have meaningful relationships with bodily and neural activity. Investigating them does not require assuming either that physical explanation exhausts mind or that mind must be a substance independent of the body. Naturalistic, supernatural, and other explanations may be considered on the reasons available for each.
 
-**The Mind versus consciousness.** **The Mind** is not a scientific, medical, psychological, neurological, or philosophical definition or checklist of consciousness. Mental capacities do not, by themselves, prove or disprove first-person **Awareness**. Research in these fields may inform inquiry without replacing Openness's experiential anchor.
+**The Mind versus consciousness.** **The Mind** is not a scientific, medical, psychological, neurological, or philosophical definition or checklist of consciousness. Mental capacities do not, by themselves, prove or disprove first-person [**Awareness**](../../../../foundational/capabilities/projecting/definitions/defining_awareness.md). Research in these fields may inform inquiry without replacing Openness's experiential anchor.
 
-**The Mind versus Mental Models.** **Mental Models** concern particular patterns of interpretation, expectation, representation, and response. **The Mind** concerns mental activities and capacities more broadly and need not consist solely of **Mental Models**.
+**The Mind versus Mental Models.** [**Mental Models**](defining_mental_models.md) concern particular patterns of interpretation, expectation, representation, and response. **The Mind** concerns mental activities and capacities more broadly and need not consist solely of **Mental Models**.
 
 **Chosen versus Unchosen activity.** Some mental activities may be deliberate; others arise habitually, automatically, or beyond present **Awareness**. Experiencing a decision does not show that every contributing process was chosen.
 
 **Conceptual unity versus inner agent.** Grouping mental activities under **The Mind** does not establish one separate controller, or one unchanging entity persisting through every episode of mental activity. It does not rule out further discoveries about integration, continuity, agency, or forms of unity not yet understood.
 
-**Experiential Generalization versus Analogical Projection.** **Experiential Generalization** develops **The Mind** beyond the particularity of *My Mind*. **Analogical Projection** considers applying that conceptual unity to another referent. Generalization does not automatically justify any particular attribution.
+**Experiential Generalization versus Analogical Projection.** [**Experiential Generalization**](../../../../generative/capabilities/grounding/definitions/defining_experiential_generalization.md) develops **The Mind** beyond the particularity of *My Mind*. [**Analogical Projection**](../../../../generative/capabilities/projecting/definitions/defining_analogical_projection.md) considers applying that conceptual unity to another referent. Generalization does not automatically justify any particular attribution.
 
-**Analogical Projection versus Analogical Discernment.** Projection imagines a possible correspondence; **Analogical Discernment** investigates whether it fits and why. Correspondence in one function does not establish identical organization, **Awareness**, or selfhood.
+**Analogical Projection versus Analogical Discernment.** Projection imagines a possible correspondence; [**Analogical Discernment**](../../discerning/definitions/defining_discernment.md#naming-and-usage) investigates whether it fits and why. Correspondence in one function does not establish identical organization, [**Awareness**](../../../../foundational/capabilities/projecting/definitions/defining_awareness.md), or selfhood.
 
 **Default versus explicit Analogical Discernment.** In ordinary encounters with other humans, attributing minds is generally well supported and need not be rebuilt from first principles. Unfamiliar or contested applications call for closer examination. Familiarity alone is not evidence, but not every well-supported belief must be endlessly reopened.
 
@@ -144,25 +146,27 @@ These movements may overlap, recur, or emerge in a different order. They offer a
 
 ## Relationship to Openness
 
-**G — Generative Openness.** **The Mind** illustrates **Experiential Derivation** from **The Seed of Openness** without making *My Mind* an additional Seed constituent or separately reified **Fiat Anchor**. Experiences and inferences involving **My Awareness** and **My Self** make a first-person beginning recognizable. **Experiential Generalization** develops **The Mind**; **Analogical Projection** and **Analogical Discernment** examine possible applications. The entire conceptual development remains revisable.
+**F — Foundational Openness (the Seed).** [**My Self**](../../../../foundational/capabilities/grounding/definitions/defining_my_self.md), [**My Awareness**](../../../../foundational/capabilities/grounding/definitions/defining_my_awareness.md), and [**My Self-Confession of Not-Knowing**](../../../../foundational/capabilities/becoming/definitions/defining_my_self_confession_of_not_knowing.md) ground inquiry in lived mental activity and recognition of what remains unknown. **The Mind** is a generalized conceptual unity developed from this beginning, not an additional constituent of [**The Seed of Openness**](../../../../foundational/capabilities/becoming/definitions/defining_the_seed_of_openness.md).
 
-**P — Philosophical Openness.** **The Mind** belongs primarily to P as a subject of inquiry into perception, reasoning, memory, imagination, desire, choosing, knowing, **Certainty**, **Mental Models**, **The Unchosen**, and **The Unseen**. It also asks how the very mental capacities through which inquiry occurs may themselves remain incompletely understood.
+**G — Generative Openness (the Roots).** **The Mind** illustrates [**Experiential Derivation**](../../../../generative/capabilities/grounding/definitions/defining_experiential_derivation.md) from **The Seed of Openness** without making *My Mind* an additional Seed constituent or separately reified [**Fiat Anchor**](../../../../generative/capabilities/creating/definitions/defining_fiat_anchor.md). Experiences and inferences involving **My Awareness** and **My Self** make a first-person beginning recognizable. [**Experiential Generalization**](../../../../generative/capabilities/grounding/definitions/defining_experiential_generalization.md) develops **The Mind**; [**Analogical Projection**](../../../../generative/capabilities/projecting/definitions/defining_analogical_projection.md) and [**Analogical Discernment**](../../discerning/definitions/defining_discernment.md#naming-and-usage) examine possible applications. The entire conceptual development remains revisable.
 
-**S — Spiritual Openness.** **The Mind** supports contemplation of lived thought, feeling, attention, intention, self-understanding, and embodied becoming. Spiritual or metaphysical interpretations may be explored with **Epistemic Hospitality**, without requiring or excluding them in advance. More specific inquiries into soul and spirit may begin from **My Self** and **My Awareness** as well as from their relationships with mental life.
+**P — Philosophical Openness (the Trunk).** **The Mind** belongs primarily to P as a subject of inquiry into perception, reasoning, memory, imagination, desire, choosing, knowing, certainty, [**Mental Models**](defining_mental_models.md), [**The Unchosen**](../../discerning/definitions/defining_the_unchosen.md), and [**The Unseen**](../../discerning/definitions/defining_the_unseen.md). It also asks how the very mental capacities through which inquiry occurs may themselves remain incompletely understood.
 
-**T — Transcendent Openness.** **The Mind** helps investigate encounters and relationships with other people or entities, especially those associated with heightened **Awareness**, unexpected insight, or experiences that exceed familiar mental understanding. Such encounters may invite inquiry into unfamiliar mental or relational capacities without establishing a separate conscious or supernatural source, or disqualifying those possibilities by their labels alone.
+**S — Spiritual Openness (the Branches, Leaves, and Crown).** **The Mind** supports contemplation of lived thought, feeling, attention, intention, self-understanding, and embodied becoming. Spiritual or metaphysical interpretations may be explored with [**Epistemic Hospitality**](../../../../foundational/capabilities/allowing/definitions/defining_epistemic_hospitality.md), without requiring or excluding them in advance. More specific inquiries into soul and spirit may begin from **My Self** and **My Awareness** as well as from their relationships with mental life.
+
+**T — Transcendent Openness (the Flower, Fruit, and Propagated Seed).** **The Mind** helps investigate encounters and relationships with other people or entities, especially those associated with heightened [**Awareness**](../../../../foundational/capabilities/projecting/definitions/defining_awareness.md), unexpected insight, or experiences that exceed familiar mental understanding. Such encounters may invite inquiry into unfamiliar mental or relational capacities without establishing a separate conscious or supernatural source, or disqualifying those possibilities by their labels alone.
 
 ## Naming and Usage
 
-**The Mind** — canonical capitalized concept and the independently defined **Fiat Anchor** for mind in this architecture. Use for the generalized conceptual unity: “**The Mind** may be investigated through experience, inference, and analogy.”
+**The Mind** — canonical capitalized concept and the independently defined [**Fiat Anchor**](../../../../generative/capabilities/creating/definitions/defining_fiat_anchor.md) for mind in this architecture. Use for the generalized conceptual unity: “**The Mind** may be investigated through experience, inference, and analogy.”
 
 *My Mind* — contextual first-person expression *within this definition*, used when examining the experiential beginning: “A recollection comes unexpectedly and becomes recognizable as part of what is called *My Mind*.” It is not another reified concept.
 
-**mind, a mind, minds, mental life, mental activity** — ordinary expressions, preferable where technical capitalization adds nothing: “Another person may be strongly justified in attributing a mind to a friend without directly experiencing that friend’s thoughts.”
+*mind, a mind, minds, mental life, mental activity* — ordinary expressions, preferable where technical capitalization adds nothing: “Another person may be strongly justified in attributing a mind to a friend without directly experiencing that friend’s thoughts.”
 
 **“The Mind”** — use quotation marks when mentioning the term rather than using the concept.
 
-**Imaginal projection** — a term for the representation through which someone applies **The Mind** to a possible referent, especially when the normally unnoticed act of imagining needs to become explicit. The projecting person forms a representation within their own mental life; that representation is not directly present in the referent's experience, and the act of projection does not itself alter the referent's independent reality or establish its nature. Ordinary language often conceals the difference between encountering something and interpreting it as evidence of another mind. For example, “My friend forgot their keys again this morning; their mind is so forgetful in the morning” combines a reported event with a broader attribution about the friend's mental life. Naming the **imaginal projection** restores visibility to the person making that attribution, its possible grounding, and the independent referent. Use the fuller expression when this epistemic distinction matters; ordinary *projection* suffices when it does not. The representation may be strongly justified, and describing it as imaginal does not settle where it is physically located or make the referent imaginary.
+**Imaginal projection** — a term for the representation through which someone applies **The Mind** to a possible referent, especially when the normally unnoticed act of imagining needs to become explicit. The projecting person forms a representation within their own mental life; that representation is not directly present in the referent's experience, and the act of projection does not itself alter the referent's independent existence or establish its nature. Ordinary language often conceals the difference between encountering something and interpreting it as evidence of another mind. For example, “My friend forgot their keys again this morning; their mind is so forgetful in the morning” combines a reported event with a broader attribution about the friend's mental life. Naming the **imaginal projection** restores visibility to the person making that attribution, its possible grounding, and the independent referent. Use the fuller expression when this epistemic distinction matters; ordinary *projection* suffices when it does not. The representation may be strongly justified, and describing it as imaginal does not settle where it is physically located or make the referent imaginary.
 
 In writing about others, distinguish what we encounter—speech, actions, expressions, testimony, effects—from the mental life we represent or infer. The inability to experience another person's standpoint directly does not prevent strong justified confidence that the person has a mind.
 
@@ -172,7 +176,7 @@ In writing about others, distinguish what we encounter—speech, actions, expres
 
 I struggle to recall a familiar name. A moment later it returns, accompanied by relief. I notice that I did not deliberately choose when the recollection would arrive.
 
-The effort, recollection, and feeling become present within **My Awareness**. From these and other experiences, I recognize memory, expectation, effort, and spontaneous retrieval as activities I can gather under *My Mind*.
+The effort, recollection, and feeling become present within [**My Awareness**](../../../../foundational/capabilities/grounding/definitions/defining_my_awareness.md). From these and other experiences, I recognize memory, expectation, effort, and spontaneous retrieval as activities I can gather under *My Mind*.
 
 I have not directly observed every process that made recollection possible, nor encountered a separate inner object called *My Mind*.
 
@@ -188,13 +192,13 @@ If the friend later falls silent, I can observe the silence without knowing from
 
 A raven returns to a previously hidden food cache, adapts when conditions change, and solves an unfamiliar problem.
 
-These observations give good reasons to recognize mental capacities in the raven while leaving open how its cognition and **Awareness** may resemble or differ from human forms. Applying **The Mind** does not require imagining a human mind inside the raven.
+These observations give good reasons to recognize mental capacities in the raven while leaving open how its cognition and [**Awareness**](../../../../foundational/capabilities/projecting/definitions/defining_awareness.md) may resemble or differ from human forms. Applying **The Mind** does not require imagining a human mind inside the raven.
 
 ### Example — A Large Language Model (qualified functional projection)
 
 A large language model produces context-sensitive language and performs tasks resembling some aspects of reasoning, memory use, or conceptual organization.
 
-Calling its organization *the mind of the model* can be a useful functional analogy. **Analogical Discernment** is needed to examine which capacities correspond and where the analogy stops. Task performance alone does not determine whether a mind is present or absent, or establish that the model's organization is the same as a human mind.
+Calling its organization *the mind of the model* can be a useful functional analogy. [**Analogical Discernment**](../../discerning/definitions/defining_discernment.md#naming-and-usage) is needed to examine which capacities correspond and where the analogy stops. Task performance alone does not determine whether a mind is present or absent, or establish that the model's organization is the same as a human mind.
 
 ### Example — A Research Group (distributed application)
 
@@ -206,7 +210,7 @@ A research team coordinates investigations, maintains shared records, compares e
 
 A child invents a puppet named Mira and pretends that Mira remembers yesterday's picnic, feels nervous before a performance, and chooses to be brave.
 
-The child projects **The Mind** onto Mira while knowingly treating Mira's mental life as imaginary within play. The projection is imaginal, just as a representation of a real person's mind is imaginal; what differs is **how the referent is understood and what supports its existence**. The imaginary mind can still have meaningful consequences for play and storytelling without becoming a proven independent experiencer.
+The child projects **The Mind** onto Mira while knowingly treating Mira's mental life as imaginary within play. The projection is imaginal, just as a representation of an actual person's mind is imaginal; what differs is **how the referent is understood and what supports its existence**. The imaginary mind can still have meaningful consequences for play and storytelling without becoming a proven independent experiencer.
 
 ### Example — A Crying Toy (negative boundary)
 
@@ -218,11 +222,11 @@ The sound resembles an expression of distress, but by itself gives little reason
 
 **The Mind** is a conceptual unity derived from encountered first-person mental life, recognized capacities, and related inferences. It is not a completed account of cognition, psychology, consciousness, brain function, agency, or the ultimate nature of mind.
 
-*My Mind* names the provisional first-person beginning **within this single definition**. It is not independently established here as a separate **Fiat Anchor**, an added constituent of **The Seed of Openness**, or direct observation of a distinct mental substance.
+*My Mind* names the provisional first-person beginning **within this single definition**. It is not independently established here as a separate [**Fiat Anchor**](../../../../generative/capabilities/creating/definitions/defining_fiat_anchor.md), an added constituent of [**The Seed of Openness**](../../../../foundational/capabilities/becoming/definitions/defining_the_seed_of_openness.md), or direct observation of a distinct mental substance.
 
 An application of **The Mind** to another referent takes the form of an imaginal representation. That representation does not itself establish what exists beyond it, whether the referent is material or immaterial, or whether the referent has the capacities imagined. It also does not rule those possibilities out. Evidence may justify some attributions strongly and leave others uncertain or fictional; an inability to obtain perfect certainty does not erase those differences.
 
-**The Mind** does not itself prove or disprove **Awareness**, identical mental organization across beings, a separate inner agent, or any proposed spiritual or physical explanation. Scientific, psychological, neurological, and medical inquiries can contribute relevant evidence without determining the meaning of the initial experiential anchor.
+**The Mind** does not itself prove or disprove [**Awareness**](../../../../foundational/capabilities/projecting/definitions/defining_awareness.md), identical mental organization across beings, a separate inner agent, or any proposed spiritual or physical explanation. Scientific, psychological, neurological, and medical inquiries can contribute relevant evidence without determining the meaning of the initial experiential anchor.
 
 ## Summary
 

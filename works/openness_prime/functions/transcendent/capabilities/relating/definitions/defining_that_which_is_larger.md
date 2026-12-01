@@ -33,7 +33,7 @@ What is **That Which Is Larger**?
 
 **That Which Is Larger** (**TWIL**) is a deliberately chosen **Mental Model** and [**Fiat Form**](../../../../generative/capabilities/creating/definitions/defining_fiat_form.md), belonging primarily to **T — Transcendent Openness**. Its identifying relationship is definite even while particular applications, possible referents, and what further encounters may disclose remain open.
 
-The companion [**Questioning That Which Is Larger**](questioning_that_which_is_larger.md) expresses the *I Do Not Know* of **For I Know I Do Not Know**: the questions, limits, and possibilities that remain open about TWIL. This **Defining** document expresses the *I Know*: what Openness can presently articulate and establish through its chosen defining relationship and supporting distinctions. Together they hold present understanding and its incompleteness in view, without claiming that either is final.
+In the spirit of **For I Know I Do Not Know**, this definition gives form to **That Which Is Larger** (TWIL) as a deliberately chosen **Mental Model**. Its companion, [**Questioning That Which Is Larger**](questioning_that_which_is_larger.md), invites exploration of its possibilities, applications, limits, and the foundations of the model itself.
 
 ### Example Application
 
