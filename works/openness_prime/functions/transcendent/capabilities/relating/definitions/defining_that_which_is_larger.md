@@ -1,4 +1,4 @@
-_---
+---
 Originator: gdl
 Contributors: ChatGPT-6
 When: 2026-11-30T00:00:00Z
@@ -19,11 +19,11 @@ Status: needs review
 
 *A touch, a tremble—shadows of a truth too large for us to grasp.*
 
-*But let us faithfully render the shadow of "that which is larger".*
+*But let us faithfully render the shadow of **that which is larger**.*
 
-*So that we may imagine all which it might be,*
+*So that we may imagine all which it might be;*
 
-*and return to re-imagining it again, and again, and again.*
+*And later return to re-imagining it again, and again, and again.*
 
 ## Foundational Definition
 
@@ -37,7 +37,7 @@ In the spirit of **For I Know I Do Not Know**, this definition gives form to **T
 
 ### Example Application
 
-**A river.** I stand beside a river, watching its current and hearing its sound. I recognize that these encounters cannot reveal all that the river *is*, and apply **TWIL** to that exceeding. I attend to these sights and sounds as **TWIL's Shadow**, and notice my **Rendering**—the *imaginal-objective-reality* account I form of “the river,” shaped partly by expectations and inherited stories. Through **Self-Honesty**, I examine where that account may be incomplete or misleading, especially when what I encounter conflicts with what I have been told, and aspire toward a **Faithful Rendering**. *What else might be true of this river?*
+**A river.** I stand beside a river, watching its current and hearing its sound. I recognize that these encounters cannot reveal all that the river *is*, and apply **TWIL** to that exceeding. I attend to these sights and sounds as **TWIL's Shadow**, and notice my **Rendering**—the *imaginal-objective-reality* account I form of “the river,” shaped partly by my expectations (e.g. my map) and inherited stories. Through **Self-Honesty**, I examine where that account may be incomplete or misleading, especially when what I encounter conflicts with what I have been told. I still aspire toward a **Faithful Rendering**, even though I know I will fall short. *What else might be true of this river? I look closer.*
 
 Other applications and their limits are developed in **Examples** below.
 
