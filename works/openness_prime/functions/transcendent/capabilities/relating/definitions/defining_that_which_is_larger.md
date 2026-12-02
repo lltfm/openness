@@ -225,7 +225,7 @@ These applications of **TWIL** move among first-person, second-person, shared, a
 
 Long ago, villagers saw water withdraw, heard an approaching roar, and watched as a destructive tsunami wave arrived and destroyed their village. Those events are examined as **Shadow** from each person's standpoint. The villagers recorded in their history that the event was nature warning them, divine displeasure, and providence for where to build the new village, each a different **Rendering** of the **Shadow**.
 
-Centuries later, a researcher reads villager accounts and investigates nearby geological recoreds and deposits, seismic records, and inherited testimony—different, partly mediated **Shadows**—and develops a geological **Rendering** involving an undersea earthquake or landslide as the cause. Their **Faithful Rendering** still preserves what witnesses reported and their ***Renderings** while comparing explanations with their evidence.
+Centuries later, a researcher reads villager accounts and investigates nearby geological records and deposits, seismic records, and inherited testimony—different, partly mediated **Shadows**—and develops a geological **Rendering** involving an undersea earthquake or landslide as the cause. Their **Faithful Rendering** still preserves what witnesses reported and their **Renderings** while comparing explanations with their evidence.
 
 ### Example — Heat in a Dark Room
 
