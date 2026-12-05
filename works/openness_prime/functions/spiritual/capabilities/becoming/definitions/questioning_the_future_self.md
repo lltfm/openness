@@ -1,3 +1,10 @@
+---
+Originator: gdl
+Contributors: ChatGPT-6
+When: 2026-12-05T00:00:00Z
+Status: needs review
+---
+
 # Questioning The Future Self
 
 ## Opening Question
