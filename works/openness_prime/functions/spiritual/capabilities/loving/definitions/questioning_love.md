@@ -1,7 +1,7 @@
 ---
 Originator: gdl
 Contributors: ChatGPT-6, gdl
-When: 2026-12-01T00:00:00Z
+When: 2026-12-07T00:00:00Z
 Status: needs review
 ---
 
@@ -58,11 +58,23 @@ The mythopoetic [**The Master Liar**](../../discerning/definitions/defining_the_
 A person may offer attention before learning the word Love or deliberately adopting its Openness definition. A person's conception of Love may also organize expectation, interpretation, and response, and thus participate in a [**Mental Model**](../../../../philosophical/capabilities/projecting/definitions/defining_mental_models.md). These possibilities invite a distinction between the concept, a model employing it, and what the concept helps recognize.
 
 - Would classifying Love primarily as a Mental Model obscure the possibility of attention actually being offered?
-- How does the chosen [**Fiat Anchor**](../../../../generative/capabilities/creating/definitions/defining_fiat_anchor.md) differ from a model of the psychological, relational, or spiritual processes through which Love might be realized?
+- How does the chosen minimum pattern differ from a model of the psychological, relational, or spiritual processes through which Love might be realized?
 - Is the minimal anchor sufficient to distinguish Love from related forms of attention, or do persistent counterexamples disclose a reason for explicit revision?
 - What ordinary meanings of love fit the maintained anchor, and which would require a different concept or a revised anchor?
-
 - Could enduring love be present even when no attention is presently being given? Would that be a compatible unfolding of the anchor or a counterexample requiring revision?
+
+## The Pattern and Its Further Possibilities
+
+The present definition establishes Love as a [**Fiat Form**](../../../../generative/capabilities/creating/definitions/defining_fiat_form.md) with **Anchored Ambiguity**, retaining *attention given freely* as a definite minimum. It does not classify Love as a [**Fiat Anchor**](../../../../generative/capabilities/creating/definitions/defining_fiat_anchor.md): the invitation to speculate about Love's further nature does not by itself make the identifying pattern an open choice of conceptual delineation.
+
+**A definite pattern with open unfoldings.** The ambiguity invited here concerns what else Love might be while preserving *attention given freely*, not a deliberately unsettled delineation of that minimum. Unlike [**The Mind**](../../../../philosophical/capabilities/projecting/definitions/defining_the_mind.md), which makes the boundaries of a chosen conceptual unity available for contemplation, Love identifies a recognizable relation of freely giving attention. It is therefore not established as a [**Fiat Anchor**](../../../../generative/capabilities/creating/definitions/defining_fiat_anchor.md). Questions about the meaning, realization, or recognition of attention, giving, and freedom remain available for examination; they do not invite each reader to choose a different identifying pattern. An alternative minimum may be proposed through explicit Conceptual Revision.
+
+- What might Love also be while the minimum pattern remains recognizable?
+- When a speculation illuminates the nature or conditions of attention, giving, or freedom, does it unfold the pattern, clarify a term, or propose a different identifying pattern?
+- If the grounds for attributing freely given attention in a particular encounter are uncertain, does that uncertainty concern the application of the pattern or its meaning?
+- Could an inquiry reveal consequentially different compatible delineations of the minimum itself? What would make a Fiat Anchor classification illuminating, rather than simply recording the fact that a definition was chosen?
+- If a proposed understanding of Love dispenses with freely given attention altogether, how might it be explored on its own terms or proposed as an explicit Conceptual Revision rather than presented as a compatible unfolding?
+- Can an inquirer challenge the minimum itself without either adopting a different definition silently or being obliged to accept the present definition?
 
 ## Returning to Experience
 

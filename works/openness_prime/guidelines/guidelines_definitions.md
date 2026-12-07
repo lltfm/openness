@@ -1,3 +1,10 @@
+---
+Originator: gdl
+Contributors: ChatGPT-6, gdl
+When: 2026-12-07T00:00:00Z
+Status: needs review
+---
+
 # Openness Definition Guidelines
 
 ## Purpose
@@ -14,7 +21,7 @@ Each maintained Openness **definition** comprises two companion files, **Definin
 
 A concept needs a clear identifying meaning, intended scope, and sufficient distinctions to make its applications recognizable and examinable. Make clear what is stipulated, encountered, inferred, proposed, and unresolved.
 
-**Precision does not require eliminating ambiguity.** It requires identifying where ambiguity is permitted and what remains fixed. Meaningful openness is not permission for arbitrary reinterpretation.
+**Precision does not require eliminating ambiguity.** It requires recognizing what is established, what ambiguity is deliberately preserved, and what ambiguity remains in the language used to express it. Aspire to minimize avoidable *Normal Ambiguity* while preserving the reader's freedom to interpret. Distinguish *Unfolding Ambiguity* from *Pattern Ambiguity* (Section I.2a); neither needs to be minimized merely because it is ambiguity. [**Precise Ambiguity**](../functions/generative/capabilities/imagining/definitions/defining_precise_ambiguity.md) supports clarity about these differences without presuming that a definition can exhaust its subject or perfectly determine every reader's understanding.
 
 **A deliberately adopted axiom is not identical to a demonstrated empirical generalization.** When Openness explicitly establishes a foundational premise, name its status and practical significance honestly. Do not treat the axiom as proof of any particular empirical claim; Questioning remains free to challenge the premise itself.
 
@@ -22,7 +29,7 @@ A concept needs a clear identifying meaning, intended scope, and sufficient dist
 
 ### 2. Anchor Integrity and Bounded Ambiguity
 
-[**Anchored Ambiguity**](../functions/generative/capabilities/imagining/definitions/defining_anchored_ambiguity.md) is a deliberate choice, not the default for every Openness definition. Use it to preserve further compatible possibilities about an established meaning or possible referent. Use an ordinary direct definition when a conceptual instrument is being stipulated and no additional interpretive ambiguity is intended.
+[**Anchored Ambiguity**](../functions/generative/capabilities/imagining/definitions/defining_anchored_ambiguity.md) is a deliberate choice, not the default for every Openness definition. Use it to preserve further compatible possibilities about an established meaning or possible referent: *Unfolding Ambiguity*. Its identifying pattern may itself be definite or may explicitly preserve *Pattern Ambiguity*. Use an ordinary direct definition when no further compatible unfoldings of the concept are deliberately invited through Anchored Ambiguity. A direct definition may still identify a form with open applications or one whose delineation is a subject of inquiry; every natural-language definition also remains subject to *Normal Ambiguity*.
 
 For [**Anchored Ambiguity**](../functions/generative/capabilities/imagining/definitions/defining_anchored_ambiguity.md), every qualifying speculative interpretation must **fit the Foundational Definition**. **At least this** establishes the identifying minimum; *But also perhaps more?* invites compatible inquiry beyond it. Further possibilities may involve physical, social, psychological, metaphysical, spiritual, or other realizations, not merely variations on a representation. Chosen conceptual origin neither establishes nor excludes an independently existing referent.
 
@@ -34,6 +41,88 @@ Ask two separate questions:
 A non-fitting possibility may merit investigation outside this concept or an **explicit Conceptual Revision**. Do not silently admit it by stretching the current anchor. Revisions should identify consequences for dependent definitions, derivations, Methods, and works. Revision is possible, not compulsory: an anchor may remain useful, accurate, or sufficiently complete for its intended purpose.
 
 This fit test concerns interpretations offered *as instances or elaborations of the established concept*; it does not prohibit inquiry into ideas outside it.
+
+### 2a. Recognizing Ambiguity and Choosing Conceptual Classifications
+
+**Identify what is ambiguous before deciding how to express it.** The following three names are provisional analytical coinages for use in definition work, not independently reified Openness Concepts, new Generative Methods, or additions to the Generative Engine. They distinguish dimensions that can coexist, not three exclusive kinds of definitions. Use them where they illuminate actual differences; do not impose them as boilerplate. Their proposed meanings remain available for inquiry and refinement.
+
+#### Normal Ambiguity — interpreting the language of a pattern
+
+*Normal Ambiguity* is the residual latitude, uncertainty, or multiplicity of interpretation arising in the language through which a meaning is expressed, including ordinary polysemy, contextual variation, vagueness, and the limits of explanation. Even a definite identifying pattern may admit differences in how its words and relationships are understood. It does not require that these differences were deliberately introduced into the pattern.
+
+In [**Love**](../functions/spiritual/capabilities/loving/definitions/defining_love.md), *attention given freely* is a definite identifying pattern. What constitutes attention? What distinguishes giving from directing? What does freedom mean in constrained circumstances? Such questions can be important without indicating that Openness has deliberately left the minimum itself unsettled. Difficulty in deciding whether someone freely gave attention in an encounter may additionally concern the facts, the fit of an application, or the grounds of an inference; do not classify every epistemic uncertainty as Normal Ambiguity.
+
+**Aspire to minimize Normal Ambiguity as much as possible without loss of essential meaning or deliberately preserved openness.** Choose clear words, distinguish likely conflations, and provide economical explanation, examples, and contrasts where they help. Do not try to eliminate all ordinary language, require an infinite chain of subsidiary definitions, or inflate an anchor to anticipate every conceivable reading. A definite pattern is not a claim of perfectly unambiguous language.
+
+**Readers are always free to interpret Normal Ambiguity as much as they wish.** Their freedom to interpret, question, imagine, and develop their own meanings is not granted or limited by Openness. A reader may understand a word differently, compare readings, reject an offered interpretation, or form an independent definition. Distinguish that freedom from claiming that every interpretation fits the maintained Concept or that a private reading changes its official meaning. Where differences matter, explain the intended meaning and reasons for it rather than treating disagreement as a failure of openness. Unexpected interpretations may disclose genuine inadequacies and invite clarification or explicit revision. Anchor integrity governs the maintained form, not the reader's thinking.
+
+#### Unfolding Ambiguity — speculation from the pattern
+
+*Unfolding Ambiguity* is the deliberate preservation of further possibilities that fit an established identifying pattern without being settled by it. Its characteristic question is *Given at least this, what else might be true?* The exploratory activity may be called *unfolding speculation*.
+
+[**Anchored Ambiguity**](../functions/generative/capabilities/imagining/definitions/defining_anchored_ambiguity.md) is an established expression of this dimension: it gives a sufficiently recognizable beginning and invites further compatible interpretations, realizations, or understandings of what that beginning may represent. It does not require ambiguity in the beginning itself. Further possibilities may be about what exists or might exist, not merely alternative descriptions of the concept.
+
+For Love, contemplating whether freely given attention participates in a spiritual unity or unfolds into compassion need not alter the pattern *attention given freely*. These possibilities remain examinable through Discernment; compatibility is not evidence or equal credibility. The invitation does not license replacing the minimum with a familiar but incompatible meaning of love.
+
+#### Pattern Ambiguity — speculation about the pattern
+
+*Pattern Ambiguity* is explicitly recognized and deliberately preserved latitude or indeterminacy within the identifying pattern itself, inviting inquiry into how that pattern might be understood, constituted, or delineated. Its characteristic question is *What exactly is the “at least this” that we are establishing?* The exploratory activity may be called *formative speculation*.
+
+[**Fiat Anchor**](../functions/generative/capabilities/creating/definitions/defining_fiat_anchor.md) expresses a particular use of Pattern Ambiguity: a named, immaterial conceptual unity whose chosen formation makes meaningful ambiguity about its delineation, including its membership or boundaries, available for inquiry. **The reason to employ Fiat Anchor is ambiguity in the identifying pattern of the unity, not simply that its formation was contingent or deliberately chosen.** Other expressions of Pattern Ambiguity may be developed in the future. Do not equate all Pattern Ambiguity with Fiat Anchor, nor reify new types merely to complete a taxonomy.
+
+In [**The Mind**](../functions/philosophical/capabilities/projecting/definitions/defining_the_mind.md), the first-person grounding and generalized conceptual unity are recognizable, yet the delineation remains open: what bodily processes, emotions, capacities, environmental relationships, or distributed activities belong to this unity? This is more than not knowing whether a particular referent fits. A stable Foundational Definition can establish a partially indeterminate unity. The Mind may also invite speculation about its possible underlying nature while preserving that beginning, expressing Unfolding Ambiguity as well.
+
+An exact boundary may have been chosen for excellent reasons from several alternatives. If the maintained pattern settles that boundary, its historical contingency and revisability are not by themselves deliberately preserved Pattern Ambiguity. Ordinary interpretive difficulties may remain. Conversely, evidence and practice may strongly constrain an explicitly open delineation without settling it completely. Ambiguity does not mean caprice, equal warrant, or absence of a recognizable minimum.
+
+#### Speculation through a pattern is another movement
+
+A Concept can be an interpretive instrument through which unfamiliar possibilities become recognizable without inviting alternate meanings or delineations of the instrument itself. Ask *What becomes conceivable when this pattern is employed as a lens?* Distinguish this from speculation about what the phenomenon itself might additionally be and from formative speculation about the pattern. An inquiry can move among these activities; one question may involve several, depending on what it asks. For example, whether mind extends beyond the brain may concern its realization, the inclusion of further constituents, or the warrant of a particular attribution.
+
+In [**TWIL**](../functions/transcendent/capabilities/relating/definitions/defining_that_which_is_larger.md), the definite relationship of exceeding a standpoint's present grasp supports open-ended investigation of possible referents, encounters, and emergence. These speculations are made through the model, not necessarily about what TWIL itself might additionally mean. A concept's use as a lens does not automatically establish Mental Model status; neither open applications nor uncertainty about referents establishes Anchored Ambiguity or Fiat Anchor.
+
+#### Comparative exemplars
+
+| Concept | Unfolding Ambiguity | Pattern Ambiguity | Classification guidance |
+|---|---|---|---|
+| **The Mind** | Deliberately preserved | Deliberately preserved in the unity's delineation | Fiat Form, Fiat Anchor, Anchored Ambiguity |
+| **Love** | Deliberately preserved | Not deliberately introduced into the minimum | Fiat Form, Anchored Ambiguity; preferentially inhabited |
+| **The Future Self** | Deliberately preserved | Not deliberately introduced into the identifying relationship | Fiat Form, Anchored Ambiguity |
+| **TWIL** | Not formally established for the model itself | Not deliberately introduced | Fiat Form, Mental Model |
+
+All four remain subject to Normal Ambiguity, criticism, further inquiry, and possible Conceptual Revision. This table guides classification; it does not amend the anchors. In [**The Future Self**](../functions/spiritual/capabilities/becoming/definitions/defining_the_future_self.md), remembering who one has been, encountering My Self as who one has become, and imagining who one may yet become establish an experiential pattern for considering possible future expressions of The Self. Whether familiar embodied continuity, those who become from us, or spiritual continuity might illuminate further possibilities is available for contemplation where the pattern is preserved. Derivation from The Self or The Mind does not automatically confer Fiat Anchor status. A later inquiry that genuinely reopens the identifying pattern itself must distinguish such an inquiry from its compatible unfoldings.
+
+#### The anchor, its chain, and the sea
+
+Retain the ship metaphor while distinguishing the work of its parts. The anchorage represents the chosen identifying pattern; the chain represents permitted latitude in its delineation or interpretation; movement within reach illustrates interpretations that remain compatible with the established meaning. Contemplating other anchorages or lengths of chain makes alternative formations available for inquiry. Adopting a different identifying pattern or changing its authorized latitude requires a separate form or explicit Conceptual Revision. The sea reminds us of what may be encountered or investigated, not created by the anchor.
+
+**Do not equate the anchor chain with all further possibilities.** Unfolding Ambiguity can open inquiry into the sea without lengthening the chain or moving the anchor. Contemplating a spiritual dimension of Love, for example, need not change what counts as its minimum. In contrast, examining whether additional bodily processes belong to The Mind can engage the deliberately open delineation of its unity. No metaphor establishes a literal mechanism of conceptual meaning or a numerical measure of ambiguity. Normal Ambiguity also leaves room for readers to understand the metaphor and words differently.
+
+The maintained definition and its intentionally permitted latitude do not vary merely because readers explore different possibilities. Anchor Stewardship, Intersubjective Context, and Scope of Authority keep the choice and its context traceable without restricting personal interpretation or independent forms. Speculative possibilities are not ranked by proximity to the metaphorical anchor; fit and epistemic support remain separate inquiries.
+
+#### Classification guidelines
+
+Use the following questions independently, not as successive steps, a new Method, or a compulsory classification table for each definition:
+
+| Established concept | Characteristic classification question |
+|---|---|
+| **Fiat Form** | Has a recognizable form been deliberately created, adopted, or reformed, with recognition of its chosen and revisable character? |
+| **Anchored Ambiguity** | Does the definition deliberately invite further compatible possibilities that preserve its identifying pattern? |
+| **Fiat Anchor** | Does the chosen form establish a named, immaterial conceptual unity while explicitly preserving meaningful ambiguity concerning its delineation? |
+| **Mental Model** | Does it identify or establish a pattern of expectation, interpretation, and response through which mental activity may be organized? |
+
+1. **Identify the locus of ambiguity.** Distinguish Normal Ambiguity, Unfolding Ambiguity, Pattern Ambiguity, uncertainty in application, evidential warrant, and uncertainty about a referent's nature. Do not conflate them merely because the same question can involve several.
+2. **Require consequential Pattern Ambiguity for Fiat Anchor.** Neither abstract language, a name, a conceptual grouping, the contingency of a chosen definition, nor its openness to revision suffices. Ask whether two meaningfully different delineations of the unity remain deliberately available for contemplation under the present formulation. Treat this as a diagnostic question, not a requirement to invent alternatives or a proof of their truth.
+3. **Examine what speculation preserves.** A possibility preserving the identifying pattern while asking what else may be true expresses unfolding speculation; one examining the pattern's constitution or delineation is formative speculation. Use Questioning for challenges to the maintained pattern; use Example Speculations only for compatible unfoldings of an Anchored Ambiguity. A formative question need not propose changing the anchor when it examines latitude already preserved within it.
+4. **Do not inherit classifications automatically.** A concept derived from a Fiat Anchor need not itself be a Fiat Anchor. A model whose particular referent is uncertain need not itself be ambiguous. Keep kind, generative intention, and functional home distinct.
+5. **Distinguish classification from use.** Not every concept useful as a lens is a Mental Model; not every definition with an anchor is a Fiat Anchor. Ordinary reference to an anchor means the maintained identifying beginning unless the technical Concept is intended. Avoid compound labels that obscure independent dimensions; a phrase such as *Fiat Anchored Ambiguity* does not establish another concept or imply that the two classifications necessarily accompany one another.
+6. **Preserve stewardship without imposing interpretation.** Readers remain free to explore all three dimensions, including ideas that do not fit. Distinguish interpreting wording, exploring compatible unfoldings, examining deliberately open delineations, and proposing changes to the official meaning. Only explicit Conceptual Revision through the appropriate stewardship changes a maintained anchor or its permitted scope. Clarification may improve expression without changing meaning; do not disguise substantive revision as clarification.
+7. **Minimize avoidable ambiguity, not generative possibility.** Improve the language of the definition and its examples without suppressing deliberately preserved Unfolding or Pattern Ambiguity. Keep the reader's freedom to interpret Normal Ambiguity distinct from editorial responsibilities. Do not turn every semantic question into an additional membership condition or a reason to reclassify a concept.
+
+#### Transitional alignment and review of existing classifications
+
+These guidelines establish the refined classification guidance for new and revised definitions. The currently maintained Fiat Anchor definition describes chosen boundaries not uniquely determined by a separately distinguishable material whole, and expressly includes some exact but historically contingent boundaries. That wording is broader than the refined guidance. **Do not silently treat the guidelines as a replacement Foundational Definition.** A separate explicit revision of Fiat Anchor and its companion inquiry should resolve the difference, then examine dependent definitions, examples, and uses of the metaphor. Anchored Ambiguity should also be reviewed to make the independence of the two dimensions clear. Existing classifications not yet reviewed are not automatically revoked or approved by these guidelines.
+
+For instance, a category of protected trees whose criteria are exactly stipulated may be a Fiat Form without qualifying as a Fiat Anchor under the refined guidance, even if different criteria could originally have been adopted. A seasonal unity such as spring may express Pattern Ambiguity if its delineation deliberately remains open among ecological, astronomical, and calendar understandings; an exactly stipulated calendar season does not do so merely because alternatives exist. Examine The Mind, Life, oceans, disciplines, teams, countries, ordinary categories, and fictional unities according to how the particular pattern is established and stewarded, not merely whether they are conceptual or immaterial. Distinguish unresolved pattern delineation from already settled conventions and ordinary uncertainty about their application. Do not recategorize whole classes of examples by analogy without reviewing the actual defining meaning.
 
 ### 3. Epistemic Hospitality with Discernment
 
@@ -59,7 +148,7 @@ Direct negation remains appropriate to protect a defining boundary, expose a fal
 
 ### 4. Concept, Mental Model, Representation, and Referent
 
-[**Fiat Form**](../functions/generative/capabilities/creating/definitions/defining_fiat_form.md) names chosen formation and may yield material or immaterial forms. [**Fiat Anchor**](../functions/generative/capabilities/creating/definitions/defining_fiat_anchor.md) is more specific: a deliberately established, named, immaterial conceptual unity whose chosen identifying boundaries or membership are not uniquely determined by one separately distinguishable material whole. Not every name, concept, or Mental Model is therefore a **Fiat Anchor**.
+[**Fiat Form**](../functions/generative/capabilities/creating/definitions/defining_fiat_form.md) names chosen formation and may yield material or immaterial forms. For classification under the refined guidance in Section I.2a, [**Fiat Anchor**](../functions/generative/capabilities/creating/definitions/defining_fiat_anchor.md) expresses deliberately preserved Pattern Ambiguity in the delineation of a named, immaterial conceptual unity. Chosen formation or contingent boundaries alone do not suffice. This refinement calls for explicit alignment of the separately maintained Fiat Anchor definition; it does not silently revise it. Not every name, concept, or Mental Model is therefore a **Fiat Anchor**.
 
 [**Mental Models**](../functions/philosophical/capabilities/projecting/definitions/defining_mental_models.md) identifies possible patterns of expectation, interpretation, and response. A particular model may be implicit, learned, habitual, or consciously formulated; it need not be deliberately chosen or separately named. By contrast, [**TWIL**](../functions/transcendent/capabilities/relating/definitions/defining_that_which_is_larger.md) is *deliberately chosen* as a **Mental Model** and [**Fiat Form**](../functions/generative/capabilities/creating/definitions/defining_fiat_form.md). Its identifying relationship is directly specified even though its applications and possible referents remain open. A Mental Model can have definite identifying meaning without inheriting every ambiguity associated with the broader category of **Mental Models**. TWIL models **a relationship between a standpoint's present grasp and what might exceed it**, not all the content of what exceeds it.
 
@@ -99,7 +188,7 @@ A first-person [**Experiential Derivation**](../functions/generative/capabilitie
 
 Outside the optional Prelude, **bold independently established Openness concept names** when using them technically: [**The Mind**](../functions/philosophical/capabilities/projecting/definitions/defining_the_mind.md), [**Fiat Anchor**](../functions/generative/capabilities/creating/definitions/defining_fiat_anchor.md), [**Mental Models**](../functions/philosophical/capabilities/projecting/definitions/defining_mental_models.md), [**My Awareness**](../functions/foundational/capabilities/grounding/definitions/defining_my_awareness.md), [**That Which Is Larger**](../functions/transcendent/capabilities/relating/definitions/defining_that_which_is_larger.md), and [**The Seed of Openness**](../functions/foundational/capabilities/becoming/definitions/defining_the_seed_of_openness.md), for example. No nested bold is needed within an already-bold label; headings have their own hierarchy.
 
-*Italicize definition-local, unreified expressions* where they are specifically used as contextual terms within their home definition—for instance, *My Mind* within [**The Mind**](../functions/philosophical/capabilities/projecting/definitions/defining_the_mind.md)—but do not export their special capitalization or markup to other definitions. An ordinary occurrence of *my mind* in a later definition is plain language, not a technical name requiring italics. Typography should reflect actual conceptual status, **not generate new concepts**. Ordinary words, fictional characters, and informal descriptions need not be bold merely because they are important.
+*Italicize definition-local, unreified expressions* where they are specifically used as contextual terms within their home definition—for instance, *My Mind* within [**The Mind**](../functions/philosophical/capabilities/projecting/definitions/defining_the_mind.md)—but do not export their special capitalization or markup to other definitions. An ordinary occurrence of *my mind* in a later definition is plain language, not a technical name requiring italics. Typography should reflect actual conceptual status, **not generate new concepts**. Normal Ambiguity, Unfolding Ambiguity, and Pattern Ambiguity are provisional analytical terms, not independently defined Concepts; use ordinary emphasis as helpful, without invented canonical links, definition files, or Engine status. Ordinary words, fictional characters, and informal descriptions need not be bold merely because they are important.
 
 ### 7. Semantic Compression and Brevity Without Loss of Essential Meaning
 
@@ -148,7 +237,7 @@ Use current approved canonical names and formal relationships:
 - [**My Self-Confession of Not-Knowing**](../functions/foundational/capabilities/becoming/definitions/defining_my_self_confession_of_not_knowing.md) is the Seed's confession, *For I Know I Do Not Know*. [**Not-Knowing**](../functions/foundational/capabilities/projecting/definitions/defining_not_knowing.md) names the generalized acknowledgement of incomplete understanding; [**The Mystery**](../functions/foundational/capabilities/projecting/definitions/defining_the_mystery.md) concerns what remains unknown or incompletely understood. They are related but not synonyms.
 - [**The Mind**](../functions/philosophical/capabilities/projecting/definitions/defining_the_mind.md) is the canonical generalized concept. *My Mind* is **only** the local contextual expression developed within its own definition, not an independently reified entity to import elsewhere. **My Awareness** is the first-person Seed concept, with [**Subjective Awareness**](../functions/foundational/capabilities/grounding/definitions/defining_my_awareness.md) its formal third-person synonym; **Awareness** is separately generalized and has the canonical **My Awareness → Awareness** derivation.
 - [**Mental Models**](../functions/philosophical/capabilities/projecting/definitions/defining_mental_models.md) is a broader P concept for possible patterns of expectation, interpretation, and response; specific models can be extended across contexts, metaphors, referents, and standpoints, while attributions to other minds require separate justification.
-- **[That Which Is Larger](../functions/transcendent/capabilities/relating/definitions/defining_that_which_is_larger.md) ([TWIL](../functions/transcendent/capabilities/relating/definitions/defining_that_which_is_larger.md))** is a deliberately chosen **Mental Model** and [**Fiat Form**](../functions/generative/capabilities/creating/definitions/defining_fiat_form.md), with its primary home in T. Its definite identifying relationship neither establishes an independent thing named TWIL nor requires classification as **Anchored Ambiguity**; possible **Fiat Anchor** membership remains a question for its companion inquiry.
+- **[That Which Is Larger](../functions/transcendent/capabilities/relating/definitions/defining_that_which_is_larger.md) ([TWIL](../functions/transcendent/capabilities/relating/definitions/defining_that_which_is_larger.md))** is a deliberately chosen **Mental Model** and [**Fiat Form**](../functions/generative/capabilities/creating/definitions/defining_fiat_form.md), with its primary home in T. Its definite identifying relationship neither establishes an independent thing named TWIL nor requires classification as **Anchored Ambiguity**; it also does not warrant **Fiat Anchor** classification under Section I.2a merely because its relationship was chosen. Questioning may still examine its foundations and propose explicit revision.
 - [**What Arises Between**](../functions/transcendent/capabilities/relating/definitions/defining_that_which_is_larger.md#relationship-proximity-and-what-arises-between) is the full self-documenting expression within TWIL for possibilities emerging through relationship. [**The Between**](../functions/transcendent/capabilities/relating/definitions/defining_that_which_is_larger.md#relationship-proximity-and-what-arises-between) is an optional shorthand *after* the full expression is introduced; do not reverse their canonical order.
 - [**The Shadow of TWIL**](../functions/transcendent/capabilities/relating/definitions/defining_that_which_is_larger.md#the-shadow-of-that-which-is-larger), [**The Rendering of TWIL's Shadow**](../functions/transcendent/capabilities/relating/definitions/defining_that_which_is_larger.md#the-rendering-of-twils-shadow), and [**The Faithful Rendering**](../functions/transcendent/capabilities/relating/definitions/defining_that_which_is_larger.md#the-faithful-rendering) are distinctions **within TWIL's single canonical definition**, not automatically three new independently stewarded concepts.
 
@@ -211,7 +300,7 @@ A generated definition or bundle is **proposed** until the authorized originator
 
 ### 14. Conceptual Definitions, Ethics, and Editorial Conventions
 
-**Keep distinct the question of what a concept identifies, the ethical question of how it may be used, and the editorial question of how Openness writing must express it.** **[The Ethics of Choosing](../functions/philosophical/ethics/the_ethics_of_choosing.md)** and **[The Ethics of Allowing](../functions/philosophical/ethics/the_ethics_of_allowing.md)** are primary homes for chosen commitments about available agency, consent, responsibility, nonimposition, influence, coercion, and control. **[The Ethics of Closedness](../functions/philosophical/ethics/the_ethics_of_closedness.md)** and **[The Ethics of Perspectivity](../functions/philosophical/ethics/the_ethics_of_perspectivity.md)** retain their more particular concerns. Do not let ethical explanation silently expand a descriptive Concept's membership conditions or use editorial convention as a moral verdict. A definition owns its Foundational Definition, necessary distinctions, limits, direct applications, and examples that establish its identity. An ethics document examines chosen commitments, freedoms, responsibilities, disagreements, influences, and possible consequences. Writing guidelines own house rules such as disclosure, naming, and link conventions.
+**Keep distinct the question of what a concept identifies, the ethical question of how it may be used, and the editorial question of how Openness writing must express it.** **[The Ethics of Choosing](../functions/spiritual/ethics/the_ethics_of_choosing.md)** and **[The Ethics of Allowing](../functions/spiritual/ethics/the_ethics_of_allowing.md)** are primary homes within **S — Spiritual Openness** for chosen commitments about available agency, consent, responsibility, nonimposition, influence, coercion, and control. **[The Ethics of Closedness](../functions/philosophical/ethics/the_ethics_of_closedness.md)** and **[The Ethics of Perspectivity](../functions/philosophical/ethics/the_ethics_of_perspectivity.md)** remain within **P — Philosophical Openness** and retain their more particular concerns. Do not let ethical explanation silently expand a descriptive Concept's membership conditions or use editorial convention as a moral verdict. A definition owns its Foundational Definition, necessary distinctions, limits, direct applications, and examples that establish its identity. An ethics document examines chosen commitments, freedoms, responsibilities, disagreements, influences, and possible consequences. Writing guidelines own house rules such as disclosure, naming, and link conventions.
 
 **Recognize consequential asymmetries without transferring blame.** In discussions of **Personal Responsibility** and **The Truth of Lies**, distinguish unchosen experience, genuinely available choices, culpable deception, sincerely repeated falsehoods, coercion, and later opportunities for learning or correction. A loss of naïve trust can be lasting and can support greater discernment, but helpful learning after betrayal neither proves the harm was necessary nor authorizes deception as instruction. A person's choice to establish boundaries remains distinguishable from domination.
 
@@ -295,7 +384,7 @@ A Prelude may include subordinate sections such as `### Questions` and `### Re-i
 
 The **Foundational Definition** establishes the identifying meaning of the concept **within its stewarded version**. Subsequent exposition must not silently add necessary conditions or discard existing ones.
 
-Choose the form deliberately. An [**Anchored Ambiguity**](../functions/generative/capabilities/imagining/definitions/defining_anchored_ambiguity.md) invites compatible further possibilities; a directly stipulated instrument ordinarily uses a stable, direct definition. Both remain open to criticism and explicit revision. Continued discovery about a referent is not, by itself, a reason to label every definition an Anchored Ambiguity.
+Choose the form deliberately. An [**Anchored Ambiguity**](../functions/generative/capabilities/imagining/definitions/defining_anchored_ambiguity.md) invites compatible further possibilities (*Unfolding Ambiguity*); a directly stipulated instrument ordinarily uses a stable, direct definition. The identifying pattern in either form may be definite or explicitly preserve a meaningful indeterminacy. Both remain subject to Normal Ambiguity, interpretation, criticism, and explicit revision. Continued discovery about a referent or use of a conceptual lens is not, by itself, a reason to label a definition an Anchored Ambiguity. Use Section I.2a to distinguish the invitation to unfold from ambiguity in the pattern itself.
 
 **Preferred question-led presentation for a genuine [Anchored Ambiguity](../functions/generative/capabilities/imagining/definitions/defining_anchored_ambiguity.md):**
 
@@ -313,7 +402,7 @@ The definition-local *My Mind* expression is **appropriate in [The Mind](../func
 
 **Preferred direct form**, where further compatible ambiguity is not deliberately established:
 
-> **Fiat Anchor** — A named, immaterial conceptual unity established by choosing what counts as one identity or grouping, where that choice is not uniquely determined by a separately distinguishable material whole.
+> **Fiat Form** — The deliberate creation, adoption, or reformation of a recognizable form through choosing, together with recognition that what has been chosen need not be inevitable or final.
 
 The official anchor may use several sentences when necessary, but should be **as economical as its identifying responsibilities permit**. Move supporting explanation, genealogy, analogies, and defensive qualifications to **The Definition Unfolded** when they are not themselves necessary criteria. A direct definition may begin with a natural question, but should not attach *But also perhaps more?* as a house-style flourish. Following the optional short orientation, add the **required reciprocal Questioning paragraph** before introducing speculations, illustrative applications, or any next section.
 
@@ -331,7 +420,7 @@ The anchor itself, a separately headed **Example Speculations** section, and a c
 
 - Include **at most three** substantive speculative questions, and fewer when that better serves the Concept. Prefer simplicity, memorable imagery, and distinct possibilities over technical completeness or a catalogue of alternative conditions.
 - Keep each item brief, usually a single question beginning *Perhaps …?* or *Or perhaps …?*; add no explanation after the questions merely to defend their illustrative status.
-- Each interpretation proposed *as a realization of the existing Concept* must preserve the anchor. Questions that doubt or challenge the anchor itself belong in `questioning_x.md`, where they can be examined without silently altering Defining.
+- Each interpretation proposed *as a realization of the existing Concept* must preserve the anchor. Questions that doubt or challenge the anchor itself belong in `questioning_x.md`, where they can be examined without silently altering Defining. Distinguish these from unfolding speculations and from formative inquiry into latitude the existing pattern deliberately preserves; use The Definition Unfolded to explain such latitude and Questioning to explore it in depth.
 - **Always close the section with a separate final list item:** `- *But also perhaps more?*` This is an additional invitation, **not** one of the three substantive speculative questions. With three such questions the section therefore contains **four bullets**; with fewer, it contains fewer substantive questions **plus the same final invitation**.
 - Keep the two occurrences of *But also perhaps more?* distinct: immediately after the Foundational Definition it opens the concept to compatible further possibilities; **after Example Speculations it returns speculative initiative to the reader**, beyond the illustrations chosen by the writer.
 - Do not create an overflow `## Further Example Speculations` section simply to collect additional possibilities. Curate sustained exploration, counterexamples, and challenges to the anchor in the companion **Questioning** document; give further defining exposition only where it is essential to the maintained meaning.
@@ -466,7 +555,7 @@ A practical starting pattern is:
 4. **Status of claims.** Distinguish an observation, a question, a speculation, a critique of an anchor, a counterexample, and a proposed ethical commitment. Do not present a speculative explanation as already established or assert privileged access to others' motives.
 5. **Continuing horizon (optional).** Close with a resonant question or invitation that remains genuinely open.
 
-**The asymmetry matters.** Defining establishes a maintained, usable identity while Questioning may explore whether even its foundation or deliberately adopted axioms deserve reconsideration. A challenge to the anchor is welcome in Questioning; its acceptance changes Defining only through traceable **Conceptual Revision**. Absence of a question from the file says nothing about whether that question is possible, and an unanswered question does not make Questioning unfinished.
+**The asymmetry matters.** Defining establishes a maintained, usable identity while Questioning may explore Normal Ambiguity, compatible unfoldings, open delineations, and whether even its foundation or deliberately adopted axioms deserve reconsideration. A challenge to the anchor is welcome in Questioning; its acceptance changes Defining only through traceable **Conceptual Revision**. Absence of a question from the file says nothing about whether that question is possible, and an unanswered question does not make Questioning unfinished.
 
 ## III. Supported Variations
 
@@ -480,6 +569,8 @@ A practical starting pattern is:
 | **Openness-created conceptual instrument**, such as **Fiat Form** or **Fiat Anchor** | Direct definition, short orienting paragraph, optional synopsis table | Chosen meaning is stable within the version, not automatically open to any speculative rewrite |
 | **Constitutional principle**, such as **Epistemic Hospitality** | Direct paragraph definition, functional placement, boundary cases | Obligation, limits, implementation, and relationship to Discernment |
 | **Generative Method**, such as **Saltem Hoc** | Explicit generative movement, flexible practice, examples, counterexamples | Reified status, teachable operation, noncompulsory application, epistemic safeguards |
+| **Anchored Ambiguity with a definite identifying pattern**, such as **Love** or **The Future Self** | May include experiential genealogy, preferential orientation, or compatible spiritual possibilities | Unfolding Ambiguity without deliberately introduced Pattern Ambiguity; no automatic Fiat Anchor classification |
+| **Fiat Anchor with deliberately open delineation**, such as **The Mind** | May also use Anchored Ambiguity; explain meaningful alternatives in the unity's delineation | Stable maintained definition, explicitly preserved Pattern Ambiguity, and separate inquiry into referents and evidence |
 | **General Anchored Ambiguity** | May lack a first-person derivation or proposed independent entity | Recognizable anchor, compatible further meaning, fit test, separate revision |
 | **Writing convention**, such as **Semantic Compression** | Brief direct definition, editing tests, examples of good and bad craft | Principle of expression versus Method, no automatic Engine membership |
 | **Conceptual architecture or role** | Placement, use, naming, and editorial checks may matter more than metaphysics | Its actual type, authority, stewardship, and distinction from a Core Concept or Method |
@@ -497,11 +588,11 @@ A **Definitional [Saltem Hoc](../functions/generative/capabilities/expressing/de
 
 A **Foundational Definition** is provisionally stable whether direct or deliberately ambiguous. Every proposed application *as that concept* must fit the established meaning. [**Anchored Ambiguity**](../functions/generative/capabilities/imagining/definitions/defining_anchored_ambiguity.md) additionally invites speculation about further compatible possibilities; an ordinary direct definition does not automatically do so. [**Discernment**](../functions/philosophical/capabilities/discerning/definitions/defining_discernment.md) then examines evidence, justification, usefulness, and risk without confusing any of these with fit.
 
-An interpretation may be correct, mistaken, uncertain, literal, metaphorical, beneficial, harmful, or fictional. **Resonance ≠ Fruit ≠ Truth**. A beautiful expression cannot quietly supply a missing condition or transform a weakly supported hypothesis into a demonstrated fact.
+Readers are free to interpret Normal Ambiguity without limit imposed by Openness and to explore incompatible possibilities independently. Distinguish that freedom from the claim that a reading fits the maintained definition. Where Pattern Ambiguity is deliberately preserved, different delineations may be considered within its chosen latitude; the maintained formulation does not automatically change. Where Unfolding Ambiguity is preserved, further compatible possibilities need not change the pattern at all. An interpretation may be correct, mistaken, uncertain, literal, metaphorical, beneficial, harmful, or fictional. **Resonance ≠ Fruit ≠ Truth**. A beautiful expression cannot quietly supply a missing condition or transform a weakly supported hypothesis into a demonstrated fact.
 
 ### Exceptional Use: Review and Revise the Anchor
 
-When a valuable idea fails to fit, ask whether it belongs to another concept, is merely an analogy, or exposes an inadequacy in the anchor itself. If revision is justified, document the **old and new identifying meanings**, the reason for change, and the implications for dependencies, derivations, methods, roles, and prior works. Preserve wording that remains sound.
+When a valuable idea fails to fit, ask whether it belongs to another concept, is merely an analogy, or exposes an inadequacy in the anchor itself. Distinguish clarification of Normal Ambiguity from the exploration of deliberately open delineation, and both from changing the identifying pattern or its permitted latitude. Contemplating other possible anchors does not itself revise the maintained one. If revision is justified, document the **old and new identifying meanings**, the reason for change, and the implications for dependencies, derivations, methods, roles, and prior works. Preserve wording that remains sound.
 
 **Anchor integrity and intellectual hospitality are compatible.** An excluded interpretation may still deserve study; a newly discovered fact does not require renaming everything; and a revised definition requires originator review rather than invisible substitution.
 
@@ -513,7 +604,7 @@ Before proposing publication, ask:
 2. **Authority:** Can readers distinguish the official anchor from the Prelude, introduction, speculations, examples, and later explanations?
 3. **Introduction:** Is any post-anchor orienting prose **one paragraph, five sentences or fewer, and 750 visible characters or fewer**? Have longer explanations been relocated and deduplicated?
 4. **Speculations:** Are there at most three short, genuinely distinct, anchor-compatible speculative questions **followed by one additional final bullet** `- *But also perhaps more?*`? Does this closing invitation return the reader to further speculation beyond the examples, without being counted as a substantive speculation? Are deeper questions and challenges to the anchor curated in Questioning instead of an overflow section?
-5. **Conceptual status:** Is a conceptual form distinguished from its possible referent? Is the status of **Mental Model**, [**Fiat Anchor**](../functions/generative/capabilities/creating/definitions/defining_fiat_anchor.md), or [**Anchored Ambiguity**](../functions/generative/capabilities/imagining/definitions/defining_anchored_ambiguity.md) actually warranted instead of assumed?
+5. **Conceptual status:** Is a conceptual form distinguished from its possible referent? Is the status of **Mental Model**, [**Fiat Anchor**](../functions/generative/capabilities/creating/definitions/defining_fiat_anchor.md), or [**Anchored Ambiguity**](../functions/generative/capabilities/imagining/definitions/defining_anchored_ambiguity.md) actually warranted instead of assumed? Has Section I.2a been applied, distinguishing deliberate Pattern Ambiguity from mere contingent formation and Unfolding Ambiguity from open applications?
 6. **Grounding:** Are experience, testimony, inference, imagination, model, evidence, and interpretation distinguished where the claims require it?
 7. **First person:** Is derivation meaningful and appropriately bracketed? Are canonical first-person anchors permitted without stray autobiographical voice? Is *My Mind* kept local to [**The Mind**](../functions/philosophical/capabilities/projecting/definitions/defining_the_mind.md) instead of imported as a separate concept?
 8. **Projection and transfer:** Are conceptual generalization, analogical projection, transfer of a specific model, and attribution to another mind kept distinct? Is an imagined representation not mistaken for an imaginary referent?
@@ -528,6 +619,7 @@ Before proposing publication, ask:
 17. **Pairing and the Confession:** Do `defining_x.md` and `questioning_x.md` coexist in the same `definitions/` directory with matching stems and reciprocal working links? Does Defining place its short reciprocal paragraph **immediately after the initial orienting paragraph** (or anchor if none), **before** speculation or examples, and **not** after the final Summary? Do both opening blurbs arise from the spirit of the whole confession, without assigning its separate phrases to the two documents? Does Questioning end its reciprocal paragraph with the common refrain in Section I.16? Are the blurbs brief, concept-appropriate invitations rather than administrative explanations?
 18. **Axioms, Preferential Inhabitation, and interpretation:** Are chosen foundational axioms stated as such, and preferentially inhabited orientations distinguished from axioms and from their anchors? Are concrete applications examined on their own grounds? Does the Questioning file welcome even foundational criticism without quietly changing the anchor?
 19. **Revision, links, and provenance:** Are changed anchors and dependent concepts traceable? Do hyperlinks cover appropriate capitalized canonical names and unambiguous singular/plural forms without extending to merely related phrases or distinct formal terms? Are quotes, tables, same-document headings, Prelude/Coda, and close repetitions protected? Are source-relative destinations and planned `.txt` migrations verified, metadata preserved, and originator approval neither invented nor assumed?
+20. **Ambiguity and interpretive freedom:** Has avoidable Normal Ambiguity been minimized without attempting to eliminate all ordinary interpretive latitude? Are readers free to interpret, question, and develop independent meanings without confusing that freedom with changing the stewarded definition? Are deliberately preserved Unfolding Ambiguity and Pattern Ambiguity recognizable where intended, with fit, warrant, and speculation through a lens kept distinct? Has an older classification that conflicts with the refined guidance been flagged rather than silently revised?
 
 ## V. Preferred Markdown Patterns for Both Documents
 
@@ -613,8 +705,10 @@ when all are already easily discoverable without an index.]
 
 ### B. Directly Stipulated Conceptual Instrument
 
+This example uses **Fiat Form** rather than the earlier Fiat Anchor wording while the latter's explicit conceptual revision remains outstanding (Section I.2a).
+
 ```markdown
-# Fiat Anchor
+# Fiat Form
 
 ## Prelude
 
@@ -622,39 +716,36 @@ when all are already easily discoverable without an index.]
 
 ## Foundational Definition
 
-**Fiat Anchor** — A named, immaterial conceptual unity established by
-choosing what counts as one identity or grouping, where that choice is
-not uniquely determined by a separately distinguishable material whole.
+**Fiat Form** — The deliberate creation, adoption, or reformation of a
+recognizable form through choosing, together with recognition that what
+has been chosen need not be inevitable or final.
 
 [Optional: one paragraph of orientation, no more than five sentences
 and 750 visible characters.]
 
-In the spirit of **For I Know I Do Not Know**, this definition gives form to **Fiat Anchor** as a deliberately established conceptual instrument. Its companion, [**Questioning Fiat Anchor**](questioning_fiat_anchor.md), invites exploration of its meaning, uses, limits, and foundations.
+In the spirit of **For I Know I Do Not Know**, this definition gives form to what Openness presently understands and chooses to establish about **Fiat Form**. Its companion, [**Questioning Fiat Form**](questioning_fiat_form.md), invites exploration of its meaning, uses, limits, and foundations.
 
 #### Examples
 
 | Example | Synopsis |
 |---|---|
-| **The Mind** | A unity gathering mental activities, capacities, and inferred processes. |
-| **Life** | A category with boundaries open to inquiry. |
-| **Computer Science** | A discipline established through shared practices. |
+| Designing a chair | Choosing a material arrangement within physical constraints. |
+| Naming a recurring pattern | Bringing a recognizable conceptual form into language. |
+| Revising meeting procedures | Re-forming an inherited institutional arrangement. |
 
 ## The Definition Unfolded
 
 [Explanations, grounding, metaphor, limits; do not create new criteria.]
 
-## Conceptual Dependencies
-
-**Fiat Form** — [Explain the indispensable immediate dependency.]
-
-[Add later sections according to the concept's needs.]
+[Add later sections according to the concept's needs, including direct
+Conceptual Dependencies only when indispensable.]
 
 ## Summary
 
 [Optional concise synthesis.]
 ```
 
-**Do not add *But also perhaps more?* merely because this is an Openness definition.** A directly established unity remains examinable and revisable without becoming an [**Anchored Ambiguity**](../functions/generative/capabilities/imagining/definitions/defining_anchored_ambiguity.md).
+**Do not add *But also perhaps more?* merely because this is an Openness definition.** A directly established conceptual instrument remains examinable, interpretable, and revisable without becoming an [**Anchored Ambiguity**](../functions/generative/capabilities/imagining/definitions/defining_anchored_ambiguity.md). The reciprocal paragraph is illustrative of the required pairing; verify the actual companion when implementing the template.
 
 ### C. A Deliberately Chosen Mental Model with a Direct Definition
 
@@ -700,7 +791,7 @@ experience, inference, and evidence.]
 [Optional final synthesis; do not repeat the reciprocal paragraph here.]
 ```
 
-The illustrative model is **definite in meaning and open in application**. A proposal to classify TWIL as a **Fiat Anchor** or **Anchored Ambiguity** may still be examined in its Questioning companion, but is not part of its currently maintained classification. The live canonical definition governs if its wording differs from this abbreviated example.
+The illustrative model is **definite in meaning and open in application**. Speculation through TWIL is not itself Unfolding Ambiguity or Pattern Ambiguity in the model. A proposal to change its classification remains available for inquiry in Questioning, but its open applications and chosen formation do not suffice. The live canonical definition governs if its wording differs from this abbreviated example.
 
 ### D. Questioning — Generic Companion
 
@@ -766,6 +857,7 @@ An Openness definition should be:
 **Honest enough to trust.**  
 **Hospitable enough to explore unfamiliar possibilities.**  
 **Stable enough for continuing inquiry.**  
+**Clear about what ambiguity is ordinary, what is deliberately unfolded, and what is deliberately preserved in the pattern.**  
 **Revisable when a better anchor is justified.**  
 **Concise without loss of essential meaning.**  
 **Defended where neighboring meanings could hijack it.**  
@@ -776,4 +868,4 @@ An Openness definition should be:
 
 **The Prelude invites without binding. The Foundational Definition establishes. A short optional orientation identifies the purpose; immediately afterward the reciprocal paragraph invites further inquiry through Questioning in the spirit of *For I Know I Do Not Know*. Example Speculations, where appropriate, demonstrate at most three compatible possibilities and end with the reader's own invitation, *But also perhaps more?*. The Definition Unfolded explains. Distinctions clarify and defend. Internal terms remain discoverable without unnecessary reification. Further exploration continues in Questioning. Developed examples test. The Boundary protects both meaning and open possibilities. The Summary gathers and closes the definition.**
 
-**Define precisely enough to make inquiry possible, and question openly enough that a defined beginning never pretends to be the end. Affirm what is recognized, welcome what remains genuinely possible, and distinguish what has been established. Express economically without concealing what matters. Let readers reach the idea, examine its depths, and imagine what further might become—without silently changing the meaning that made the inquiry possible.**
+**Define precisely enough to make inquiry possible, and question openly enough that a defined beginning never pretends to be the end. Affirm what is recognized, welcome what remains genuinely possible, and distinguish what has been established. Express economically without concealing what matters. Let readers reach the idea, interpret its language freely, examine its depths, and imagine what further might become. Minimize avoidable Normal Ambiguity; preserve deliberately invited Unfolding and Pattern Ambiguity where they serve inquiry. Steward the maintained meaning without trying to govern the reader's interpretation.**
