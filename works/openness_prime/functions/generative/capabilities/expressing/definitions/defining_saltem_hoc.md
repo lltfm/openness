@@ -1,7 +1,7 @@
 ---
 Originator: gdl
 Contributors: ChatGPT-6
-When: 2026-11-05T00:00:00Z
+When: 2026-12-10T00:00:00Z
 Status: needs review
 ---
 
@@ -19,15 +19,25 @@ These movements are flexible rather than compulsory. The Method seeks responsibl
 
 ## The Definition Unfolded
 
-A **Saltem Hoc** begins where meaning can be made recognizable. Its anchor may be something genuinely experienced, a responsibly drawn distinction, a well-supported conclusion, or an explicitly stipulated premise suitable for imaginative exploration. A hypothesis can serve as an anchor *as a hypothesis*; it must not be smuggled into the work as a discovered fact.
+A **Saltem Hoc** begins where meaning can be made recognizable. Its generative pattern may be something genuinely experienced, a responsibly drawn distinction, a well-supported conclusion, or an explicitly stipulated premise suitable for imaginative exploration. A hypothesis can serve as a generative pattern *as a hypothesis*; it must not be smuggled into the work as a discovered fact.
 
 From this beginning, the writer may ask what else might be consistent with it, how another perspective might illuminate it, whether another distinction becomes available, and what further questions emerge. The progression may use **Resonant Questions**, metaphor, analogy, **The Lens of Openness**, **Dimensionalization**, **Logonesis**, or a return to the original question through **Transformative Inquiry**.
 
 A **Saltem Hoc** need not proceed from modest possibility to extraordinary possibility. The next movement may narrow, clarify, qualify, or even confirm what is already understood. **Brevity Without Loss of Essential Meaning** may be served by a compact passage; an extended contemplation may be warranted when conceptual safeguards need explanation.
 
-**Anchored Ambiguity** and **Saltem Hoc** are related but distinct. **Anchored Ambiguity** is the deliberate establishment of a minimally recognizable meaning while preserving further qualifying possibilities. **Saltem Hoc** is the practice of moving through possibilities from a responsible beginning. A **Saltem Hoc** may employ **Anchored Ambiguity**, but not every use must reify a separate ambiguous concept or preserve unresolved possibilities after evidence settles a question.
+### Correspondence with Precise Ambiguity
 
-An important restriction remains: **exploring beyond an anchor does not mean silently changing what the anchor asserts**. In a definitional **Anchored Ambiguity**, a purported further interpretation must preserve the **Foundational Definition**. A possibility incompatible with that anchor can still inspire a new hypothesis, a different concept, or an explicit proposal to revise the anchor, but cannot be presented as a qualifying interpretation of the unchanged definition.
+[**Generative Ambiguity**](../../imagining/definitions/defining_precise_ambiguity.md#generative-ambiguity), a type of **Precise Ambiguity**, deliberately invites possibilities matching a generative pattern. Saltem Hoc is a Method that uses this generative resource through recognizable exploratory movements, not another name for the resource itself.
+
+| Saltem Hoc terminology | Precise Ambiguity correspondence |
+|---|---|
+| *At least this* | The generative pattern: a responsible beginning inviting further possibilities. |
+| Speculation (*But also perhaps this*, *Maybe this*) | A contemplated possibility intended to match the pattern. |
+| Returning and reconsidering | Discernment of the match, grounds, possible fruit, and truth of possibilities, and examination of the beginning itself. |
+
+The match is not established merely because a speculation is offered or initially resonates. Discernment may deepen, confirm, qualify, or overturn that recognition over time. Resonance, fruit, and truth remain distinguishable. Minimized Ambiguity guides the clarification of unchosen ambiguities in the expression of the pattern and its possibilities.
+
+An important restriction remains: **exploring possibilities does not mean silently changing the generative pattern**. In a definitional use of Generative Ambiguity, a qualifying interpretation must preserve the Foundational Definition. Where the pattern deliberately invites contemplation of alternative formations of itself, Saltem Hoc may employ a [*recursive generative pattern*](../../imagining/definitions/defining_precise_ambiguity.md#recursive-generative-pattern). A newly contemplated pattern can invite its own speculations; an incompatible possibility can also motivate another inquiry or explicit Conceptual Revision. Neither changes the maintained meaning merely by being contemplated. Not every Saltem Hoc requires a recursive pattern.
 
 ### Characteristic Movements
 
@@ -43,11 +53,11 @@ These are descriptive movements, not mandatory steps, and their ordering may var
 
 ## Essential Distinctions
 
-**Saltem Hoc versus Anchored Ambiguity.** **Saltem Hoc** is a Method; **Anchored Ambiguity** is a way of establishing an identifiable beginning with compatible interpretive openness. The latter may inform the former without becoming synonymous with it.
+**Saltem Hoc versus Generative Ambiguity.** Saltem Hoc is a Method; Generative Ambiguity is a type of Precise Ambiguity that deliberately invites possibilities matching a generative pattern. The Method uses that resource without being synonymous with it.
 
-**Defensible anchor versus hypothetical anchor.** A premise may be used for inquiry because it is declared as imagined, not because its underlying claim has been established. Its qualifying epistemic status must remain visible.
+**Defensible beginning versus hypothetical beginning.** A premise may be used for inquiry because it is declared as imagined, not because its underlying claim has been established. Its qualifying epistemic status must remain visible.
 
-**Compatible elaboration versus changing the premise.** Further interpretation of an established anchor must fit that anchor. An incompatible alternative can be investigated separately or used to motivate explicit revision, not admitted silently.
+**Compatible elaboration versus changing the premise.** Further interpretation of an established generative pattern must match that pattern. An incompatible alternative can be investigated separately or used to motivate explicit revision, not admitted silently.
 
 **Possibility versus evidential warrant.** The Method makes possibilities available without granting them identical plausibility or claiming that a new possibility is true.
 
@@ -91,7 +101,7 @@ An observation about pigment under different light is sufficiently explained by 
 
 ### Example — A Disguised Unsupported Premise (negative boundary)
 
-A contemplation opens “At least this: an unseen being caused this unfamiliar feeling,” despite having no supporting evidence and without labeling the premise hypothetical. The imaginative movements that follow do not make the anchor epistemically responsible. It may be repaired by explicitly identifying the speculation as a hypothetical narrative.
+A contemplation opens “At least this: an unseen being caused this unfamiliar feeling,” despite having no supporting evidence and without labeling the premise hypothetical. The imaginative movements that follow do not make the generative pattern epistemically responsible. It may be repaired by explicitly identifying the speculation as a hypothetical narrative.
 
 ## Boundary
 

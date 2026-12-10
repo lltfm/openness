@@ -1,15 +1,15 @@
 ---
 Originator: gdl
 Contributors: ChatGPT-6
-When: 2026-10-19T00:00:00Z
-Status: tentatively accepted; needs review
+When: 2026-12-10T00:00:00Z
+Status: needs review
 ---
 
 # Saltem Hoc Method Guidelines
 
 ## Purpose and scope
 
-*Saltem hoc* means **“at least this.”** It is a **Generative Method** that begins with a defensible or explicitly hypothetical anchor and explores further meanings, interpretations, questions, and possibilities without presenting speculation as established truth.
+*Saltem hoc* means **“at least this.”** It is a **Generative Method** that begins with a defensible or explicitly hypothetical generative pattern and explores further meanings, interpretations, questions, and possibilities without presenting speculation as established truth.
 
 A **Saltem Hoc contemplation** is one possible expressive use of the Method. The Method is not itself a literary form, a logical proof, or a mandatory template for every work of Openness. It may be practiced in contemplations and adapted to other expressive forms. A contemplation may also employ other Methods and techniques, including Creating Resonant Questions, poetic language, imaginative role-inhabitation, and the exploration of unresolved tensions.
 
@@ -51,11 +51,11 @@ The following is a **useful starting pattern, not a required number of paragraph
 
 For an accessible short contemplation, the opening has traditionally been **under about 400 characters**, with the grounding and speculative paragraphs **under about 500 characters each**. These are editorial preferences only. They are **not requirements**, and are especially unsuitable as hard limits for thorough Philosophical Openness inquiries.
 
-A work may add, omit, repeat, combine, or reorder speculative movements; develop alternatives in parallel; or use the characteristic expressions sparingly. The Method is recognizable through **honest anchoring followed by exploratory movement**, not through obligatory repetition of its labels. Do not force *“At least this … but perhaps …”* into definitions, explanations, or other works merely because they belong to Openness.
+A work may add, omit, repeat, combine, or reorder speculative movements; develop alternatives in parallel; or use the characteristic expressions sparingly. The Method is recognizable through **a responsibly expressed generative pattern followed by exploratory movement**, not through obligatory repetition of its labels. Do not force *“At least this … but perhaps …”* into definitions, explanations, or other works merely because they belong to Openness.
 
-## The anchor: what is being granted?
+## The generative pattern: what is being granted?
 
-The initial anchor must be recognizable **for what it actually is**. It may begin from:
+The initial generative pattern must be recognizable **for what it actually is**. It may begin from:
 
 - **Experience or observation:** what is encountered or reasonably recognizable, without confusing an experience with its proposed cause.
 - **Evidence or warranted understanding:** a defensible claim with confidence proportionate to its support.
@@ -63,9 +63,15 @@ The initial anchor must be recognizable **for what it actually is**. It may begi
 - **Acknowledged uncertainty:** what is not presently established, without assuming that it could never become known.
 - **An explicitly hypothetical premise:** *“If Cain represents present Self and Abel future Self…”* opens an interpretation without claiming it is the original meaning of the story.
 
-The writer should not smuggle a disputed metaphysical position, causal account, ethical judgment, or theory of agency into an apparently universal starting point. Ordinary phrasing may carry such premises: *“We decide what to believe”* can imply that belief is freely chosen. *“We judge what to accept, question, or act upon”* may be a more careful anchor for that inquiry.
+The writer should not smuggle a disputed metaphysical position, causal account, ethical judgment, or theory of agency into an apparently universal starting point. Ordinary phrasing may carry such premises: *“We decide what to believe”* can imply that belief is freely chosen. *“We judge what to accept, question, or act upon”* may be a more careful beginning for that inquiry.
 
-An anchor need not be the smallest imaginable claim. It should be **defensible enough to support investigation**, and no stronger than the inquiry warrants.
+A generative pattern need not be the smallest imaginable claim. It should be **defensible enough to support investigation**, and no stronger than the inquiry warrants.
+
+## Correspondence with Precise Ambiguity
+
+[**Generative Ambiguity**](../../imagining/definitions/defining_precise_ambiguity.md#generative-ambiguity) is the type of Precise Ambiguity that Saltem Hoc employs: *At least this* supplies the generative pattern, and each speculation proposes a possibility intended to match that pattern. Use **Minimized Ambiguity** to clarify unchosen ambiguities of language without falsely resolving uncertainties that remain. **Discernment** examines apparent matches more deeply over time; initial resonance may give way to a better-supported understanding or recognition of a mismatch. Fruit and truth remain distinguishable.
+
+Where the beginning deliberately invites contemplation of alternative formations of itself, the writer may use a [*recursive generative pattern*](../../imagining/definitions/defining_precise_ambiguity.md#recursive-generative-pattern). Distinguish exploring possibilities within the present pattern from forming a new pattern and exploring possibilities within it. Signal a changed premise or question clearly. A new formation does not silently replace an established definition or turn a non-matching speculation into a match. Recursion is available, not required.
 
 ## Speculative movements and philosophical integrity
 
@@ -136,13 +142,13 @@ Attending to difficult experiences need not mean seeking harm or The Overwhelm. 
 
 Favor clear, resonant language over unexplained Openness terminology. A standalone contemplation should ordinarily be intelligible without requiring the reader to consult the wider conceptual framework.
 
-Recognizable anchored terms such as **Self**, **Awareness**, **The Mystery**, and **Love** may appear where their immediate meaning can be understood through context. Their canonical definitions need not be copied into the work. More specialized concepts are best expressed in accessible language or briefly introduced when their distinctions are important.
+Recognizable established terms such as **Self**, **Awareness**, **The Mystery**, and **Love** may appear where their immediate meaning can be understood through context. Their canonical definitions need not be copied into the work. More specialized concepts are best expressed in accessible language or briefly introduced when their distinctions are important.
 
 When an expression is being used as an Openness concept, retain its distinctive capitalization; otherwise use ordinary capitalization. **Capitalization cannot substitute for an intelligible meaning.**
 
 A symbolic phrase may be rendered in familiar imagery where doing so helps: the **Ship of Self** as *a vessel made of our concepts, memories, and commitments*; the **Shores of Awareness** as *the changing places from which experience is encountered*. Do not translate away a technical distinction that the inquiry actually requires.
 
-If a work genuinely assumes familiarity with specialized Openness concepts, provide a brief, proportionate audience note. Do not add one merely because a familiar anchored term is capitalized.
+If a work genuinely assumes familiarity with specialized Openness concepts, provide a brief, proportionate audience note. Do not add one merely because a familiar established term is capitalized.
 
 ## Voice, refrains, and endings
 
@@ -172,7 +178,7 @@ Version `1` is the current convention for these bylines; it may later change. Fo
 
 Before accepting a work, it can be useful to ask:
 
-1. **Anchor:** What exactly has been granted, and is its status honest—experienced, evidenced, stipulated, or hypothetical?
+1. **Generative pattern:** What exactly has been granted, and is its status honest—experienced, evidenced, stipulated, or hypothetical? Do the possibilities match it, and is any new pattern made recognizable as such?
 2. **Movement:** Do the further possibilities genuinely develop or transform the question, rather than merely multiply speculation?
 3. **Integrity:** Are fact, inference, preference, fiction, resonance, and possible fruit distinguishable wherever needed? Are relevant counterexamples fairly considered?
 4. **Participation:** Does the work invite the reader to inquire or encounter something, rather than only telling them what to conclude?
