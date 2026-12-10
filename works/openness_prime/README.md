@@ -78,35 +78,35 @@ Additionally, G, P, S, and T provide **role-play roles** through which their per
 Openness Prime is still in early development. The following sample works offer different ways into the system and are available for preliminary review:
 
 - **Foundational**
-  - [**My Awareness**](functions/foundational/capabilities/grounding/definitions/defining_my_awareness.md) — an experiential beginning that readers may examine from their own first-person standpoint.
+  - [**My Awareness**](functions/foundational/capabilities/grounding/definitions/defining_my_awareness.md) — an experiential beginning that readers may validate from their own first-person standpoint.
 
 - **Generative**
   - [**Fiat Form**](functions/generative/capabilities/creating/definitions/defining_fiat_form.md) — “Let there be form…”
   - [**Fiat Anchor**](functions/generative/capabilities/creating/definitions/defining_fiat_anchor.md) — “Let there be a recognizable unity…”
-  - [**Precise Ambiguity**](functions/generative/capabilities/imagining/definitions/defining_precise_ambiguity.md) which aspires to minimize unchosen ambiguity while employing generative ambiguity to invite contemplation of further possibilities.
+  - [**Precise Ambiguity**](functions/generative/capabilities/imagining/definitions/defining_precise_ambiguity.md) — aspires to minimize unchosen ambiguity while employing *generative ambiguity* to invite contemplation of further possibilities matching a *generative pattern*.
 
 - **Philosophical**
   - [**The Mind**](functions/philosophical/capabilities/projecting/definitions/defining_the_mind.md) — “Let *The Mind* be at least this: a pattern recognized through first-person mental experience; but also perhaps more?”
     - Recommended exemplar definition which models:
       - [**Experiential Re-Imagining**](functions/generative/capabilities/grounding/definitions/defining_experiential_re_imagining.md) which re-imagines the before and after of a concept's creation.
-      - [**Fiat Anchor**](functions/generative/capabilities/creating/definitions/defining_fiat_anchor.md) which explicitly discloses the choices of where to "anchor" the meaning of the mind.
-      - [**Saltem Hoc**](functions/generative/capabilities/expressing/definitions/defining_saltem_hoc.md) which welcomes speculations about what the mind is exactly, based on its *generative pattern*.
-      - [**Experiential Derivation**](functions/generative/capabilities/grounding/definitions/defining_experiential_derivation.md) which imagines how the concept could be derived from first-person experience.
-      - [**Analogical Projection**](functions/generative/capabilities/projecting/definitions/defining_analogical_projection.md) which applies **The Mind** with **Analogical Discernment** into the world.
+      - [**Fiat Anchor**](functions/generative/capabilities/creating/definitions/defining_fiat_anchor.md) — explicitly discloses the choices of where to "anchor" the meaning of a conceptual unity.
+      - [**Saltem Hoc**](functions/generative/capabilities/expressing/definitions/defining_saltem_hoc.md)  — welcomes speculations based on its *generative pattern*.
+      - [**Experiential Derivation**](functions/generative/capabilities/grounding/definitions/defining_experiential_derivation.md) — imagines how the concept could be derived from first-person experience.
+      - [**Analogical Projection**](functions/generative/capabilities/projecting/definitions/defining_analogical_projection.md) — applies a concept with **Analogical Discernment** into the world.
 
 - **Spiritual**
   - [**Love**](functions/spiritual/capabilities/loving/definitions/defining_love.md) — “Let *Love* be at least this: attention given freely. But also perhaps more?”
     - Recommended exemplar definition which models:
-      - [**Fiat Form**](functions/generative/capabilities/creating/definitions/defining_fiat_form.md) making the choice of a recognizable conceptual meaning explicit.
-      - [**Preferential Inhabitation**](functions/philosophical/capabilities/inhabiting/definitions/defining_preferential_inhabitation.md) which allows living from a possibility without claiming it is the exclusive or ultimate truth.
-      - [**Perspective-Taking**](functions/generative/capabilities/imagining/definitions/defining_perspective_taking.md) inviting readers to examine, try on, inhabit, or step back from perspectives without requiring them to adopt a particular understanding.
+      - [**Fiat Form**](functions/generative/capabilities/creating/definitions/defining_fiat_form.md) — makes the choice of creating a form explicit.
+      - [**Preferential Inhabitation**](functions/philosophical/capabilities/inhabiting/definitions/defining_preferential_inhabitation.md) — allows living from a possibility without claiming it is the exclusive or ultimate truth.
+      - [**Perspective-Taking**](functions/generative/capabilities/imagining/definitions/defining_perspective_taking.md) — invites readers to examine, try on, inhabit, or step back from perspectives without requiring them to adopt a particular standpoint's understanding.
 
 - **Transcendent**
   - [**That Which Is Larger (TWIL)**](functions/transcendent/capabilities/relating/definitions/defining_that_which_is_larger.md) — “Let *TWIL* be at least this: a chosen [**Mental Model**](functions/philosophical/capabilities/projecting/definitions/defining_mental_models.md) for what exceeds our present grasp. But also perhaps more?”
     - Recommended exemplar definition which models:
-      - [**Mental Models**](functions/philosophical/capabilities/projecting/definitions/defining_mental_models.md) which makes explicit how we consciously and unconsciously model encounters and experiences.
-      - [**Stepping Back**](functions/philosophical/capabilities/stepping_back/definitions/defining_stepping_back.md) which makes the perspective through which something is understood available for examination.
-      - [**What Arises Between**](functions/transcendent/capabilities/relating/definitions/defining_that_which_is_larger.md#relationship-proximity-and-what-arises-between) contemplating possibilities that become recognizable through relationships.
+      - [**Mental Models**](functions/philosophical/capabilities/projecting/definitions/defining_mental_models.md) — makes explicit how we consciously and unconsciously model encounters and experiences.
+      - [**Stepping Back**](functions/philosophical/capabilities/stepping_back/definitions/defining_stepping_back.md) — makes the perspective through which something is understood available for examination.
+      - [**What Arises Between**](functions/transcendent/capabilities/relating/definitions/defining_that_which_is_larger.md#relationship-proximity-and-what-arises-between)  — allows contemplating what emerges through relationships.
 
 Openness is both an invitation to explore its foundational, generative, philosophical, spiritual, and transcendent ideas and practices, and a toolkit for modifying them or developing new ones. Readers are free to examine, question, adopt, adapt, or reject what they encounter, while drawing upon Openness's concepts and methods to create their own understandings, works, and practices.
 
