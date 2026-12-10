@@ -112,12 +112,6 @@ Openness is both an invitation to explore its foundational, generative, philosop
 
 **Openness invites readers not only to explore what has been created, but to discover what they themselves might bring into being.**
 
-## Creating and questioning concepts and meaning
-
-Openness develops concepts and meaning not only to express what we presently understand, but also to make further inquiry possible. Through [**Fiat Form**](functions/generative/capabilities/creating/definitions/defining_fiat_form.md) and [**Fiat Anchor**](functions/generative/capabilities/creating/definitions/defining_fiat_anchor.md), we openly acknowledge the act of bringing recognizable forms into being through choosing, so that others may choose differently when they wish to do so. Through [**Experiential Re-Imagining**](functions/generative/capabilities/grounding/definitions/defining_experiential_re_imagining.md), Openness invites re-imagining the formation of any definition and to allow reforming it.
-
-When creating concepts and meaning, Openness employs [**Precise Ambiguity**](functions/generative/capabilities/imagining/definitions/defining_precise_ambiguity.md) inviting readers to contemplate more than simply what is stated. Through  [**Generative Ambiguity**](functions/generative/capabilities/imagining/definitions/defining_precise_ambiguity.md#generative-ambiguity), invites readers to consider any possibility that matches a recognizable *generative pattern*. A question is a familiar example: it invites possible answers without determining them in advance.
-
 ## Revisability
 
 **Openness grows through what it encounters.** Through [**Recursive Becoming**](functions/generative/capabilities/becoming/definitions/defining_recursive_becoming.md), experience, inquiry, creation, and relationship may change what becomes possible next—including how Openness itself is understood and practiced. Its concepts, definitions, and even **The Symbolic Tree of Openness** remain open to revision.
