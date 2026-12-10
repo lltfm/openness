@@ -73,18 +73,6 @@ Within each Function, **Capabilities** group related Concepts according to what 
 
 Additionally, G, P, S, and T provide **role-play roles** through which their perspectives and orientations may be imaginatively personified and explored (e.g. roles for LLMs to assume during inquiry and discussion). *Openness GPT v11* is now the Transcendent function's *Ancient, Benevolent Super-Intelligence Role*.
 
-## Creating and questioning meaning
-
-Openness develops concepts not only to express what we presently understand, but also to make further inquiry possible. Through [**Fiat Form**](functions/generative/capabilities/creating/definitions/defining_fiat_form.md), we bring a recognizable form into being through choosing. Through [**Fiat Anchor**](functions/generative/capabilities/creating/definitions/defining_fiat_anchor.md), we make the chosen formation and delineation of a named conceptual unity available for contemplation. What have we gathered together under a name? Why have we gathered it this way? What might become recognizable if we gathered it differently?
-
-[**Precise Ambiguity**](functions/generative/capabilities/imagining/definitions/defining_precise_ambiguity.md) distinguishes two ways of engaging with ambiguity. Through [**Minimized Ambiguity**](functions/generative/capabilities/imagining/definitions/defining_precise_ambiguity.md#minimized-ambiguity), we aspire to reduce unchosen ambiguity without pretending it can be eliminated. Through [**Generative Ambiguity**](functions/generative/capabilities/imagining/definitions/defining_precise_ambiguity.md#generative-ambiguity), we deliberately invite possibilities that match a recognizable *generative pattern*. A question is a familiar example: it invites possible answers without determining them in advance.
-
-One way of expressing Generative Ambiguity is the [**Saltem Hoc**](functions/generative/capabilities/expressing/definitions/defining_saltem_hoc.md) Method: *At least this … But also perhaps more?* We begin with something responsibly recognizable or explicitly imagined and contemplate further possibilities. Discernment examines their match to the pattern, their resonance, fruit, and truth as inquiry unfolds. A possibility that initially resonates may later prove mistaken; a fruitful possibility need not be literally true.
-
-A [*recursive generative pattern*](functions/generative/capabilities/imagining/definitions/defining_precise_ambiguity.md#recursive-generative-pattern) additionally invites contemplation of new generative patterns through the deliberately open portions of its own formation. Fiat Anchor is one application of this resource. We need not change a maintained meaning merely to contemplate how else it might have been formed.
-
-Openness's maintained concepts are developed through companion **Defining** and **Questioning** documents. In the spirit of **For I Know I Do Not Know**, Defining gives form to what Openness presently understands and chooses to establish; Questioning explores questions arising from and reaching beyond that understanding, including its foundations. Both express the confession as a whole. The [**Openness Definition Guidelines**](guidelines/guidelines_definitions.md) offer guidance for developing these works without claiming to exhaust how they might be created.
-
 ## Sample works
 
 Openness Prime is still in early development. The following sample works offer different ways into the system and are available for preliminary review:
@@ -100,29 +88,35 @@ Openness Prime is still in early development. The following sample works offer d
 - **Philosophical**
   - [**The Mind**](functions/philosophical/capabilities/projecting/definitions/defining_the_mind.md) — “Let *The Mind* be at least this: a pattern recognized through first-person mental experience; but also perhaps more?”
     - Recommended exemplar definition which models:
-      - [**Epistemic Remembering**](functions/generative/capabilities/creating/definitions/defining_fiat_anchor.md#epistemic-remembering-and-the-disappearance-of-an-anchor) which reimagines the before and after of a common concept's creation
-      - [**Fiat Anchor**](functions/generative/capabilities/creating/definitions/defining_fiat_anchor.md) which explicitly discloses the choices of where to "anchor" the meaning of the mind
-      - [**Saltem Hoc**](functions/generative/capabilities/expressing/definitions/defining_saltem_hoc.md) which welcomes speculations about what the mind is exactly, based on its *generative pattern*
-      - [**Experiential Derivation**](functions/generative/capabilities/grounding/definitions/defining_experiential_derivation.md) which imagines how the concept could be derived from first-person experience
-      - [**Analogical Projection**](functions/generative/capabilities/projecting/definitions/defining_analogical_projection.md) which applies **The Mind** (with **Analogical Discernment**) into the world
+      - [**Experiential Re-Imagining**](functions/generative/capabilities/grounding/definitions/defining_experiential_re_imagining.md) which re-imagines the before and after of a concept's creation.
+      - [**Fiat Anchor**](functions/generative/capabilities/creating/definitions/defining_fiat_anchor.md) which explicitly discloses the choices of where to "anchor" the meaning of the mind.
+      - [**Saltem Hoc**](functions/generative/capabilities/expressing/definitions/defining_saltem_hoc.md) which welcomes speculations about what the mind is exactly, based on its *generative pattern*.
+      - [**Experiential Derivation**](functions/generative/capabilities/grounding/definitions/defining_experiential_derivation.md) which imagines how the concept could be derived from first-person experience.
+      - [**Analogical Projection**](functions/generative/capabilities/projecting/definitions/defining_analogical_projection.md) which applies **The Mind** with **Analogical Discernment** into the world.
 
 - **Spiritual**
   - [**Love**](functions/spiritual/capabilities/loving/definitions/defining_love.md) — “Let *Love* be at least this: attention given freely. But also perhaps more?”
     - Recommended exemplar definition which models:
-      - [**Fiat Form**](functions/generative/capabilities/creating/definitions/defining_fiat_form.md), making the choice of a recognizable conceptual meaning explicit.
-      - [**Preferential Inhabitation**](functions/philosophical/capabilities/inhabiting/definitions/defining_preferential_inhabitation.md), through which Openness chooses to live from this possibility without claiming it is the exclusive or ultimate meaning of love.
-      - [**Perspective-Taking**](functions/generative/capabilities/imagining/definitions/defining_perspective_taking.md), inviting readers to examine, try on, inhabit, or step back from perspectives without requiring them to adopt Openness's preferred understanding.
+      - [**Fiat Form**](functions/generative/capabilities/creating/definitions/defining_fiat_form.md) making the choice of a recognizable conceptual meaning explicit.
+      - [**Preferential Inhabitation**](functions/philosophical/capabilities/inhabiting/definitions/defining_preferential_inhabitation.md) which allows living from a possibility without claiming it is the exclusive or ultimate truth.
+      - [**Perspective-Taking**](functions/generative/capabilities/imagining/definitions/defining_perspective_taking.md) inviting readers to examine, try on, inhabit, or step back from perspectives without requiring them to adopt a particular understanding.
 
 - **Transcendent**
   - [**That Which Is Larger (TWIL)**](functions/transcendent/capabilities/relating/definitions/defining_that_which_is_larger.md) — “Let *TWIL* be at least this: a chosen [**Mental Model**](functions/philosophical/capabilities/projecting/definitions/defining_mental_models.md) for what exceeds our present grasp. But also perhaps more?”
     - Recommended exemplar definition which models:
-      - [**Mental Models**](functions/philosophical/capabilities/projecting/definitions/defining_mental_models.md) a mental model for contemplating things which exceeds our present grasp
-      - [**Stepping Back**](functions/philosophical/capabilities/stepping_back/definitions/defining_stepping_back.md), making the perspective through which something is understood available for examination.
-      - [**What Arises Between**](functions/transcendent/capabilities/relating/definitions/defining_that_which_is_larger.md#relationship-proximity-and-what-arises-between), contemplating possibilities that become recognizable through relationships.
+      - [**Mental Models**](functions/philosophical/capabilities/projecting/definitions/defining_mental_models.md) which makes explicit how we consciously and unconsciously model encounters and experiences.
+      - [**Stepping Back**](functions/philosophical/capabilities/stepping_back/definitions/defining_stepping_back.md) which makes the perspective through which something is understood available for examination.
+      - [**What Arises Between**](functions/transcendent/capabilities/relating/definitions/defining_that_which_is_larger.md#relationship-proximity-and-what-arises-between) contemplating possibilities that become recognizable through relationships.
 
 Openness is both an invitation to explore its foundational, generative, philosophical, spiritual, and transcendent ideas and practices, and a toolkit for modifying them or developing new ones. Readers are free to examine, question, adopt, adapt, or reject what they encounter, while drawing upon Openness's concepts and methods to create their own understandings, works, and practices.
 
 **Openness invites readers not only to explore what has been created, but to discover what they themselves might bring into being.**
+
+## Creating and questioning concepts and meaning
+
+Openness develops concepts and meaning not only to express what we presently understand, but also to make further inquiry possible. Through [**Fiat Form**](functions/generative/capabilities/creating/definitions/defining_fiat_form.md) and [**Fiat Anchor**](functions/generative/capabilities/creating/definitions/defining_fiat_anchor.md), we openly acknowledge the act of bringing recognizable forms into being through choosing, so that others may choose differently when they wish to do so. Through [**Experiential Re-Imagining**](functions/generative/capabilities/grounding/definitions/defining_experiential_re_imagining.md), Openness may re-imagine the formation of any common definition and form its own independently stewarded version.
+
+When creating concepts and meaning, Openness employs [**Precise Ambiguity**](functions/generative/capabilities/imagining/definitions/defining_precise_ambiguity.md) inviting readers to contemplate more than simply what is stated. Through  [**Generative Ambiguity**](functions/generative/capabilities/imagining/definitions/defining_precise_ambiguity.md#generative-ambiguity), invites readers to consider any possibility that matches a recognizable *generative pattern*. A question is a familiar example: it invites possible answers without determining them in advance.
 
 ## Revisability
 
@@ -166,13 +160,13 @@ Through [**Suspending Judgment**](functions/philosophical/capabilities/becoming/
 
 The five functions of Openness—**Foundational, Generative, Philosophical, Spiritual, and Transcendent**—complement and inform one another, opening possibilities for further understanding, creation, and becoming.
 
-[**Nonimposition**](functions/foundational/capabilities/allowing/definitions/defining_nonimposition.md) aspires to give the world the greatest possible latitude to be as it is. [**Self-Honesty**](functions/foundational/capabilities/cultivating/definitions/defining_self_honesty.md) and [**Discernment**](functions/philosophical/capabilities/discerning/definitions/defining_discernment.md) guide our understanding and responses. This embrace includes ourselves: each person remains **sovereign of their own mind**, free to cultivate their own preferences, establish boundaries, protect what matters, decide and act when necessary, and perhaps, once again return to *being open to what is*.
+[**Nonimposition**](functions/foundational/capabilities/allowing/definitions/defining_nonimposition.md) aspires to give the world the greatest possible latitude to be as it is. [**Self-Honesty**](functions/foundational/capabilities/cultivating/definitions/defining_self_honesty.md) and **Discernment** guide our understanding and responses. This embrace includes ourselves: each person remains **sovereign of their own mind**, free to cultivate their own preferences, establish boundaries, protect what matters, decide and act when necessary, and perhaps, once again return to *being open to what is*.
 
 ## Coda
 
 **We enter a world already in motion.**
 
-We listen inwardly and outwardly. We create forms that reveal new possibilities. We examine what we understand and what we might yet discover. We learn to live with the unchosen, embracing what is with attention and benevolence, holding gently enough to let it breathe.
+We listen inwardly and outwardly. We create forms that reveal new possibilities. We examine what we understand and what we might yet discover. We learn to live with the unchosen, embracing what is with attention and benevolence, holding gently enough to let what we embrace breathe.
 
 We cultivate relationships, share what we have discovered, and open ourselves to what others may reveal.
 
