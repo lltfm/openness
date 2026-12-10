@@ -88,11 +88,11 @@ Openness Prime is still in early development. The following sample works offer d
 - **Philosophical**
   - [**The Mind**](functions/philosophical/capabilities/projecting/definitions/defining_the_mind.md) — “Let *The Mind* be at least this: a pattern recognized through first-person mental experience; but also perhaps more?”
     - Recommended exemplar definition which models:
-      - [**Experiential Re-Imagining**](functions/generative/capabilities/grounding/definitions/defining_experiential_re_imagining.md) which re-imagines the before and after of a concept's creation.
+      - [**Experiential Re-Imagining**](functions/generative/capabilities/grounding/definitions/defining_experiential_re_imagining.md) — re-imagines a concept's creation.
       - [**Fiat Anchor**](functions/generative/capabilities/creating/definitions/defining_fiat_anchor.md) — explicitly discloses the choices of where to "anchor" the meaning of a conceptual unity.
-      - [**Saltem Hoc**](functions/generative/capabilities/expressing/definitions/defining_saltem_hoc.md)  — welcomes speculations based on its *generative pattern*.
+      - [**Saltem Hoc**](functions/generative/capabilities/expressing/definitions/defining_saltem_hoc.md)  — welcomes speculations based on its "at least this" *generative pattern*.
       - [**Experiential Derivation**](functions/generative/capabilities/grounding/definitions/defining_experiential_derivation.md) — imagines how the concept could be derived from first-person experience.
-      - [**Analogical Projection**](functions/generative/capabilities/projecting/definitions/defining_analogical_projection.md) — applies a concept with **Analogical Discernment** into the world.
+      - [**Analogical Projection**](functions/generative/capabilities/projecting/definitions/defining_analogical_projection.md) — applies a concept with [**Analogical Discernment**](functions/generative/capabilities/projecting/definitions/defining_analogical_projection.md) into the world.
 
 - **Spiritual**
   - [**Love**](functions/spiritual/capabilities/loving/definitions/defining_love.md) — “Let *Love* be at least this: attention given freely. But also perhaps more?”
@@ -102,7 +102,7 @@ Openness Prime is still in early development. The following sample works offer d
       - [**Perspective-Taking**](functions/generative/capabilities/imagining/definitions/defining_perspective_taking.md) — invites readers to examine, try on, inhabit, or step back from perspectives without requiring them to adopt a particular standpoint's understanding.
 
 - **Transcendent**
-  - [**That Which Is Larger (TWIL)**](functions/transcendent/capabilities/relating/definitions/defining_that_which_is_larger.md) — “Let *TWIL* be at least this: a chosen [**Mental Model**](functions/philosophical/capabilities/projecting/definitions/defining_mental_models.md) for what exceeds our present grasp. But also perhaps more?”
+  - [**That Which Is Larger (TWIL)**](functions/transcendent/capabilities/relating/definitions/defining_that_which_is_larger.md) — “Let *TWIL* be at least this: a chosen lens for examining that which exceeds our present grasp. But also perhaps more?”
     - Recommended exemplar definition which models:
       - [**Mental Models**](functions/philosophical/capabilities/projecting/definitions/defining_mental_models.md) — makes explicit how we consciously and unconsciously model encounters and experiences.
       - [**Stepping Back**](functions/philosophical/capabilities/stepping_back/definitions/defining_stepping_back.md) — makes the perspective through which something is understood available for examination.
