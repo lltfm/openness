@@ -83,7 +83,7 @@ Openness Prime is still in early development. The following sample works offer d
 - **Generative**
   - [**Fiat Form**](functions/generative/capabilities/creating/definitions/defining_fiat_form.md) — “Let there be form…”
   - [**Fiat Anchor**](functions/generative/capabilities/creating/definitions/defining_fiat_anchor.md) — “Let there be a recognizable unity…”
-  - [**Precise Ambiguity**](functions/generative/capabilities/imagining/definitions/defining_precise_ambiguity.md) — distinguishing ambiguity we aspire to minimize from ambiguity we deliberately employ to generate possibilities.
+  - [**Precise Ambiguity**](functions/generative/capabilities/imagining/definitions/defining_precise_ambiguity.md) which aspires to minimize unchosen ambiguity while employing generative ambiguity to invite contemplation of further possibilities.
 
 - **Philosophical**
   - [**The Mind**](functions/philosophical/capabilities/projecting/definitions/defining_the_mind.md) — “Let *The Mind* be at least this: a pattern recognized through first-person mental experience; but also perhaps more?”
@@ -114,7 +114,7 @@ Openness is both an invitation to explore its foundational, generative, philosop
 
 ## Creating and questioning concepts and meaning
 
-Openness develops concepts and meaning not only to express what we presently understand, but also to make further inquiry possible. Through [**Fiat Form**](functions/generative/capabilities/creating/definitions/defining_fiat_form.md) and [**Fiat Anchor**](functions/generative/capabilities/creating/definitions/defining_fiat_anchor.md), we openly acknowledge the act of bringing recognizable forms into being through choosing, so that others may choose differently when they wish to do so. Through [**Experiential Re-Imagining**](functions/generative/capabilities/grounding/definitions/defining_experiential_re_imagining.md), Openness may re-imagine the formation of any common definition and form its own independently stewarded version.
+Openness develops concepts and meaning not only to express what we presently understand, but also to make further inquiry possible. Through [**Fiat Form**](functions/generative/capabilities/creating/definitions/defining_fiat_form.md) and [**Fiat Anchor**](functions/generative/capabilities/creating/definitions/defining_fiat_anchor.md), we openly acknowledge the act of bringing recognizable forms into being through choosing, so that others may choose differently when they wish to do so. Through [**Experiential Re-Imagining**](functions/generative/capabilities/grounding/definitions/defining_experiential_re_imagining.md), Openness invites re-imagining the formation of any definition and to allow reforming it.
 
 When creating concepts and meaning, Openness employs [**Precise Ambiguity**](functions/generative/capabilities/imagining/definitions/defining_precise_ambiguity.md) inviting readers to contemplate more than simply what is stated. Through  [**Generative Ambiguity**](functions/generative/capabilities/imagining/definitions/defining_precise_ambiguity.md#generative-ambiguity), invites readers to consider any possibility that matches a recognizable *generative pattern*. A question is a familiar example: it invites possible answers without determining them in advance.
 
