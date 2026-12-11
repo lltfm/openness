@@ -1,7 +1,7 @@
 ---
 Originator: gdl
-Contributors: ChatGPT-6, gdl
-When: 2026-12-07T00:00:00Z
+Contributors: ChatGPT-6
+When: 2026-12-11T00:00:00Z
 Status: needs review
 ---
 
@@ -27,7 +27,7 @@ In the spirit of **For I Know I Do Not Know**, this document explores questions 
 Consider a person who pays close attention to another while hoping to gain influence, recognition, or affection. The attention may be voluntarily directed, and some of it may also be freely offered. How might those possibilities be distinguished?
 
 - Can attention genuinely given coexist with a desire to receive something in return? When does a hoped-for return become a condition of giving?
-- Can someone freely give attention to a person, cause, or practice whose consequences are destructive? Does that challenge the anchor itself, the interpretation of giving, or the assumption that Love necessarily yields good fruit?
+- Can someone freely give attention to a person, cause, or practice whose consequences are destructive? Does that challenge the generative pattern itself, the interpretation of giving, or the assumption that Love necessarily yields good fruit?
 - If attention is unwelcome, what can be learned about the offering from the recipient's response? How should the act of giving be distinguished from the effects of that act?
 - What grounds could justify describing particular attention as manipulative without claiming direct access to another person's motives?
 
@@ -37,7 +37,7 @@ The mythopoetic [**The Master Liar**](../../discerning/definitions/defining_the_
 
 ## What Might Love Also Be?
 
-[**Anchored Ambiguity**](../../../../generative/capabilities/imagining/definitions/defining_anchored_ambiguity.md) permits further compatible possibilities. The following questions concern possible realizations rather than additional mandatory criteria.
+[**Generative Ambiguity**](../../../../generative/capabilities/imagining/definitions/defining_precise_ambiguity.md#generative-ambiguity) permits further compatible possibilities. The following questions concern possible realizations rather than additional mandatory criteria.
 
 - Might embodiment, feeling, memory, and learned patterns help constitute the freedom with which attention is offered?
 - Might Love be a relational phenomenon that emerges between participants, rather than something fully attributable to an individual considered alone?
@@ -59,22 +59,20 @@ A person may offer attention before learning the word Love or deliberately adopt
 
 - Would classifying Love primarily as a Mental Model obscure the possibility of attention actually being offered?
 - How does the chosen minimum pattern differ from a model of the psychological, relational, or spiritual processes through which Love might be realized?
-- Is the minimal anchor sufficient to distinguish Love from related forms of attention, or do persistent counterexamples disclose a reason for explicit revision?
-- What ordinary meanings of love fit the maintained anchor, and which would require a different concept or a revised anchor?
-- Could enduring love be present even when no attention is presently being given? Would that be a compatible unfolding of the anchor or a counterexample requiring revision?
+- Is the minimal generative pattern sufficient to distinguish Love from related forms of attention, or do persistent counterexamples disclose a reason for explicit revision?
+- What ordinary meanings of love fit the maintained generative pattern, and which would require a different concept or a revised generative pattern?
+- Could enduring love be present even when no attention is presently being given? Would that be a compatible unfolding of the generative pattern or a counterexample requiring revision?
 
 ## The Pattern and Its Further Possibilities
 
-The present definition establishes Love as a [**Fiat Form**](../../../../generative/capabilities/creating/definitions/defining_fiat_form.md) with **Anchored Ambiguity**, retaining *attention given freely* as a definite minimum. It does not classify Love as a [**Fiat Anchor**](../../../../generative/capabilities/creating/definitions/defining_fiat_anchor.md): the invitation to speculate about Love's further nature does not by itself make the identifying pattern an open choice of conceptual delineation.
+The maintained definition establishes Love through Fiat Form and uses [**Saltem Hoc**](../../../../generative/capabilities/expressing/definitions/defining_saltem_hoc.md) to express [**Generative Ambiguity**](../../../../generative/capabilities/imagining/definitions/defining_precise_ambiguity.md#generative-ambiguity). The invitation concerns what else Love might be while preserving *attention given freely*. Readers may also independently contemplate the formation of the meaning itself.
 
-**A definite pattern with open unfoldings.** The ambiguity invited here concerns what else Love might be while preserving *attention given freely*, not a deliberately unsettled delineation of that minimum. Unlike [**The Mind**](../../../../philosophical/capabilities/projecting/definitions/defining_the_mind.md), which makes the boundaries of a chosen conceptual unity available for contemplation, Love identifies a recognizable relation of freely giving attention. It is therefore not established as a [**Fiat Anchor**](../../../../generative/capabilities/creating/definitions/defining_fiat_anchor.md). Questions about the meaning, realization, or recognition of attention, giving, and freedom remain available for examination; they do not invite each reader to choose a different identifying pattern. An alternative minimum may be proposed through explicit Conceptual Revision.
-
-- What might Love also be while the minimum pattern remains recognizable?
-- When a speculation illuminates the nature or conditions of attention, giving, or freedom, does it unfold the pattern, clarify a term, or propose a different identifying pattern?
-- If the grounds for attributing freely given attention in a particular encounter are uncertain, does that uncertainty concern the application of the pattern or its meaning?
-- Could an inquiry reveal consequentially different compatible delineations of the minimum itself? What would make a Fiat Anchor classification illuminating, rather than simply recording the fact that a definition was chosen?
-- If a proposed understanding of Love dispenses with freely given attention altogether, how might it be explored on its own terms or proposed as an explicit Conceptual Revision rather than presented as a compatible unfolding?
-- Can an inquirer challenge the minimum itself without either adopting a different definition silently or being obliged to accept the present definition?
+- What further possibilities might match this generative pattern? How might [**Discernment**](../../../../philosophical/capabilities/discerning/definitions/defining_discernment.md) deepen, qualify, or overturn an initially resonant recognition of a match?
+- When a speculation illuminates the nature or conditions of attention, giving, or freedom, does it explore a further possibility, clarify unchosen ambiguity through [**Minimized Ambiguity**](../../../../generative/capabilities/imagining/definitions/defining_precise_ambiguity.md#minimized-ambiguity), or contemplate another identifying meaning?
+- If the grounds for attributing freely given attention in a particular encounter are uncertain, does that uncertainty concern the application of the pattern, its meaning, or the evidence for the attribution?
+- What could a reader discover by employing a [**Conceptual Lens**](../../../../generative/capabilities/imagining/definitions/defining_the_lens_of_openness.md#conceptual-lens), such as the Lens of Fiat Anchor, and [**Experiential Re-Imagining**](../../../../generative/capabilities/grounding/definitions/defining_experiential_re_imagining.md) to examine the formation of Love? Would this make new patterns available for contemplation, or illuminate reasons to retain the present one?
+- If a proposed understanding dispenses with freely given attention altogether, how might it be investigated independently or proposed for explicit Conceptual Revision rather than presented as matching the current pattern?
+- How might the reader's independently chosen inquiry differ from the generative invitation of the maintained definition? Can readers develop their own understanding without being expected either to adopt the present one or to revise it?
 
 ## Returning to Experience
 
@@ -97,7 +95,7 @@ One person remembers offering patient attention; the other remembers feeling wat
 - What fruits may follow when Openness chooses to cultivate Love as an orientation rather than merely investigate it?
 - How might its practice alter the capacity to listen, recognize a difficult truth, or respond to another's independent experience?
 - What would count against a preferred interpretation of Love even if that interpretation proved emotionally resonant or personally fruitful?
-- Can a reader fruitfully examine the anchor while declining to adopt the spiritual orientation?
+- Can a reader fruitfully examine the generative pattern while declining to adopt the spiritual orientation?
 
 ## Continuing Question
 
