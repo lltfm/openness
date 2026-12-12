@@ -73,7 +73,7 @@ These movements identify possible relationships between encountering, recognizin
 
 ## Relationship to Openness
 
-**G:** A Seed constituent that can inform **Poiesis**, **Fiat Form**, **Logonesis**, and further inquiry without becoming an additional **Generative Engine** concept. **Anchored Ambiguity** may help articulate questions opened by the acknowledgment, but is not a mandatory form for every confession.
+**G:** A Seed constituent that can inform **Poiesis**, **Fiat Form**, **Logonesis**, and further inquiry without becoming an additional **Generative Engine** concept. **Generative Ambiguity** may help articulate questions opened by the acknowledgment, but is not a mandatory form for every confession.
 
 **P:** **Epistemic Groundedness**, **Discernment**, and examination of warrant help distinguish what is known, inferred, and unresolved. **Preferential Inhabitation** permits continued commitment while inquiry remains incomplete.
 

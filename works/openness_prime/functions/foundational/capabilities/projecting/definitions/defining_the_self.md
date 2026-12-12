@@ -29,7 +29,7 @@ The **Fiat Anchor** is the *conceptual unity* named **The Self**, not any partic
 
 The concept may be used to interpret another person's life, memories of oneself, a possible **Future Self**, a fictional character, or an unfamiliar candidate for selfhood. Such applications need not all have the same status or share identical characteristics. **Analogical Projection** makes proposed correspondences available; **Analogical Discernment** evaluates their meaning and justification.
 
-**The Self** can help investigate the continuity or unity of an individual life amid changing experiences, relationships, capacities, and choices. It does not require a permanent ego, a metaphysically isolated agent, a fixed personality, or an immaterial soul. Neither does its minimal anchor exclude compatible spiritual accounts in advance. The identity criteria relevant to a particular inquiry may require further **Discernment**.
+**The Self** can help investigate the continuity or unity of an individual life amid changing experiences, relationships, capacities, and choices. It does not require a permanent ego, a metaphysically isolated agent, a fixed personality, or an immaterial soul. Neither does its minimal identifying meaning exclude compatible spiritual accounts in advance. The identity criteria relevant to a particular inquiry may require further **Discernment**.
 
 The word *selfhood* is an acceptable contextual alternate when discussing the character or condition of being a self. But the expressions are not interchangeable in every sentence: *a Self* can identify a particular represented possibility, whereas *a selfhood* is ordinarily not equivalent.
 
@@ -49,7 +49,7 @@ The reconstruction distinguishes a concrete first-person beginning from conceptu
 
 ## Essential Distinctions
 
-**My Self versus The Self.** **My Self** is the separately anchored first-person encounter with a concrete embodied life as one's own. **The Self** is the generalized imaginal conceptual form. Both names are immaterial representations, but their intended referential roles differ.
+**My Self versus The Self.** **My Self** is the separately defined first-person encounter with a concrete embodied life as one's own. **The Self** is the generalized imaginal conceptual form. Both names are immaterial representations, but their intended referential roles differ.
 
 **Fiat Anchor versus material individual.** **The Self** is a chosen conceptual unity; a person or physical body is not itself a **Fiat Anchor** merely because it can be represented through **The Self**.
 
@@ -87,7 +87,7 @@ The reconstruction distinguishes a concrete first-person beginning from conceptu
 
 ## Naming and Usage
 
-**The Self** is the canonical name of the generalized Openness concept, preferred in foundational definitions, conceptual contrasts, and other formal exposition—parallel to **The Mind**. Writers may use **Self** or *Self* for a more natural, affectionate, or poetic reference to the Openness concept; unmarked Self may be used more broadly, including meanings from other traditions. Context should make the intended sense recognizable without requiring rigid terminology in art or ordinary prose. *Selfhood* remains a contextual expression for the character or condition of being a self, not a separate canonical concept. **My Self** (**The Subjective Self**) remains the distinct first-person Seed anchor, never an automatic synonym for **The Self**. Ordinary *self*, *myself*, and *selves* retain their familiar uses.
+**The Self** is the canonical name of the generalized Openness concept, preferred in foundational definitions, conceptual contrasts, and other formal exposition—parallel to **The Mind**. Writers may use **Self** or *Self* for a more natural, affectionate, or poetic reference to the Openness concept; unmarked Self may be used more broadly, including meanings from other traditions. Context should make the intended sense recognizable without requiring rigid terminology in art or ordinary prose. *Selfhood* remains a contextual expression for the character or condition of being a self, not a separate canonical concept. **My Self** (**The Subjective Self**) remains the distinct first-person Seed identifying meaning, never an automatic synonym for **The Self**. Ordinary *self*, *myself*, and *selves* retain their familiar uses.
 
 ## Examples
 
@@ -113,6 +113,6 @@ Two people describe one friend as courageous and timid. Their representations ma
 
 ## Boundary
 
-**The Self** is not a universal proof of personhood, soul, metaphysical ego, controller, or permanent identity. It does not prescribe a complete criterion of continuity or guarantee that every represented candidate possesses **Awareness**. Its meaning may be revised deliberately if inquiry warrants change; speculation does not silently rewrite the anchor.
+**The Self** is not a universal proof of personhood, soul, metaphysical ego, controller, or permanent identity. It does not prescribe a complete criterion of continuity or guarantee that every represented candidate possesses **Awareness**. Its meaning may be revised deliberately if inquiry warrants change; speculation does not silently rewrite the identifying meaning.
 
 **My Self** names the recognizable concrete embodied first-person beginning; **The Self** makes selfhood and possible selves available through a generalized imaginal form without claiming to possess their ultimate reality.

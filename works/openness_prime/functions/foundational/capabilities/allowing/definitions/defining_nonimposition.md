@@ -13,13 +13,13 @@ Status: needs review
 
 *I may listen, draw a map, choose a course, prune a branch, speak, protect, or walk away. But what if I first allow what I encounter the greatest latitude I can to be as it is? What becomes visible when I do not insist that it become my preferred story?*
 
-## Fiat Anchored Ambiguity
+## Saltem Hoc
 
 **What is Nonimposition? At least this: giving the world the greatest possible latitude to be as it is; But also perhaps more?**
 
-The anchor establishes a recognizable orientation rather than a formula for determining every action. *The world* includes what is encountered outwardly and inwardly: other people, living beings, events, natural processes, experiences, relationships, and circumstances, including those shaped by **Artifice**. *Latitude* concerns room for what is encountered to disclose its character, continue its becoming, differ from expectation, or resist a preferred interpretation without unnecessary interference or demand. *Greatest possible* calls for attention to what can responsibly be allowed in the actual encounter; it does not assume that every competing freedom can be maximized simultaneously or that the observer can know in advance the one perfect course.
+The generative pattern establishes a recognizable orientation rather than a formula for determining every action. *The world* includes what is encountered outwardly and inwardly: other people, living beings, events, natural processes, experiences, relationships, and circumstances, including those shaped by **Artifice**. *Latitude* concerns room for what is encountered to disclose its character, continue its becoming, differ from expectation, or resist a preferred interpretation without unnecessary interference or demand. *Greatest possible* calls for attention to what can responsibly be allowed in the actual encounter; it does not assume that every competing freedom can be maximized simultaneously or that the observer can know in advance the one perfect course.
 
-*But also perhaps more?* **Nonimposition** may unfold into listening, respect, honest communication, **Love**, freedom from coercion, justified restraint, and the ability to release a preferred story. These are possible developments of the anchor, not additions silently smuggled into its minimum meaning. Some become more specific commitments of Openness through other recognized concepts and practices.
+*But also perhaps more?* **Nonimposition** may unfold into listening, respect, honest communication, **Love**, freedom from coercion, justified restraint, and the ability to release a preferred story. These are possible developments of the generative pattern, not additions silently smuggled into its minimum meaning. Some become more specific commitments of Openness through other recognized concepts and practices.
 
 ### Example Speculations
 
@@ -37,7 +37,7 @@ The orientation is **relational and situated**. What can be responsibly allowed 
 
 **Nonimposition does not demand that everything be accepted, approved, sustained, or left unchanged.** One may resist abuse, reject a claim, end a relationship, stop a harmful act, advocate a view, or remake a chosen form. One may be firmly committed to necessary action while remaining within **Openness**, recognizing that effective action may call for a temporary degree of **closedness**. The relevant question is not whether any influence occurs, but whether the latitude afforded is as great as the actual situation responsibly permits, and whether what narrows it can be acknowledged and examined.
 
-The anchor is **Fiat Anchored Ambiguity**: the minimum meaning is chosen and made recognizable, while its applications and further significance remain open to inquiry. It does not itself establish an objective maximization procedure, a single ethic capable of resolving all conflicts, or a final account of **Nature**, **Love**, freedom, consent, or reality. Its aspiration may prove illuminating, require contextual qualification, or invite explicit revision through further encounter. Neither possible revision nor unexpected confirmation is prescribed.
+The chosen conceptual form employs **Generative Ambiguity**: the minimum meaning is chosen and made recognizable, while its applications and further significance remain open to inquiry. It does not itself establish an objective maximization procedure, a single ethic capable of resolving all conflicts, or a final account of **Nature**, **Love**, freedom, consent, or reality. Its aspiration may prove illuminating, require contextual qualification, or invite explicit revision through further encounter. Neither possible revision nor unexpected confirmation is prescribed.
 
 ## The Definition Unfolded
 
@@ -69,7 +69,7 @@ People act within **Nature**, and many encounters concern **Artifice**: forms an
 
 **Nonimposition** invites examination of what a chosen intervention constrains, makes possible, preserves, or forecloses. Sometimes less intervention permits a natural process to continue. Sometimes repair or protection is required to preserve a life or prevent further damage. A person can deliberately choose a form while remaining open to evidence that it should be maintained, adapted, or relinquished.
 
-### From the broad anchor to the G constitutional commitment
+### From the broad generative pattern to the G constitutional commitment
 
 Within **G — Generative Openness**, the existing constitutional formulation of **Nonimposition** remains a **specific, stronger commitment concerning the creation, communication, and reception of possibilities**. Its established wording is preserved here:
 
@@ -79,7 +79,7 @@ Within **G — Generative Openness**, the existing constitutional formulation of
 
 > Its purpose is not to eliminate influence or prevent warranted action. It is to preserve the possibility of considered participation rather than manufacturing assent.
 
-The broad anchor **invites** this development because another person's understanding and becoming are among the realities to which latitude may be given. In creative work, giving that latitude may mean allowing a reader to encounter a possibility without arranging the work to compel their assent. But the specific prohibitions on hidden premises, misleading omissions, manufactured inevitability, and emotional coercion do **not follow by logic from the minimal anchor alone**. They are already adopted constitutional commitments, further grounded in **Self-Honesty**, **Epistemic Hospitality**, **Discernment**, and respect for the recipient's independent inquiry. Their authority within G is not weakened by recognizing the broader anchor.
+The broad generative pattern **invites** this development because another person's understanding and becoming are among the realities to which latitude may be given. In creative work, giving that latitude may mean allowing a reader to encounter a possibility without arranging the work to compel their assent. But the specific prohibitions on hidden premises, misleading omissions, manufactured inevitability, and emotional coercion do **not follow by logic from the minimal generative pattern alone**. They are already adopted constitutional commitments, further grounded in **Self-Honesty**, **Epistemic Hospitality**, **Discernment**, and respect for the recipient's independent inquiry. Their authority within G is not weakened by recognizing the broader generative pattern.
 
 The communicative commitment also applies to apparently benevolent intentions. An artist or teacher may strongly prefer an interpretation, including a spiritual one, without presenting dissent as a sign of intellectual, moral, or spiritual deficiency. A resonant work may profoundly affect its audience; its power does not confer a right to engineer agreement. **Transformative Art** can invite **Transformative Experience**, but neither the effect nor the interpretation can be demanded from a recipient.
 
@@ -93,7 +93,7 @@ The communicative commitment also applies to apparently benevolent intentions. A
 
 ### Nonimposition and the freedom of another person
 
-An invitation to understanding does not grant the inviter ownership of another person's response. The other may explore a perspective, prefer it, reject it, modify it, or leave the conversation. **Perspective-Taking** does not demand identification; **Preferential Inhabitation** does not require final epistemic deciding; **Love**, preferentially anchored in *attention given freely*, does not make attention a compulsory gift.
+An invitation to understanding does not grant the inviter ownership of another person's response. The other may explore a perspective, prefer it, reject it, modify it, or leave the conversation. **Perspective-Taking** does not demand identification; **Preferential Inhabitation** does not require final epistemic deciding; **Love**, preferentially inhabited as *attention given freely*, does not make attention a compulsory gift.
 
 This principle also has limits. A person's interpretive freedom does not license coercion, fraud, violence, or another person's injury. **Nonimposition** does not require permitting the destruction of conditions under which others may live, choose, and continue becoming. It permits boundaries, refusal, and responsible protection without claiming that every possible conflict has one simple resolution.
 
@@ -105,7 +105,7 @@ An encounter may yield meanings the initiating person did not anticipate. A read
 
 ## Experiential Derivation
 
-*The following first-person exploration illustrates how the anchor may become recognizable. It is not a compulsory sequence, historical account of the concept's origin, or proof of every application.*
+*The following first-person exploration illustrates how the generative pattern may become recognizable. It is not a compulsory sequence, historical account of the concept's origin, or proof of every application.*
 
 1. **Encounter.** I notice a person speaking, a feeling arising, or a scene changing before my understanding of it is complete.
 2. **Recognizing my addition.** I notice that my expectations, fears, intentions, and **Preferred Stories** may supply meanings that are not identical to the encounter itself.
@@ -115,13 +115,13 @@ An encounter may yield meanings the initiating person did not anticipate. A read
 
 ## Essential Distinctions
 
-**Nonimposition versus noninterference.** The anchor concerns giving as much latitude as possible in the actual situation, not refusing every intervention. Some forms of protection, repair, and care require action that changes what would otherwise occur.
+**Nonimposition versus noninterference.** The generative pattern concerns giving as much latitude as possible in the actual situation, not refusing every intervention. Some forms of protection, repair, and care require action that changes what would otherwise occur.
 
 **Nonimposition versus passivity.** Listening does not entail agreement or inaction. A person may advocate, refuse, make, protect, or depart without abandoning the broader orientation.
 
 **Latitude versus unlimited permission.** Allowing someone to be as they are does not require permitting harm to others, disregarding consent, or surrendering one's own boundaries.
 
-**The greatest possible latitude versus a computable maximum.** The anchor supplies an aspirational direction, not a claim that a unique optimal allocation of freedom is always knowable or that competing latitudes never conflict.
+**The greatest possible latitude versus a computable maximum.** The generative pattern supplies an aspirational direction, not a claim that a unique optimal allocation of freedom is always knowable or that competing latitudes never conflict.
 
 **Giving the world latitude versus granting reality permission to exist.** The phrase names how an inquirer or participant may relate to what is. It does not imply that reality depends on personal approval to be real or continue unfolding.
 
@@ -129,13 +129,13 @@ An encounter may yield meanings the initiating person did not anticipate. A read
 
 **Nonimposition versus Suspending Judgment.** **Suspending Judgment** is Openness's standing epistemic default, maintaining preferences without unnecessary deciding. **Nonimposition** is the broader orientation of giving the world latitude; it concerns encountering, relating, creating, and acting as well as interpreting. The two support one another without being identical.
 
-**Openness versus a prescribed degree of openness.** **Openness** names the system and transformative practice; lowercase *openness* can describe a quality or degree of receptivity. The anchor does not authorize imposing one compulsory degree of receptivity upon everyone.
+**Openness versus a prescribed degree of openness.** **Openness** names the system and transformative practice; lowercase *openness* can describe a quality or degree of receptivity. The generative pattern does not authorize imposing one compulsory degree of receptivity upon everyone.
 
 **Necessary closedness versus permanent interpretive enclosure.** Deciding and acting may require temporarily setting alternatives aside. This can remain within Openness when accompanied by responsibility and the possibility of returning; it need not become a permanent allegiance to the story that guided the act.
 
-**Nonimposition versus unlimited toleration of harm.** Preserving latitude for a harmful action can destroy latitude for others. Restraint and protection require contextual **Discernment**; neither absolute permission nor unlimited prohibition follows from the anchor alone.
+**Nonimposition versus unlimited toleration of harm.** Preserving latitude for a harmful action can destroy latitude for others. Restraint and protection require contextual **Discernment**; neither absolute permission nor unlimited prohibition follows from the generative pattern alone.
 
-**Nonimposition versus G's constitutional specification.** The Openness-wide anchor concerns the world and one's relation to what is. The existing G commitment concerns covert manipulation through creative and communicative practice. The latter remains fully operative and more specific. Its detailed prohibitions are preserved as adopted G standards, not asserted to follow automatically from the broader minimum.
+**Nonimposition versus G's constitutional specification.** The Openness-wide generative pattern concerns the world and one's relation to what is. The existing G commitment concerns covert manipulation through creative and communicative practice. The latter remains fully operative and more specific. Its detailed prohibitions are preserved as adopted G standards, not asserted to follow automatically from the broader minimum.
 
 **Influence versus coercive engineering of assent.** A compelling argument, evocative painting, or strongly held preference may influence someone without manipulation. Deceptive framing and manufactured pressure may improperly circumvent another person's capacity to examine and decline.
 
@@ -149,7 +149,7 @@ An encounter may yield meanings the initiating person did not anticipate. A read
 
 **Nonimposition versus moral perfection.** The concept is an orientation that can be cultivated, questioned, and imperfectly expressed. It does not certify anyone as entirely nonimposing or justify moral superiority over those who do not adopt its language.
 
-**Nonimposition versus guaranteed fruit.** Allowing greater latitude may reveal important possibilities, but may also produce unwanted or negligible effects. No particular benefit is promised by the anchor.
+**Nonimposition versus guaranteed fruit.** Allowing greater latitude may reveal important possibilities, but may also produce unwanted or negligible effects. No particular benefit is promised by the generative pattern.
 
 ## Relationship to Openness
 
@@ -159,7 +159,7 @@ An encounter may yield meanings the initiating person did not anticipate. A read
 
 ### P — Philosophical Openness
 
-P can provide the **primary explicit conceptual examination** of the Openness-wide anchor: what is encountered, what interpretation adds, what evidence supports a preference, what interference an inquiry introduces, and when narrowed attention or action is justified. **Artifice**, **The Intersubjective**, **Epistemic Groundedness**, **Discernment**, **Blind Certainty**, and **Preferred Stories** offer particularly relevant distinctions. This proposed P placement does **not** require duplicating or deleting G's constitutional commitment.
+P can provide the **primary explicit conceptual examination** of the Openness-wide generative pattern: what is encountered, what interpretation adds, what evidence supports a preference, what interference an inquiry introduces, and when narrowed attention or action is justified. **Artifice**, **The Intersubjective**, **Epistemic Groundedness**, **Discernment**, **Blind Certainty**, and **Preferred Stories** offer particularly relevant distinctions. This proposed P placement does **not** require duplicating or deleting G's constitutional commitment.
 
 ### S — Spiritual Openness
 
@@ -167,19 +167,19 @@ In S, **Nonimposition** may be cultivated through **Love** as *attention given f
 
 ### T — Transcendent Openness
 
-In T, the anchor invites receptivity to another person's independent becoming and to **That Which Is Larger** without assuming that a partial encounter grants ownership of the Other, proof of a metaphysical interpretation, or the right to dictate how a relationship must unfold. A person's sovereignty, consent, and freedom to disengage remain important even when an encounter is intimate, compelling, or mysterious.
+In T, the generative pattern invites receptivity to another person's independent becoming and to **That Which Is Larger** without assuming that a partial encounter grants ownership of the Other, proof of a metaphysical interpretation, or the right to dictate how a relationship must unfold. A person's sovereignty, consent, and freedom to disengage remain important even when an encounter is intimate, compelling, or mysterious.
 
 ## Naming and Usage
 
-**Nonimposition** — canonical name for the Openness-wide concept, anchored in giving the world the greatest possible latitude to be as it is.
+**Nonimposition** — canonical name for the Openness-wide concept, defined through giving the world the greatest possible latitude to be as it is.
 
 **Nonimposition within G** — descriptive reference to the existing, specific constitutional commitment against covertly manipulative creation and communication. The phrase does not establish a second independently reified concept.
 
 **nonimposing / nonimposition** — ordinary lowercase uses remain available for natural prose about refraining from unnecessary interference, pressure, or interpretation. Avoid assuming every ordinary use invokes all the established constitutional safeguards.
 
-**The posture of Nonimposition** — permissible descriptive expression for how the anchor is lived; not a separate concept or a replacement for **The Posture of Openness**.
+**The posture of Nonimposition** — permissible descriptive expression for how the generative pattern is lived; not a separate concept or a replacement for **The Posture of Openness**.
 
-**Giving latitude** — natural expression for the anchor's aspiration. It should not be used to suggest that a person literally grants reality its right to exist.
+**Giving latitude** — natural expression for the generative pattern's aspiration. It should not be used to suggest that a person literally grants reality its right to exist.
 
 ## Examples
 
@@ -213,17 +213,17 @@ A seller claims that an ordinary purchase must be made immediately to prove inte
 
 ### Example — What If Nonimposition Is Itself Imposed? (negative boundary)
 
-A teacher insists that everyone must practice maximum receptivity at every moment and shames students for making necessary practical decisions. This converts a philosophy of latitude into a demand for uniform conduct. The anchor itself gives reason to examine that contradiction; it does not certify the teacher's interpretation as authoritative.
+A teacher insists that everyone must practice maximum receptivity at every moment and shames students for making necessary practical decisions. This converts a philosophy of latitude into a demand for uniform conduct. The generative pattern itself gives reason to examine that contradiction; it does not certify the teacher's interpretation as authoritative.
 
 ## Boundary
 
 **Nonimposition** is not universal passivity, unconditional consent, permanent inaction, the elimination of preference, or an obligation to welcome what harms us. It does not require that human creation cease or that all interpretations receive equal confidence. It does not establish that giving more latitude always produces better consequences or that a person can calculate a uniquely correct amount of latitude.
 
-Its broadness must not weaken the existing G prohibition on covert manipulation. Nor should those specific constitutional safeguards be silently projected into a supposed logical entailment of the minimum anchor. **The distinction between an adopted further commitment and the meaning of the anchor itself remains explicit.**
+Its broadness must not weaken the existing G prohibition on covert manipulation. Nor should those specific constitutional safeguards be silently projected into a supposed logical entailment of the minimum generative pattern. **The distinction between an adopted further commitment and the meaning of the generative pattern itself remains explicit.**
 
-The anchor permits inquiry into such questions as: What is present before my interpretation of it? What am I asking to conform to me? Whose latitude might my action diminish or preserve? When is intervention necessary? Which commitments are mine to make, which are not mine to impose, and what might I see by allowing more room for what is? What would justify modifying an existing practice? Where might my attempt at Nonimposition itself become an imposition?
+The generative pattern permits inquiry into such questions as: What is present before my interpretation of it? What am I asking to conform to me? Whose latitude might my action diminish or preserve? When is intervention necessary? Which commitments are mine to make, which are not mine to impose, and what might I see by allowing more room for what is? What would justify modifying an existing practice? Where might my attempt at Nonimposition itself become an imposition?
 
-The anchor settles none of these questions merely through its establishment.
+The generative pattern settles none of these questions merely through its establishment.
 
 ## Summary
 

@@ -33,7 +33,7 @@ Its purpose is to make understanding receptive to what experience and reality ma
 
 Epistemic Hospitality protects inquiry from **premature conceptual closure**, including closure concealed within apparently neutral definitions, qualifications, or boundaries.
 
-It allows The Lens of Openness, Dimensionalization, and Saltem Hoc to consider alternative possibilities without requiring equal belief in their truth. In particular, it helps keep **Fiat Anchored Ambiguity** genuinely open: an anchor establishes *at least this* without quietly asserting that a further naturalistic, supernatural, or other interpretation must be false or mistaken.
+It allows The Lens of Openness, Dimensionalization, and Saltem Hoc to consider alternative possibilities without requiring equal belief in their truth. In particular, it helps keep **Generative Ambiguity** genuinely open: a generative pattern establishes a recognizable beginning without quietly asserting that a further naturalistic, supernatural, or other interpretation must be false or mistaken.
 
 It works with **Epistemic Humility** to acknowledge incomplete understanding, with **Self-Honesty** to recognize preferences and unearned confidence, and with **Discernment** to weigh evidence, arguments, consequences, and reasons for setting a possibility aside.
 
@@ -45,7 +45,7 @@ Self encounters an unfamiliar feeling within Awareness. Possible explanations in
 
 Self need not interpret the experience as supernatural, nor dismiss that interpretation simply because it is supernatural. Self can distinguish **the experience as encountered** from **claims about its source**, consider what evidence or further inquiry might bear upon each explanation, and provisionally favor the explanation best supported by available reasons.
 
-Likewise, contemplation of **The Self** and **Awareness** may include the possibility that they correspond in some way to what a tradition calls **a soul**. Their experiential anchors do not establish that possibility, but neither do they exclude it. Such inquiry may examine naturalistic, supernatural, and other accounts without granting any automatic epistemic victory.
+Likewise, contemplation of **The Self** and **Awareness** may include the possibility that they correspond in some way to what a tradition calls **a soul**. Their experiential beginnings do not establish that possibility, but neither do they exclude it. Such inquiry may examine naturalistic, supernatural, and other accounts without granting any automatic epistemic victory.
 
 ## Boundary Case
 

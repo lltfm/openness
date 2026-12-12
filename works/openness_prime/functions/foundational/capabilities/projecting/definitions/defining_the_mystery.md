@@ -31,7 +31,7 @@ An apparent mystery may be solved, reframed, or shown to rest on a mistaken prem
 
 **The Mystery** may also include possible *unknown unknowns*: the recognition that an inquiry's current inventory of questions, concepts, or possibilities may not exhaust what remains to be considered. This is a modest assertion about the limits of present formulation, not a confident inventory of facts allegedly hidden behind appearances. **Precise Ambiguity** and **Discernment** help distinguish genuinely unresolved matters from content merely imagined to fill a gap.
 
-**The Mystery** is a **Fiat Anchor** as a chosen immaterial conceptual unity; that fact does not establish that every possible referent is immaterial, material, real, fictional, unitary, or supernatural. **Fiat Form** establishes recognizable conceptual form; it is not proof that an unseen entity was discovered. **Anchored Ambiguity** permits further compatible inquiry without requiring perpetual uncertainty.
+**The Mystery** is a **Fiat Anchor** as a chosen immaterial conceptual unity; that fact does not establish that every possible referent is immaterial, material, real, fictional, unitary, or supernatural. **Fiat Form** establishes recognizable conceptual form; it is not proof that an unseen entity was discovered. **Generative Ambiguity** permits further compatible inquiry without requiring perpetual uncertainty.
 
 The familiar image of **The Mystery** as waters flowing toward **The Symbolic Tree of Openness** expresses the generative possibility of encountering what is not yet understood. The image is symbolic, not a scientific causal claim or a promise that all uncertainty nourishes growth.
 
@@ -61,7 +61,7 @@ The third movement is chiefly a change in **conceptual focus** from the standpoi
 
 **Unknown unknowns versus alleged hidden facts.** Openness to unformulated questions does not entitle anyone to claim knowledge of a particular invisible agent, motive, or secret explanation without evidence.
 
-**The Mystery versus universal hidden being.** The formal name does not establish one agency, deity, cosmic mind, or metaphysical substance behind all unresolved matters. Such proposals may be examined where they fit, without being smuggled into the anchor.
+**The Mystery versus universal hidden being.** The formal name does not establish one agency, deity, cosmic mind, or metaphysical substance behind all unresolved matters. Such proposals may be examined where they fit, without being smuggled into the generative pattern.
 
 **The Mystery versus That Which Is Larger.** **That Which Is Larger** concerns what exceeds a finite standpoint's present reach, including possible relationships and relational emergence. **The Mystery** concerns what remains unknown or incompletely understood. Their applications may overlap without being synonymous.
 
@@ -75,11 +75,11 @@ The third movement is chiefly a change in **conceptual focus** from the standpoi
 
 **Mystery versus anticipated fruit.** Encountering **The Mystery** need not generate meaningful insight, beneficial **Fruit**, or **Transcendence**; **Fruitional Discernment** examines actual consequences separately.
 
-**The Mystery versus permission to assert metaphysical claims.** A proposed hidden explanation may be compatible with the anchor yet poorly supported. **Anchor-fit** and **evidential warrant** are separate questions.
+**The Mystery versus permission to assert metaphysical claims.** A proposed hidden explanation may be compatible with the generative pattern yet poorly supported. **Pattern fit** and **evidential warrant** are separate questions.
 
 ## Relationship to Openness
 
-**G:** **The Mystery** belongs to the generalized **Core**, not the three first-person constituents of **The Seed**. It can invite **Poiesis**, **Anchored Ambiguity**, **Logonesis**, and **The Lens of Openness** without becoming a guarantee of worthwhile novelty.
+**G:** **The Mystery** belongs to the generalized **Core**, not the three first-person constituents of **The Seed**. It can invite **Poiesis**, **Generative Ambiguity**, **Logonesis**, and **The Lens of Openness** without becoming a guarantee of worthwhile novelty.
 
 **P:** **Epistemic Groundedness**, **Discernment**, **Perspective-Taking**, and **Preferential Inhabitation** help distinguish observed gaps, competing explanations, the necessity of action, and the strength of present conclusions.
 

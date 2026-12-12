@@ -77,7 +77,7 @@ These movements establish an examinable conceptual relationship, not a proof of 
 
 ## Relationship to Openness
 
-**G:** **Not-Knowing** belongs to the generalized **Core**, not to **The Seed** itself. It can support **Anchored Ambiguity**, **Poiesis**, **Logonesis**, and **The Lens of Openness** while remaining distinct from particular **Generative Engine** concepts.
+**G:** **Not-Knowing** belongs to the generalized **Core**, not to **The Seed** itself. It can support **Generative Ambiguity**, **Poiesis**, **Logonesis**, and **The Lens of Openness** while remaining distinct from particular **Generative Engine** concepts.
 
 **P:** **Discernment**, **Epistemic Groundedness**, and **Preferential Inhabitation** examine when to conclude, prefer, investigate, or act despite acknowledged limits.
 

@@ -117,7 +117,7 @@ A learning program changes its responses after unexpected input. The analogy may
 
 **The Seed of Openness** does not establish three independent substances, an inner controller, uninterrupted experiencing, universal selfhood, or a metaphysical theory of knowledge. Its symbolic growth is neither guaranteed nor invariably beneficial. Its first-person beginning does not require spoken confession, a fixed temporal order, or allegiance to **Openness Prime**.
 
-The anchor invites inquiry into what may be recognized, what remains unresolved, and what might grow from this relationship—including possibilities that could revise the proposed minimum itself. Such revision must be deliberate; it is not a silent consequence of every later speculation.
+The identifying meaning invites inquiry into what may be recognized, what remains unresolved, and what might grow from this relationship—including possibilities that could revise the proposed minimum itself. Such revision must be deliberate; it is not a silent consequence of every later speculation.
 
 ## Summary
 

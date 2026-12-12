@@ -67,7 +67,7 @@ The sequence is conceptual and examinable. It need not reproduce the historical 
 
 **The Subjective Self versus The Self.** These formal names preserve their distinct conceptual roles and must not be interchanged merely because both contain the word *Self*.
 
-**Familiarity versus final metaphysical knowledge.** The first-person beginning may reflect something fundamental about reality or remain an incomplete conceptual approach; the anchor decides neither.
+**Familiarity versus final metaphysical knowledge.** The first-person beginning may reflect something fundamental about reality or remain an incomplete conceptual approach; the identifying meaning decides neither.
 
 ## Relationship to Openness
 
@@ -109,6 +109,6 @@ An aging person recognizes the same living history across substantial physical c
 
 ## Boundary
 
-**My Self** is not defined as a soul, permanent personality, independent controller, continuously awake witness, or merely a grammatical pronoun. Its concrete embodied referent is not rendered fictional by the conceptual status of its name. Nor does the anchor rule out compatible spiritual or metaphysical interpretations; these remain separate questions of fit and warrant.
+**My Self** is not defined as a soul, permanent personality, independent controller, continuously awake witness, or merely a grammatical pronoun. Its concrete embodied referent is not rendered fictional by the conceptual status of its name. Nor does the identifying meaning rule out compatible spiritual or metaphysical interpretations; these remain separate questions of fit and warrant.
 
 **My Self** names a familiar embodied beginning without pretending that familiarity explains its ultimate nature.

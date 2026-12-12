@@ -24,7 +24,7 @@ What is **My Awareness**?
 
 ## The Definition Unfolded
 
-**My Awareness**, alternatively **Subjective Awareness**, identifies the recognizable first-person condition in which experiences such as sensation, perception, feeling, thought, imagination, memory, and dreaming become present. Its anchor is the **presence of experience from this standpoint**. Whether experiencing involves a distinct substance, an inner witness, neural processes, or other forms of realization remains open to contemplation and inquiry; the anchor itself does not decide among these accounts.
+**My Awareness**, alternatively **Subjective Awareness**, identifies the recognizable first-person condition in which experiences such as sensation, perception, feeling, thought, imagination, memory, and dreaming become present. Its generative pattern is the **presence of experience from this standpoint**. Whether experiencing involves a distinct substance, an inner witness, neural processes, or other forms of realization remains open to contemplation and inquiry; the generative pattern itself does not decide among these accounts.
 
 The word *My* designates the first-person beginning rather than a claim of ownership. **My Awareness** and **My Self** are distinguishable conceptual beginnings whose possible relationships—including questions of control or metaphysical possession—remain open. The familiar embodied setting grounds this beginning while leaving the location, limits, and possible realizations of experiencing available for further inquiry.
 
@@ -46,7 +46,7 @@ The following first-person passage invites readers to examine a possible experie
 
 **3. Naming the first-person beginning.** I call this recognizable condition **My Awareness**. The name makes an experiential beginning available for inquiry; naming it is distinct from creating the experience or discovering its ultimate nature. I can distinguish it conceptually from **My Self**, the familiar embodied life recognized as my own, and from **My Self-Confession of Not-Knowing**, an acknowledgment of what remains incompletely understood.
 
-These movements make the first-person anchor inspectable; they are not compulsory chronological stages or a theory of experiencing.
+These movements make the first-person generative pattern inspectable; they are not compulsory chronological stages or a theory of experiencing.
 
 ## Essential Distinctions
 
@@ -70,9 +70,9 @@ These movements make the first-person anchor inspectable; they are not compulsor
 
 **First-person beginning versus another's first-person life.** Another person's behavior and testimony may strongly warrant attribution of their own **Subjective Awareness**, but this does not provide direct access to that person's experiencing. The separate definition **Awareness** generalizes **My Awareness** for possible application beyond the first-person standpoint. 
 
-**My Awareness versus The Mind.** **The Mind** gathers experienced activities, recognized capacities, and inferred processes. **My Awareness** concerns the presence of experiencing. They may be related, but the two anchors are not synonyms.
+**My Awareness versus The Mind.** **The Mind** gathers experienced activities, recognized capacities, and inferred processes. **My Awareness** concerns the presence of experiencing. They may be related, but the two generative patterns are not synonyms.
 
-**My Awareness versus disciplinary consciousness.** The Openness anchor must not be silently replaced with a scientific, philosophical, medical, or functional definition of consciousness, even where those disciplines examine closely related phenomena.
+**My Awareness versus disciplinary consciousness.** The Openness generative pattern must not be silently replaced with a scientific, philosophical, medical, or functional definition of consciousness, even where those disciplines examine closely related phenomena.
 
 ## Relationship to Openness
 
@@ -125,7 +125,7 @@ I observe a painter friend's gestures and listen to them describe their techniqu
 
 **My Awareness** begins with the recognizable presence of experience from this familiar embodied standpoint. Its possible nature and relationships may be explored through physical, philosophical, and spiritual accounts—including a soul, an enduring observer, an independent controller, or a universal mind—while neural signatures and behavioral indicators may offer correlates or evidence for investigation. The **Foundational Definition** neither requires nor decides these possibilities; their compatibility and evidential support remain matters for **Epistemic Hospitality** and **Discernment**.
 
-**My Awareness** is a first-person **Anchored Ambiguity** which embraces any kind of speculation about its ultimate nature which is compatible with its anchor. Scientific, philosophical, psychological, neurological, and medical definitions of consciousness have their own specific distinctions and boundaries. Findings and concepts from these disciplines may illuminate experiencing in general, but their definitions are not directly interchangeable or necessarily compatible at all with Openness's own anchored ambiguity. This critical distinction is especially important when comparing **My Awareness** with accounts of neurological, psychological or medical correlates of consciousness, "the problem of other minds", spiritual or religious ideas of "soul", or possible machine experiencing.
+**My Awareness** employs **Generative Ambiguity** from a first-person beginning, inviting speculations about its ultimate nature that match its generative pattern. Scientific, philosophical, psychological, neurological, and medical definitions of consciousness have their own specific distinctions and boundaries. Findings and concepts from these disciplines may illuminate experiencing in general, but their definitions are not directly interchangeable or necessarily compatible at all with Openness's own generative pattern. This critical distinction is especially important when comparing **My Awareness** with accounts of neurological, psychological or medical correlates of consciousness, "the problem of other minds", spiritual or religious ideas of "soul", or possible machine experiencing.
 
 ## Summary
 

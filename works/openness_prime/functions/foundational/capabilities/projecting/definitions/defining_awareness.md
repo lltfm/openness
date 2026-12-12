@@ -31,7 +31,7 @@ The generalization is a **Fiat Anchor**: an intentionally identifiable unity of 
 
 The concept's origin may be reconstrued through first-person recognition even if the language of *awareness* was learned long beforehand through inherited **Artifice**. **Experiential Derivation** is a conceptual reconstruction, not a claim that Openness historically discovered the word or that all people first learned it through direct analysis.
 
-This anchor deliberately leaves open its ultimate physical, philosophical, and spiritual realization. That openness does not warrant equal confidence in every explanation. **Discernment** can support strong conclusions, reject particular attributions, or reveal a need for explicit conceptual revision.
+This generative pattern deliberately leaves open its ultimate physical, philosophical, and spiritual realization. That openness does not warrant equal confidence in every explanation. **Discernment** can support strong conclusions, reject particular attributions, or reveal a need for explicit conceptual revision.
 
 ## Experiential Derivation: My Awareness → Awareness
 
@@ -71,11 +71,11 @@ The movements distinguish experience, conceptual organization, generalization, a
 
 **Embodied experiential beginning versus universal metaphysics.** Starting in familiar embodied life neither proves that every **Awareness** must be embodied in the same way nor that disembodied experiencing is possible.
 
-**Awareness versus everyday alertness.** Ordinary *situational awareness*, factual knowledge, and signal detection are not automatic equivalents of the Openness anchor.
+**Awareness versus everyday alertness.** Ordinary *situational awareness*, factual knowledge, and signal detection are not automatic equivalents of the Openness generative pattern.
 
-**Awareness versus disciplinary consciousness.** **Awareness** is not a synonym for a particular definition of consciousness in philosophy, psychology, cognitive science, medicine, neuroscience, or other disciplines; their concepts and findings may inform inquiry without replacing this anchor.
+**Awareness versus disciplinary consciousness.** **Awareness** is not a synonym for a particular definition of consciousness in philosophy, psychology, cognitive science, medicine, neuroscience, or other disciplines; their concepts and findings may inform inquiry without replacing this generative pattern.
 
-**Anchor-fit versus evidential support.** A speculation may preserve the minimal meaning of **Awareness** while lacking adequate evidence for a claimed realization or specific attribution.
+**Pattern fit versus evidential support.** A speculation may preserve the minimal meaning of **Awareness** while lacking adequate evidence for a claimed realization or specific attribution.
 
 ## Relationship to Openness
 
@@ -89,7 +89,7 @@ The movements distinguish experience, conceptual organization, generalization, a
 
 ## Naming and Usage
 
-**Awareness** is the canonical generalized G concept. **My Awareness** (**Subjective Awareness**) is its distinguishable first-person experiential beginning within **The Seed**. Natural expressions such as *experiencing* can often be used without formal terminology but are not asserted to be exact synonyms in every context. The word *consciousness* must not silently import a specialized definition or evidence criterion into the Openness anchor.
+**Awareness** is the canonical generalized G concept. **My Awareness** (**Subjective Awareness**) is its distinguishable first-person experiential beginning within **The Seed**. Natural expressions such as *experiencing* can often be used without formal terminology but are not asserted to be exact synonyms in every context. The word *consciousness* must not silently import a specialized definition or evidence criterion into the Openness generative pattern.
 
 ## Examples
 
@@ -115,7 +115,7 @@ A story portrays a character's experienced grief. **Awareness** applies imaginal
 
 ## Boundary
 
-**Awareness** is not redefined as neural activity, behavioral responsiveness, information processing, alertness, an immortal witness, or cosmic consciousness simply because such interpretations have been proposed. Some may become candidates for inquiry; none is established by the anchor's wording alone.
+**Awareness** is not redefined as neural activity, behavioral responsiveness, information processing, alertness, an immortal witness, or cosmic consciousness simply because such interpretations have been proposed. Some may become candidates for inquiry; none is established by the generative pattern's wording alone.
 
 **Awareness, as defined in Openness, is not synonymous with consciousness as defined or investigated within academic philosophy, cognitive science, psychology, neuroscience, neurology, medicine, or other specialized disciplines.** Specialized criteria, correlates, and findings may contribute to **Discernment** about related phenomena. They do not silently rewrite this first-person-derived concept, determine every possible instance, or disqualify all speculative interpretations in advance. Likewise, the fact that a projection is imaginal does not imply that a real person's experiences are imaginary.
 
