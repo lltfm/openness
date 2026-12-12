@@ -17,7 +17,7 @@ Its possible generative power lies not merely in requesting an answer, but in ma
 
 A **Resonant Question** offers an identifiable subject and a genuine opportunity for inquiry. The answer may be familiar, initially obvious, favored, contested, or presently inaccessible. A question need not lack an answer to be resonant; answering it may reveal further distinctions, tension, or consequences.
 
-A question may work as **Anchored Ambiguity** if it deliberately preserves multiple compatible possibilities beyond a clear starting point. But not every **Resonant Question** must be ambiguously worded or be a separately established **Anchored Ambiguity**. Precision can itself invite unforeseen inquiry.
+A question may employ **Generative Ambiguity** if it deliberately invites multiple possible answers matching its generative pattern. But not every **Resonant Question** must be ambiguously worded or deliberately invite multiplicity. Precision can itself invite unforeseen inquiry.
 
 A useful metaphor is a gong sounding within the participant's possible understandings: the form of the question is offered, but the associations, interpretations, and resulting inquiries may differ from those its creator expected. This is a metaphor for participation, not a claim that any particular inner response or transformation must occur.
 

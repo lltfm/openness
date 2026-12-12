@@ -47,7 +47,7 @@ These are questions for examination, **not a compulsory five-step Method**. An a
 
 **Experiential Re-Imagining** makes a larger movement inspectable: noticing a received or represented meaning, stepping back to an encounter, reconsidering conceptual formation, and exploring generalizations and applications. **Experiential Derivation** examines the substantive experiential relationship within that movement, where such a relationship can be articulated.
 
-**Fiat Anchor** identifies a named conceptual unity with chosen identifying boundaries or membership where that concept applies. **Experiential Derivation** makes a proposed relationship between experience and that unity examinable. An anchor can be presented briefly even when a fuller derivation remains to be developed.
+**Fiat Anchor** identifies a named conceptual unity with chosen identifying boundaries or membership where that concept applies. **Experiential Derivation** makes a proposed relationship between experience and that unity examinable. A chosen identifying meaning can be presented briefly even when a fuller derivation remains to be developed.
 
 **Experiential Generalization** develops a concept beyond the original first-person or situated instance. It may form one part of a derivation, but not all derivation involves generalization.
 
@@ -89,7 +89,7 @@ A person says that a concept of selfhood is “experientially derived” because
 - **Derivation versus Experiential Re-Imagining:** Re-Imagining can examine inherited representations, conceptual formation, possible derivations, and applications; derivation specifically traces substantive experiential grounding.
 - **Derivation versus compulsory universality:** Openness need not claim that every possible concept is derivable from the Seed, or from one kind of experience.
 
-Derivations may be contested, incomplete, revised, or compared with alternatives. A proposed derivation can also reveal that a concept's identity contains more stipulative or speculative content than its original experiential anchor can support.
+Derivations may be contested, incomplete, revised, or compared with alternatives. A proposed derivation can also reveal that a concept's identity contains more stipulative or speculative content than its original experiential beginning can support.
 
 ## Questions for Further Inquiry
 

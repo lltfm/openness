@@ -79,7 +79,7 @@ I have compressed **the expression**, not proved that the source of warmth has b
 
 **Compression versus summary.** A summary selects principal content from a larger work. Semantic Compression may also restructure the relationships, imagery, or invitations through which that content is understood. A summary can be compressed; not every compression is a summary.
 
-**Compression versus vagueness.** Suggestive language can preserve meaningful openness, but obscurity is not evidence of depth. **Anchored Ambiguity** holds further possibilities around a recognizable beginning; it does not authorize a phrase to mean anything whatsoever.
+**Compression versus vagueness.** Suggestive language can preserve meaningful openness, but obscurity is not evidence of depth. **Generative Ambiguity** invites further possibilities matching a recognizable generative pattern; it does not authorize a phrase to mean anything whatsoever.
 
 **Compression versus unsupported implication.** An analogy may make a relationship easy to imagine without establishing all properties of the things compared. An economical metaphor still has limits.
 

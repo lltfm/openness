@@ -112,7 +112,7 @@ These movements may occur in another order, recur, or remain incomplete. Their r
 
 ## Relationship to Openness
 
-**G — Generative Openness.** **Perspective-Taking** belongs primarily to G because engaging new or unfamiliar standpoints increases the forms, questions, hypotheses, and possible stories available for inquiry. **Fiat Form**, **Artifice**, **Saltem Hoc**, **Anchored Ambiguity**, and **Recursive Becoming** may support this generative movement. Multiplying perspectives is not itself evidence that every perspective is worthwhile or true.
+**G — Generative Openness.** **Perspective-Taking** belongs primarily to G because engaging new or unfamiliar standpoints increases the forms, questions, hypotheses, and possible stories available for inquiry. **Fiat Form**, **Artifice**, **Saltem Hoc**, **Generative Ambiguity**, and **Recursive Becoming** may support this generative movement. Multiplying perspectives is not itself evidence that every perspective is worthwhile or true.
 
 **P — Philosophical Openness.** **Discernment**, **Epistemic Groundedness**, and **Epistemic Hospitality** examine what a perspective claims, how it is supported, and whether its adoption obscures alternatives. P seeks to reduce unnecessary preferences without claiming that life or inquiry can proceed without any standpoint; **Preferential Inhabitation** names a revisable way to proceed when judgment or action cannot be suspended indefinitely.
 

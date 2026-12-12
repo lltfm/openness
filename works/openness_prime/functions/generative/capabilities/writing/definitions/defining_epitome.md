@@ -45,9 +45,9 @@ An **Epitome** may be paired with illustration, painting, photography, calligrap
 
 **Epitome versus summary.** A summary condenses an account. An **Epitome** additionally seeks an independently meaningful expressive form that may invite imaginative or conceptual participation. A plain summary can nevertheless become an **Epitome** when it has these properties.
 
-**Epitome versus Saltem Hoc.** **Saltem Hoc** is a reified **Generative Method** for anchored exploration of possibilities. An **Epitome** is an expressive form. One may be created through the other, but neither requires the other.
+**Epitome versus Saltem Hoc.** **Saltem Hoc** is a reified **Generative Method** for exploration of possibilities from a responsible beginning. An **Epitome** is an expressive form. One may be created through the other, but neither requires the other.
 
-**Epitome versus Anchored Ambiguity.** **Anchored Ambiguity** establishes a minimally recognizable meaning while preserving qualifying further possibilities. An **Epitome** can embody that approach without having to announce “At least this” or maintain interpretive ambiguity in every line.
+**Epitome versus Generative Ambiguity.** **Generative Ambiguity** deliberately invites possibilities matching a recognizable generative pattern. An **Epitome** can employ that resource without having to announce “At least this” or maintain interpretive ambiguity in every line.
 
 **Epitome versus Resonant Question.** A **Resonant Question** invites further inquiry through questioning. An **Epitome** may contain a question, consist of one, or contain none.
 

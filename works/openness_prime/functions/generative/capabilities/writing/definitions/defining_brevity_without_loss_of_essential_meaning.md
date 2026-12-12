@@ -127,7 +127,7 @@ An editor can keep the core explanation, preserve a short boundary reminder wher
 
 ### Example — Three Speculations and an Invitation
 
-An **Anchored Ambiguity** definition contains a long opening inventory of possible applications. The writer chooses three divergent examples—natural, inward or speculative, and relational—and ends:
+A definition employing **Generative Ambiguity** contains a long opening inventory of possible applications. The writer chooses three divergent examples—natural, inward or speculative, and relational—and ends:
 
 *But also perhaps more?*
 

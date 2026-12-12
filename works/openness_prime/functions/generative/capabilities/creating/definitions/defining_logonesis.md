@@ -27,7 +27,7 @@ Yet language does not create every reality it names. A concept is an intelligibl
 
 A **Fiat Anchor** is a named immaterial conceptual unity with chosen identifying boundaries or membership that are not uniquely supplied by a separately distinguishable material whole. Some linguistic formations establish such a unity; others merely describe an actual particular, improve a sentence, or articulate a relationship without establishing a separate **Fiat Anchor**. Reifying a concept should be an explicit decision, not the automatic result of capitalization or an evocative name.
 
-**Anchored Ambiguity** may allow a minimal concept to support further compatible possibilities. **Precise Ambiguity** may help articulate which meanings have been established and which remain unsettled. These are distinct resources, not necessary stages every **Logonesis** must pass through.
+**Generative Ambiguity**, a type of **Precise Ambiguity**, may allow a minimal concept to support further compatible possibilities. Precise Ambiguity helps articulate which meanings have been established and which remain unsettled, including the aspiration to minimize unchosen ambiguity. These are related resources, not necessary stages every **Logonesis** must pass through.
 
 ### Concepts in circulation
 
@@ -41,9 +41,9 @@ Through inherited **Artifice**, a person may acquire a concept before recognizin
 - **Fiat Form versus Logonesis.** **Fiat Form** is the deliberate act of forming or reforming; **Logonesis** emphasizes linguistic conceptual development and its consequences.
 - **Fiat Anchor versus concept use.** Not every named thing or new phrase is a separately established **Fiat Anchor**; a particular tree remains a particular tree even if named or represented.
 - **Originality versus generativity.** Reworking an inherited concept may be more fruitful than creating unfamiliar terminology.
-- **Precision versus premature closure.** A definition should clarify what its anchor establishes without declaring every compatible further interpretation impossible.
+- **Precision versus premature closure.** A definition should clarify what its identifying meaning establishes without declaring every compatible further interpretation impossible.
 - **Communicability versus agreement.** A concept may be recognizable enough for discussion even when its applications or truth claims remain contested.
-- **Local refinement versus silent redefinition.** Revisions to an established anchor should be explicit, particularly when others depend on its maintained meaning.
+- **Local refinement versus silent redefinition.** Revisions to an established identifying meaning should be explicit, particularly when others depend on its maintained meaning.
 - **Fruit versus truth.** Communicative or spiritual usefulness may be real fruit without proving that a concept's proposed referent exists.
 
 ## Function in the Generative Engine
@@ -56,7 +56,7 @@ The Engine is a collection of interacting concepts, not a compulsory algorithm. 
 
 **G — Generative Openness** develops conceptual possibilities; **P — Philosophical Openness** examines meaning, justification, and the discipline of explicit definitions; **S — Spiritual Openness** may use language and symbolism to make subtle experiences and chosen orientations communicable; **T — Transcendent Openness** may encounter unfamiliar possibilities for which existing language is inadequate.
 
-**Open Stewardship** preserves the distinction between creating a new concept, proposing a revision, and actually changing a concept within a maintained version such as Openness Prime. A local reinterpretation need not silently alter the shared anchor.
+**Open Stewardship** preserves the distinction between creating a new concept, proposing a revision, and actually changing a concept within a maintained version such as Openness Prime. A local reinterpretation need not silently alter the shared identifying meaning.
 
 ## Examples
 

@@ -37,11 +37,11 @@ A proposed dimension is not automatically a discovered feature of reality. **Pre
 - **Dimensionalization versus The Lens of Openness.** **The Lens of Openness** deliberately examines through perspectives; **Dimensionalization** develops distinguishable aspects and relations. Neither replaces the other.
 - **Dimensionalization versus Analogical Projection.** **Analogical Projection** extends recognizable forms into another context; **Dimensionalization** may explore dimensions within a context or across several contexts without requiring an analogy.
 - **Generativity versus correctness.** A novel distinction may have **Fruit** without being true or wise. More complexity is not by itself better inquiry.
-- **Revision versus arbitrary reinterpretation.** A developed dimension may motivate revision of an established **Fiat Anchor** or **Anchored Ambiguity**, but not silently change its meaning.
+- **Revision versus arbitrary reinterpretation.** A developed dimension may motivate revision of an established conceptual unity or generative pattern, but not silently change its meaning.
 
 ## Function in the Generative Engine
 
-**Dimensionalization** belongs to **The Resonating Chamber** of **The Generative Engine**. It works with **Anchored Ambiguity**, **The Lens of Openness**, **Analogical Projection**, and **Logonesis** to develop recognizable distinctions; **Transformative Inquiry** may then reconsider an inquiry's assumptions or organization.
+**Dimensionalization** belongs to **The Resonating Chamber** of **The Generative Engine**. It works with **Generative Ambiguity**, **The Lens of Openness**, **Analogical Projection**, and **Logonesis** to develop recognizable distinctions; **Transformative Inquiry** may then reconsider an inquiry's assumptions or organization.
 
 As an **Engine concept**, it does not automatically constitute a separately reified **Generative Method** with fixed steps. The **Constitution**, especially **Self-Honesty** and **Epistemic Humility**, governs the distinction between imaginative proposals and justified conclusions. **The Orientation** directs attention toward the fruit and future consequences of the resulting distinctions.
 

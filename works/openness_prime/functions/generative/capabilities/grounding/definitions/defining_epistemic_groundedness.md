@@ -35,7 +35,7 @@ The intersubjective dimension is inherently **situated and potentially plural**.
 
 **Anchor Stewardship** identifies who maintains a particular version of a definition, while **Intersubjective Context** identifies the shared settings in which a meaning is recognized or operative. **Scope of Authority** clarifies what a person or institution can legitimately determine. These are distinguishable from epistemic evidence. An institution may be empowered to set a curriculum, award a credential, or revise its classifications; this does not give it the power to make an inaccurate historical or empirical claim true.
 
-**Openness** practices **Open Stewardship**. **Openness Prime** offers one traceable formulation, not ultimate authority over its readers, independent forks, or future systems of thought. A **Foundational Definition** governs what qualifies as an interpretation **within the identified version of the concept** until that anchor is expressly revised. Individuals may adopt, reject, copy, or fork it, but a private reinterpretation does not silently change the original or another community's agreed meaning.
+**Openness** practices **Open Stewardship**. **Openness Prime** offers one traceable formulation, not ultimate authority over its readers, independent forks, or future systems of thought. A **Foundational Definition** governs what qualifies as an interpretation **within the identified version of the concept** until that identifying meaning is expressly revised. Individuals may adopt, reject, copy, or fork it, but a private reinterpretation does not silently change the original or another community's agreed meaning.
 
 **Epistemic Groundedness** supports **Epistemic Remembering**: making previously unnoticed experiential, historical, interpretive, and intersubjective relationships available for inquiry. Such remembering may involve reconstructing a plausible path toward a concept, researching its actual history, or reencountering a relevant reality. These are different activities. A plausible experiential reconstruction is not proof of what historically happened; a direct reencounter does not automatically settle every explanation; and a changed social convention is not necessarily a corrected empirical discovery.
 
@@ -104,13 +104,13 @@ The modes describe **access and grounds**, not an exhaustive inventory of kinds 
 
 **Experiential reconstruction versus historical origin.** An **Experiential Derivation** may show an inspectable path from experience to concept without establishing when, where, or by whom that concept was historically invented. Historical claims require their own evidence.
 
-**Ordinary anchored speculation versus anchor revision.** A speculation qualifies under an existing **Anchored Ambiguity** only if it fits its **Foundational Definition**. An important possibility that fails to fit may motivate a separate, exceptional review of the anchor; it is not silently included by reinterpretation.
+**Speculation matching a generative pattern versus Conceptual Revision.** A speculation offered through **Generative Ambiguity** qualifies as an elaboration of a maintained concept only if it fits its **Foundational Definition**. An important possibility that fails to fit may motivate a separate, exceptional review of the maintained meaning; it is not silently included by reinterpretation.
 
 **Reencounter versus automatic correction.** Returning to experience, observing a referent, or examining social practice can expose a deficient representation. It may also support the existing one, leave the matter unresolved, or reveal that the referent's intersubjective constitution has changed.
 
 ## Relationship to Openness
 
-**G — Generative Openness.** **Epistemic Groundedness** belongs provisionally to **G Core**, outside **The Generative Engine**. It complements **Experiential Derivation**, **Experiential Generalization**, **Fiat Form**, **Fiat Anchor**, **Anchored Ambiguity**, **Analogical Projection**, and **Analogical Discernment**. It helps make the normally implicit relationship between **River-Truth** and **Artifice** available for examination, rather than generating a separate compounded **Fiat Anchor** type for each grounding mode.
+**G — Generative Openness.** **Epistemic Groundedness** belongs provisionally to **G Core**, outside **The Generative Engine**. It complements **Experiential Derivation**, **Experiential Generalization**, **Fiat Form**, **Fiat Anchor**, **Generative Ambiguity**, **Analogical Projection**, and **Analogical Discernment**. It helps make the normally implicit relationship between **River-Truth** and **Artifice** available for examination, rather than generating a separate compounded **Fiat Anchor** type for each grounding mode.
 
 **P — Philosophical Openness.** **Epistemic Groundedness** supports the inquiry of **The Philomath** into knowing, testimony, evidence, **The Intersubjective**, **Artifice**, **Preferred Stories**, and **Interpretive Sovereignty**. It distinguishes what is experienced, what is inherited, what is justified, and whose meaning is being used. **Epistemic Hospitality** welcomes qualifying possibilities without granting them equal confidence; **Self-Honesty** examines whether claims have been represented faithfully.
 
@@ -153,7 +153,7 @@ A recollection arrives unexpectedly. I experience remembering and the relief tha
 | **Possible Referent** | Mental activities, capacities, and organization whose ultimate nature remains unsettled |
 | **Intersubjective Context** | Inherited meanings of *mind* may differ across traditions |
 | **Anchor Stewardship** | Situated in whichever version is being used; **Openness Prime** offers one maintainable, adoptable, and forkable definition |
-| **Scope of Authority** | The selected anchor governs that version's meaning, not the nature of minds or other versions |
+| **Scope of Authority** | The selected definition governs that version's meaning, not the nature of minds or other versions |
 | **Principal Reencounter** | Renewed attention to lived mental activity and relevant evidence about inferred processes |
 
 ### Example — Platypus (encounter, inheritance, and classification)
@@ -204,7 +204,7 @@ I learn programming and encounter algorithms, courses, research papers, and peop
 
 A reader adopts **Openness Prime** and later changes its definition of **The Mind**. They publish the revised definition as a clearly identified personal fork. Another reader keeps Prime's wording; a community develops a third version.
 
-Each may steward a recognizable anchor within its own version. None is required to accept the others' revisions. None can legitimately claim, by mere assertion, that a private revision altered another maintained text or that a community adopted a definition when it did not.
+Each may steward a recognizable identifying meaning within its own version. None is required to accept the others' revisions. None can legitimately claim, by mere assertion, that a private revision altered another maintained text or that a community adopted a definition when it did not.
 
 | Metadata | Grounding profile |
 |---|---|
@@ -252,9 +252,9 @@ A group alters an established definition in an archival document, omits the revi
 
 Its grounding modes describe how meanings or claims become available and supported; they do not alone determine truth. **River-Truth** is the reality of direct encounter, not a guarantee that the immediate explanation of that encounter is correct. **Artifice** is necessarily selective, but may convey knowledge accurately. **Intersubjective recognition** is real in its effects and sometimes constitutive of social facts, but neither universally shared nor automatically authoritative over empirical reality.
 
-No profile establishes universal ownership of a concept. A maintained version's anchor remains binding for interpretations *of that version*; people may choose other versions or create their own. No one can legitimately claim that their private alteration already changed an independently maintained version or a community's recognized convention without the relevant process or practice actually supporting that claim.
+No profile establishes universal ownership of a concept. A maintained version's identifying meaning remains binding for interpretations *of that version*; people may choose other versions or create their own. No one can legitimately claim that their private alteration already changed an independently maintained version or a community's recognized convention without the relevant process or practice actually supporting that claim.
 
-Experiential reconstruction must not be presented as verified history. Incompatible speculation must not be silently admitted as a valid interpretation of an unchanged **Foundational Definition**. When reencounter exposes a genuine weakness in an anchor, the possible revision is explicit and exceptional, not an unnoticed expansion of what the anchor already means.
+Experiential reconstruction must not be presented as verified history. Incompatible speculation must not be silently admitted as a valid interpretation of an unchanged **Foundational Definition**. When reencounter exposes a genuine weakness in an identifying meaning, the possible revision is explicit and exceptional, not an unnoticed expansion of the established meaning.
 
 ## Summary
 

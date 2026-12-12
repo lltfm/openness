@@ -14,7 +14,7 @@ Openness has three interacting functions: **G** develops generative resources; *
 
 **Transformative Experience** is a possible fruit of encountering or participating in such work: a change in understanding, perspective, questions, relationships, or capacities for further inquiry and creation.
 
-Transformative Art and Transformative Experience remain **provisional anchors**, not yet fully reified definitions. One possible relationship is:
+Transformative Art and Transformative Experience remain **provisional meanings**, not yet fully reified definitions. One possible relationship is:
 
 **Methods → Transformative Art → Possible Transformative Experience → Further Possibilities**
 
@@ -34,7 +34,7 @@ A requester may **specify** important aspects, **delegate** choices to the creat
 
 **Specify what serves creation. Leave open what need not be decided. Examine what becomes relevant. Revise what further inquiry reveals.**
 
-## Fiat Forms, Conceptual Anchors, and Open Possibility
+## Fiat Forms, Conceptual Unities, and Open Possibility
 
 **Fiat Form** concerns the creative bringing of something into recognizable form through Poiesis. It expresses the generative act of giving form: **Let there be form.**
 
@@ -42,21 +42,21 @@ A requester may **specify** important aspects, **delegate** choices to the creat
 
 A Fiat Anchor may organize genuine encounters or give conceptual identity to something wholly imagined. Its chosen establishment does not determine whether its referent exists independently or whether the name already captures something ultimately real.
 
-**Anchored Ambiguity** establishes a minimally defensible meaning, observation, distinction, or explicitly hypothetical premise while preserving possibilities not settled by that beginning. The anchor is clear enough for inquiry; the ambiguity does not make every interpretation equally credible. An anchor may be refined, rejected, or confirmed. Greater understanding need not replace it.
+[**Precise Ambiguity**](capabilities/imagining/definitions/defining_precise_ambiguity.md) distinguishes what is established from what remains unsettled. Its two types are [**Minimized Ambiguity**](capabilities/imagining/definitions/defining_precise_ambiguity.md#minimized-ambiguity), unchosen ambiguity we aspire to reduce without claiming its elimination, and [**Generative Ambiguity**](capabilities/imagining/definitions/defining_precise_ambiguity.md#generative-ambiguity), deliberately chosen ambiguity inviting possibilities that match a recognizable generative pattern. A pattern may also invite contemplation of new patterns through its deliberately open formation.
 
-**Fiat Anchored Ambiguity** combines a chosen conceptual identity with a recognizable minimal beginning and deliberate openness beyond it. The Mystery, Awareness, and My Self (The Subjective Self) exemplify this relationship.
+**Fiat Anchor** is a particular application of a recursive generative pattern to the chosen delineation of a conceptual unity. A chosen conceptual identity may also employ Generative Ambiguity through Saltem Hoc without employing Fiat Anchor. The Mystery, Awareness, and My Self (The Subjective Self) remain available for inquiry through these resources.
 
 In each case, the name may be useful, partially correct, mistaken, or already an accurate expression of ultimate reality. Fiat naming establishes what is meant; it does not determine whether the name merely organizes experience or correctly identifies what is ultimately real. Neither outcome is presumed.
 
 This distinction matters for the invitation **“At least this … But perhaps more?”** The *perhaps* allows additional explanations and interpretations; it does not require that the initial name be superseded. Inquiry remains answerable to evidence, reasoning, and Self-Honesty. Possibility alone is not proof, but a concept's chosen origin is not evidence that its referent is unreal.
 
-Fiat Form, Fiat Anchor, Anchored Ambiguity, and Fiat Anchored Ambiguity are interacting resources within The Generative Engine. Their names need not be consciously invoked for their operations to inform creation. Their inclusion as Engine concepts does not separately reify them as Generative Methods.
+Fiat Form, Fiat Anchor, and Precise Ambiguity are interacting resources within The Generative Engine. Their names need not be consciously invoked for their operations to inform creation. Generative Ambiguity and Minimized Ambiguity are types of Precise Ambiguity, not additional Engine concepts or separately reified Generative Methods.
 
 ## Experiential Roots and Conceptual Relationships
 
 **The Experiential Root** is the proposed foundational relationship among **The Mystery**, **Awareness**, and **My Self (The Subjective Self)**: what remains unknown, the presence of experiencing, and this familiar embodied life. These beginnings are distinguishable without establishing separate entities, a completed metaphysics, or a final explanation of their relationships.
 
-Openness **aspires to discover meaningful derivations or relationships connecting every concept to The Experiential Root**. This is a preferentially inhabited possibility, not a demonstrated universal rule. Some concepts, particularly those describing conceptual operations themselves—such as Fiat Form, Fiat Anchor, and Anchored Ambiguity—currently lack an obvious or fully justified experiential derivation. We investigate such cases rather than inventing a genealogy to satisfy the aspiration. We also remain open to the possibility that some concepts cannot meaningfully be derived from, or traced to, The Experiential Root. Merely noting that a concept was conceived within Awareness is not by itself a substantive trace.
+Openness **aspires to discover meaningful derivations or relationships connecting every concept to The Experiential Root**. This is a preferentially inhabited possibility, not a demonstrated universal rule. Some concepts, particularly those describing conceptual operations themselves—such as Fiat Form, Fiat Anchor, and Generative Ambiguity—currently lack an obvious or fully justified experiential derivation. We investigate such cases rather than inventing a genealogy to satisfy the aspiration. We also remain open to the possibility that some concepts cannot meaningfully be derived from, or traced to, The Experiential Root. Merely noting that a concept was conceived within Awareness is not by itself a substantive trace.
 
 **Experiential Fiat Anchor**, preferably shortened to **Experiential Anchor**, names a Fiat Anchor whose identifying meaning is traceable to a recognizable first-person experiential beginning, directly or through an articulated conceptual relationship. Use the full name where it matters to emphasize that the anchor is a Fiat Form; the shortening preserves that relationship without needing to repeat it in ordinary discussion.
 
@@ -72,7 +72,7 @@ The Tree of Openness offers a complementary analogy. G's roots, P's trunk, and S
 
 ## Ish-ness and Conceptual Fit
 
-**Ish-ness** is a Higher-Order Concept expressed as a Fiat Anchored Ambiguity:
+**Ish-ness** is a Higher-Order Concept established through Fiat Anchor and employing Generative Ambiguity:
 
 **Ish-ness — At least this: the possibility of recognizing how, and how well, something fits a conceptual form, including clear correspondences, partial similarities, and uncertain boundaries. But perhaps more?**
 
@@ -123,9 +123,9 @@ It may engage reason, perception, intuition, feeling, and imagination recursivel
 
 ### Saltem Hoc — Reified Method
 
-**Saltem Hoc** begins from a minimally defensible meaning, observation, distinction, carefully stipulated premise, or **explicitly hypothetical starting point**, and explores further possible meanings without presenting speculation as established fact. Its characteristic *“At least this … But perhaps this …”* movement is flexible, **not a literary template to impose on every definition or artwork**. Further inquiry may revise an initial anchor, but need not: a first recognition might already be correct.
+**Saltem Hoc** begins from a minimally defensible meaning, observation, distinction, carefully stipulated premise, or **explicitly hypothetical starting point**, and explores further possible meanings without presenting speculation as established fact. Its characteristic *“At least this … But perhaps this …”* movement is flexible, **not a literary template to impose on every definition or artwork**. Further inquiry may revise an initial generative pattern, but need not: a first recognition might already be correct.
 
-A genuine underlying question can help guide the exploration even when that question does not appear in the finished text. Anchored Ambiguity is useful where a subject naturally supports a clear initial meaning and further possibilities; it is not compulsory for every concept.
+A genuine underlying question can help guide the exploration even when that question does not appear in the finished text. Generative Ambiguity is useful where a subject naturally supports a recognizable generative pattern and further matching possibilities; it is not compulsory for every concept.
 
 For example, *“If Cain and Abel are imagined as contrasting forms of selfhood …”* declares an interpretive premise rather than asserting the Biblical text's original meaning or establishing additional experiencing beings. Capitalized **Self**, as Philosophical Openness terminology, abbreviates **The Imaginal Self**, not The Subjective Self.
 
@@ -184,7 +184,7 @@ The Engine is a metaphor for available generative resources, **not** Generative 
 Its three subdivisions are:
 
 - **The Resonating Chamber** — resources for generating, giving form to, distinguishing, and articulating possibilities.
-- **The Constitution** — first-person philosophical anchors and epistemic and ethical commitments.
+- **The Constitution** — first-person philosophical beginnings and epistemic and ethical commitments.
 - **The Orientation** — creation, communication, consequences, and further generativity.
 
 The Engine's concepts are not all separately reified Methods.
@@ -197,7 +197,7 @@ The **Inventory of Generative Openness** at the end of this README groups Engine
 
 **The Resonating Chamber** offers interacting resources for generating and refining meaning.
 
-Fiat Form brings something into recognizable form. Fiat Anchor establishes a conceptual identity through chosen identifying meaning. Anchored Ambiguity establishes a clear-enough beginning while preserving further possibilities. Fiat Anchored Ambiguity brings these resources together when a chosen conceptual identity is given a minimally recognizable beginning while its further significance remains open.
+Fiat Form brings something into recognizable form. Fiat Anchor establishes a conceptual unity and invites contemplation of its delineation through a recursive generative pattern. Precise Ambiguity distinguishes the aspiration to minimize unchosen ambiguity from the deliberate invitation to further possibilities through Generative Ambiguity.
 
 Other resources support the development, examination, and articulation of possible meanings. Ish-ness offers a complementary lens for examining conceptual fit without becoming an additional Engine subdivision or a separately reified Method.
 
@@ -209,7 +209,7 @@ These concepts need not be used in sequence or all at once, nor are they all sep
 - **Awareness** — the presence of experiencing.
 - **My Self (The Subjective Self)** — this familiar embodied life encountered within Awareness.
 
-These are Fiat Anchored Ambiguities. Their recognition does not establish whether they correspond to separate realities, aspects of one reality, or relationships not yet understood. Neither does it settle whether their names already capture something about ultimate reality correctly.
+These chosen conceptual meanings invite further compatible possibilities through Generative Ambiguity. Their recognition does not establish whether they correspond to separate realities, aspects of one reality, or relationships not yet understood. Neither does it settle whether their names already capture something about ultimate reality correctly.
 
 Within this familiar embodied life, **My Self-Confession of Not-Knowing**, formally **The Self-Confession of Not-Knowing**, may be expressed:
 
@@ -275,9 +275,9 @@ Readers can become creators. Their independence matters: the creator does not ow
 
 - **Identifying a pattern is not the same as reifying a Method.** A Form such as Epitome may be reified without inventing a compulsory Method for producing it.
 
-- **Saltem Hoc and Anchored Ambiguity are selective resources**, not default prose templates for every Openness definition, overview, or work.
+- **Saltem Hoc and Generative Ambiguity are selective resources**, not default prose templates for every Openness definition, overview, or work.
 
-- **Fiat Form, Fiat Anchor, Anchored Ambiguity, and Fiat Anchored Ambiguity are distinguishable.** Fiat Form brings a form into being; Fiat Anchor establishes a conceptual identity; Anchored Ambiguity preserves possibilities beyond a recognizable beginning; Fiat Anchored Ambiguity combines chosen conceptual identity with that preserved openness. Not every Fiat Form is a Fiat Anchor, and neither Fiat Anchoring nor Anchored Ambiguity requires the other.
+- **Fiat Form, Fiat Anchor, and Generative Ambiguity are distinguishable.** Fiat Form brings a form into being; Fiat Anchor establishes a chosen conceptual unity and invites recursive contemplation of its delineation; Generative Ambiguity invites possibilities matching a recognizable generative pattern. Not every Fiat Form employs Fiat Anchor, and Generative Ambiguity need not establish a conceptual unity.
 
 - **Fiat naming is not ontological proof or disproof.** A chosen conceptual identity might be mistaken, useful, partially correct, or already ultimately accurate. Further inquiry, not naming alone, bears on what is real. The phrase *But perhaps more?* leaves possibilities open without requiring the first recognition to be surpassed.
 
@@ -322,15 +322,15 @@ This inventory covers **Generative Openness as a whole**, not only The Generativ
 | Architecture & conceptual foundations | **Ish-ness** | Higher-order concept | At least this: the possibility of recognizing how, and how well, something fits a conceptual form, including clear correspondences, partial similarities, and uncertain boundaries. But perhaps more? |
 | Architecture & conceptual foundations | **The Experiential Root** | Aspirational architecture | The Mystery, Awareness, and My Self as proposed experiential beginnings for meaningful conceptual traces. |
 | Architecture & conceptual foundations | **The Generative Engine (The Engine)** | Conceptual architecture | Interacting resources for written Transformative Art; systematic cross-media application remains unreified. |
-| Engine / Constitution | **Awareness** | Fiat Anchored Ambiguity | At least this: the embodied first-person condition in which experience becomes present. But perhaps more? |
+| Engine / Constitution | **Awareness** | Concept employing Generative Ambiguity | At least this: the embodied first-person condition in which experience becomes present. But perhaps more? |
 | Engine / Constitution | **Epistemic Hospitality** | Engine concept | Considers relevant alternatives fairly without granting them unjustified or equal credibility. |
 | Engine / Constitution | **Epistemic Humility** | Engine concept | Proportions confidence to justification while remaining responsive to inquiry and correction. |
-| Engine / Constitution | **My Self (The Subjective Self)** | Fiat Anchored Ambiguity | At least this: the embodied life repeatedly encountered within Awareness as “mine,” apparently continuing through sleep and waking. But perhaps more? |
+| Engine / Constitution | **My Self (The Subjective Self)** | Concept employing Generative Ambiguity | At least this: the embodied life repeatedly encountered within Awareness as “mine,” apparently continuing through sleep and waking. But perhaps more? |
 | Engine / Constitution | **My Self-Confession of Not-Knowing (The Self-Confession of Not-Knowing)** | Engine concept | Reflexive acknowledgment of incomplete understanding: *For I Know I Do Not Know.* |
 | Engine / Constitution | **Nonimposition** | Engine concept | Resists concealed manipulation and coercive framing while permitting honest persuasion. |
 | Engine / Constitution | **Preferred Stories** | Engine concept | Allows favored interpretations while preserving epistemic status and revisability. |
 | Engine / Constitution | **Self-Honesty** | Engine concept | Examines and represents evidence, assumptions, intentions, and uncertainty sincerely. |
-| Engine / Constitution | **The Mystery** | Fiat Anchored Ambiguity | At least this: what remains unknown or incompletely understood. But perhaps more? |
+| Engine / Constitution | **The Mystery** | Concept employing Generative Ambiguity | At least this: what remains unknown or incompletely understood. But perhaps more? |
 | Engine / Constitution | **What Resonates, What Follows & What Is True** | Engine concept | Distinguishes *Resonance ≠ Fruit ≠ Truth*; none alone proves another. |
 | Engine / Orientation | **Fruitional Discernment** | Engine concept | Examines actual, anticipated, and possible consequences and effects on further possibility. |
 | Engine / Orientation | **Poiesis** | Engine concept | Creative bringing-into-being of meanings, forms, concepts, and possibilities. |
@@ -339,14 +339,12 @@ This inventory covers **Generative Openness as a whole**, not only The Generativ
 | Engine / Orientation | **The Fruit of Further Possibility** | Engine concept | Further possibilities enabled, transformed, restricted, or foreclosed by earlier engagement. |
 | Engine / Orientation | **The Marriage of Truth and Beauty** | Engine concept | Engages imaginative, rational, emotional, and perceptual faculties in responsible expression. |
 | Engine / Orientation | **Transcendence** | Engine concept | Movement beyond previous limits of imagination, understanding, perspective, or capacity. |
-| Engine / Resonating Chamber | **Anchored Ambiguity** | Engine concept | Establishes a minimally defensible beginning while preserving possibilities not settled by it. |
 | Engine / Resonating Chamber | **Dimensionalization** | Engine concept | Develops further aspects, distinctions, relationships, implications, and possibilities. |
 | Engine / Resonating Chamber | **Fiat Anchor** | Engine concept | An immaterial Fiat Form establishing recognizable conceptual identity through chosen identifying meaning. |
-| Engine / Resonating Chamber | **Fiat Anchored Ambiguity** | Engine concept | Combines chosen conceptual identity with a minimally recognizable beginning and openness beyond it. |
 | Engine / Resonating Chamber | **Fiat Form** | Engine concept | Creative bringing of something into recognizable form: *Let there be form.* |
 | Engine / Resonating Chamber | **Logonesis** | Engine concept | Brings emerging meanings into recognizable conceptual form through language and refinement. |
-| Engine / Resonating Chamber | **Precise Ambiguity** | Engine concept | Distinguishes what is established, unresolved, and speculative. |
-| Engine / Resonating Chamber | **Saltem Hoc** | Reified Method · Engine concept | Begins with a defensible or hypothetical anchor and explores further possibilities responsibly. |
+| Engine / Resonating Chamber | **Precise Ambiguity** | Engine concept | Distinguishes what is established and unsettled; Minimized Ambiguity concerns unchosen ambiguity we aspire to reduce; Generative Ambiguity deliberately invites matching possibilities. |
+| Engine / Resonating Chamber | **Saltem Hoc** | Reified Method · Engine concept | Begins with a defensible or hypothetical generative pattern and explores further possibilities responsibly. |
 | Engine / Resonating Chamber | **The Lens of Openness** | Engine concept | Explores perspectives and interpretations to reveal assumptions and further possibilities. |
 | Engine / Resonating Chamber | **Transformative Inquiry** | Approach · Engine concept | Inquiry that may transform its questions, assumptions, understandings, and capacities. |
 | Forms & possible fruits | **Epitome** | Reified expressive form | Concise, self-contained expression using generative semantic compression without losing essential meaning. |

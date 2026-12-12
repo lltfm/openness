@@ -35,7 +35,7 @@ Reification is a deliberate conceptual and practical investment. A Method can re
 
 ### Current Illustrations of Status
 
-**Saltem Hoc — Reified.** A defined Method beginning with a defensible or explicitly hypothetical anchor and exploring compatible further possibilities without confusing them with evidence.
+**Saltem Hoc — Reified.** A defined Method beginning with a defensible or explicitly hypothetical generative pattern and exploring compatible further possibilities without confusing them with evidence.
 
 **Creating Resonant Questions — Identified, unreified.** A recognizable practice of forming questions that invite readers' participation in further meaning-making; its full teachable instructions have not yet been established.
 

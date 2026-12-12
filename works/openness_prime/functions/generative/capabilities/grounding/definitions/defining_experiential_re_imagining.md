@@ -84,7 +84,7 @@ Here **Fiat Anchor** usefully illuminates the choice to gather different phenome
 
 **Re-imagining versus Experiential Generalization.** Generalization develops meaning beyond a beginning; re-imagining also examines how the beginning and subsequent applications came to be understood.
 
-**Re-imagining versus Fiat Form and Fiat Anchor.** Fiat Form concerns creation or re-formation of a recognizable form; Fiat Anchor concerns certain chosen conceptual unities. Experiential Re-Imagining can use either as a lens without declaring every concept an anchor or creating a new form in every inquiry.
+**Re-imagining versus Fiat Form and Fiat Anchor.** Fiat Form concerns creation or re-formation of a recognizable form; Fiat Anchor concerns certain chosen conceptual unities. Experiential Re-Imagining can use either as a lens without declaring every concept a Fiat Anchor or creating a new form in every inquiry.
 
 **Imaginal representation versus direct encounter.** I can directly read a report about a friend's life without directly inhabiting that person's first-person standpoint. Distinguishing the report from its referent does not discredit well-supported testimony.
 

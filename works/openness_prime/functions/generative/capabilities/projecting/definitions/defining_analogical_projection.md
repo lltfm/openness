@@ -43,7 +43,7 @@ Projection ranges from openly metaphorical play to proposals that empirical inqu
 - **Perspective-Taking versus projection.** **Perspective-Taking** concerns relating to a standpoint through observation, inside exploration, inhabitation, identification, or stepping back. **Analogical Projection** concerns extending a recognizable form across contexts. The activities may cooperate without being interchangeable.
 - **Metaphor versus demonstrated relation.** A productive metaphor can generate insight without constituting evidence that its depicted relations literally obtain.
 - **Illumination versus distortion.** Projection can expose neglected features or smuggle in inappropriate assumptions; the same analogy can be useful in one respect and misleading in another.
-- **Extension versus explicit revision.** A new application may lead to reconsidering the source concept. It does not silently redefine an established anchor.
+- **Extension versus explicit revision.** A new application may lead to reconsidering the source concept. It does not silently redefine an established identifying meaning.
 
 ## Function in the Generative Engine
 

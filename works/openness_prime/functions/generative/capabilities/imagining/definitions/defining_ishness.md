@@ -17,13 +17,13 @@ What is **Ish-ness**?
 
 ## The Definition Unfolded
 
-**Ish-ness** is a **Fiat Anchor** with **Anchored Ambiguity** and a **Higher-Order Concept** for examining the quality, degree, context, and limits of correspondence between a recognizable conceptual form and an encountered, represented, or imagined instance. A form can be usable even when all its applications have not yet been settled. Some cases plainly satisfy its identifying meaning; others resemble a prototype without qualifying, fit in some respects but not others, or remain uncertain because relevant evidence is unavailable.
+**Ish-ness** is a **Fiat Anchor** employing **Generative Ambiguity**, and a **Higher-Order Concept** for examining the quality, degree, context, and limits of correspondence between a recognizable conceptual form and an encountered, represented, or imagined instance. A form can be usable even when all its applications have not yet been settled. Some cases plainly satisfy its identifying meaning; others resemble a prototype without qualifying, fit in some respects but not others, or remain uncertain because relevant evidence is unavailable.
 
 The concept permits examination of gradation, resemblance, typicality, contextual criteria, overlapping categories, and ambiguous application. It does **not** presume that every concept is vague, that everything has intermediate category membership, or that a precise classification is somehow less open. An inquiry may reveal that a previously uncertain boundary is fully determined by the existing definition.
 
 **Ish-ness** is a lens on conceptual fit, not a separately established **Generative Method** and not a substitute for **Discernment**. Its usefulness lies in noticing which question is actually at issue: *Does this fit? How closely does it resemble a typical instance? How confident are we? Under whose criteria?*
 
-The concept is compatible with both fixed **Fiat Anchors** and **Anchored Ambiguity**. The latter permits further possibilities that preserve its anchor; it does not authorize a partially resembling but non-qualifying instance to count as satisfying the current definition. If an attractive interpretation fails the existing anchor, separate inquiry or explicit revision remains available.
+The concept is compatible with established **Fiat Anchors** and definitions employing **Generative Ambiguity**. Generative Ambiguity permits further possibilities that match the generative pattern; it does not authorize a partially resembling but non-qualifying instance to count as satisfying the current definition. If an attractive interpretation fails to match the existing pattern, separate inquiry or explicit revision remains available.
 
 ## Essential Distinctions
 

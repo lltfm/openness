@@ -56,7 +56,7 @@ A creation may be valuable, harmful, trivial, misleading, or difficult to evalua
 
 **G — Generative Openness** cultivates creation and possibilities; **P — Philosophical Openness** examines what a created account means and warrants; **S — Spiritual Openness** may express contemplated meaning through art, practice, or chosen orientation; **T — Transcendent Openness** may cultivate relationships in which unfamiliar possibilities and further independent beginnings arise.
 
-**Open Stewardship** allows new works and concepts to develop independently without silently revising a separately maintained anchor. The creative freedom to fork is compatible with preserving identifiable versions and their histories.
+**Open Stewardship** allows new works and concepts to develop independently without silently revising a separately maintained identifying meaning. The creative freedom to fork is compatible with preserving identifiable versions and their histories.
 
 ## Examples
 

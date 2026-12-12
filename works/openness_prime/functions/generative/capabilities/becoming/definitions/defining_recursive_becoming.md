@@ -62,7 +62,7 @@ Feedback may correct earlier limitations or amplify them. A community may improv
 
 ### Example — Ambiguity generates new capacity
 
-An inquirer develops **Anchored Ambiguity**, making it easier to distinguish a recognizable beginning from interpretations left unsettled. Applying that distinction exposes a second problem: uncertainty can be expressed with greater precision. **Precise Ambiguity** becomes recognizable. These conceptual developments alter the tools available for still further inquiry. Earlier generation has fed into later generativity.
+An inquirer develops a recognizable generative pattern that invites further matching possibilities. Applying that distinction exposes a second problem: unchosen ambiguity in its expression can be minimized while deliberately chosen ambiguity can remain generative. **Precise Ambiguity** becomes recognizable through these distinguishable ways of engaging ambiguity. These conceptual developments alter the tools available for still further inquiry. Earlier generation has fed into later generativity.
 
 ### Example — A self-reinforcing error
 
