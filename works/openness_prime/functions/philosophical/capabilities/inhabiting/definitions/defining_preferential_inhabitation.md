@@ -45,7 +45,7 @@ P seeks to **minimize unnecessary or distorting preferences** in a specific sens
 
 **Preferential Inhabitation** can be sustained, intermittent, or context-specific. Several preferred perspectives may coexist, provided their tensions remain examinable. When two conflict, **Discernment** may favor one in a particular context without pretending that this settles every possible question.
 
-For **S — Spiritual Openness** and **T — Transcendent Openness**, preferences may be deliberately embraced as contemplative or transformative orientations. Openness may, for instance, preferentially inhabit **Love** as *attention given freely*, exploring further possible expressions and realizations under its **Anchored Ambiguity**. Such inhabitation is an invitation, not a required religious, metaphysical, or moral identity for everyone who engages with Openness.
+For **S — Spiritual Openness** and **T — Transcendent Openness**, preferences may be deliberately embraced as contemplative or transformative orientations. Openness may, for instance, preferentially inhabit **Love** as *attention given freely*, exploring further possible expressions and realizations under its **Generative Ambiguity**. Such inhabitation is an invitation, not a required religious, metaphysical, or moral identity for everyone who engages with Openness.
 
 ### A Possible Movement: Prefer, Inhabit, Reencounter
 

@@ -54,7 +54,7 @@ An experience can be real *as experience* even when an explanation of its cause 
 
 **The Shores of Awareness** (plural) symbolize multiple changing positions of encounter. The singular *Shore of Awareness* may denote one such encounter. **The Horizon of Self** concerns the apparent and revisable extent of self-conception. A wave arriving in Awareness need not originate within what Self currently identifies as itself; bodily, interpersonal, cultural, environmental, and unknown influences may all be relevant.
 
-Other water images—lake, ocean, sky, waves, undercurrents—invite interpretation, not literal conclusions about consciousness or metaphysical unity. **The Mystery, Awareness, and Self** retain their established conceptual anchors in G's 24-concept Engine of Transformative Inquiry; P investigates them without silently supplying final metaphysical definitions.
+Other water images—lake, ocean, sky, waves, undercurrents—invite interpretation, not literal conclusions about consciousness or metaphysical unity. **The Mystery, Awareness, and Self** retain their established conceptual meanings in G's 24-concept Engine of Transformative Inquiry; P investigates them without silently supplying final metaphysical definitions.
 
 ### Identity, influence, choosing, and mortality
 
@@ -104,7 +104,7 @@ The **Long Now** aspiration is the continuity of inquiry and generativity, not n
 
 P curates **conceptual definitions, philosophical investigations, commentaries, critical and contrastive readings, learning pathways, and applied inquiries**. Its work may take the form of essays, dialogues, interpretive analyses, conceptual maps, or contemplations. These remain distinct from the original works in the shared library and from G's practical Methods for creating such works.
 
-An Epitome is a **reified expressive form in G**, not a template for every philosophical definition. P may analyze Epitomes for their meanings and consequences, and may use generative compression when it clarifies rather than obscures. **Saltem Hoc** and **Anchored Ambiguity** should be used where they genuinely develop a question; neither belongs automatically in a definition or overview.
+An Epitome is a **reified expressive form in G**, not a template for every philosophical definition. P may analyze Epitomes for their meanings and consequences, and may use generative compression when it clarifies rather than obscures. **Saltem Hoc** and **Generative Ambiguity** should be used where they genuinely develop a question; neither belongs automatically in a definition or overview.
 
 The Constitution's established resources—**Self-Honesty, Epistemic Hospitality, Preferred Stories, and Nonimposition**—inform this work. Their eventual home as shared commitments across G, P, and S remains an open architectural question; P should reference their definitions rather than creating conflicting versions.
 
@@ -124,13 +124,13 @@ The established Openness Definition Guidelines remain useful: **Define precisely
 
 # Definition backlog for Philosophical Openness
 
-**Purpose.** This is a consolidated *P-oriented* inventory of existing and proposed concepts, distinctions, and symbols. Its compact entries are **working meaning anchors, not Epitomes or full definitions**. Entries record what must be protected if a definition is eventually written. **Listing a term does not mean it is fully reified, requires its own document, or belongs in the 24-concept Engine.** Some related entries may ultimately be grouped, merged, or left as descriptive symbols.
+**Purpose.** This is a consolidated *P-oriented* inventory of existing and proposed concepts, distinctions, and symbols. Its compact entries are **working meanings, not Epitomes or full definitions**. Entries record what must be protected if a definition is eventually written. **Listing a term does not mean it is fully reified, requires its own document, or belongs in the 24-concept Engine.** Some related entries may ultimately be grouped, merged, or left as descriptive symbols.
 
-**Statuses:** **Developed** = substantial earlier explanation exists, although a dedicated definition may still be useful; **Provisional** = a working anchor awaits further examination; **Exploratory** = a candidate distinction or image. Status does not imply truth, ethical value, or a requirement to reify. The grouping is editorial, not an ontological taxonomy.
+**Statuses:** **Developed** = substantial earlier explanation exists, although a dedicated definition may still be useful; **Provisional** = a working meaning awaits further examination; **Exploratory** = a candidate distinction or image. Status does not imply truth, ethical value, or a requirement to reify. The grouping is editorial, not an ontological taxonomy.
 
 ## A. P's identity, epistemology, and the intersubjective
 
-| Term | Concise definition anchor / epitome | Maturity |
+| Term | Concise definition / epitome | Maturity |
 |---|---|---|
 | **Philosophical Openness (P)** | Investigates experience, reality, meaning, knowledge, and ethics; seeks justified understanding and curates possibilities where questions remain unresolved. | Developed |
 | **Meta-truth** | Provisional inquiry into how meanings, claims, judgments, and possibilities arise, are tested, interpreted, and revised; no privileged exemption for this model itself. | Provisional |
@@ -154,7 +154,7 @@ The established Openness Definition Guidelines remain useful: **Define precisely
 
 ## B. Awareness, Self, and symbolic models
 
-| Term | Concise definition anchor / epitome | Maturity |
+| Term | Concise definition / epitome | Maturity |
 |---|---|---|
 | **The River** | The flux of reality and experience exceeding the provisional concepts that make it navigable. | Developed |
 | **Riverbanks** | Names, categories, identities, and theories that enable orientation while remaining revisable and incomplete. | Developed |
@@ -185,7 +185,7 @@ The established Openness Definition Guidelines remain useful: **Define precisely
 
 ## C. Choosing, agency, time, and reflective ethics
 
-| Term | Concise definition anchor / epitome | Maturity |
+| Term | Concise definition / epitome | Maturity |
 |---|---|---|
 | **Choosing** | The experienced process of deliberating, preferring, acting, or refraining; ultimate causal freedom remains an open metaphysical question. | Developed |
 | **The Mystery of Desire** | Desire may arise before its origins can be identified; bodily, personal, social, and further hypotheses require distinct warrants. | Developed |
@@ -210,7 +210,7 @@ The established Openness Definition Guidelines remain useful: **Define precisely
 
 ## D. Possibilities, interpretation, creative discoveries, and fruit
 
-| Term | Concise definition anchor / epitome | Maturity |
+| Term | Concise definition / epitome | Maturity |
 |---|---|---|
 | **The Costume of a Possibility / Role-Inhabitation** | Provisionally try on an interpretation or imagined identity to examine what it affords without compulsory belief or endorsement. | Developed |
 | **Embodiment of a Possibility** | An explored orientation becomes a more sustained pattern of interpretation or practice while remaining revisable. | Developed |
@@ -243,23 +243,23 @@ The established Openness Definition Guidelines remain useful: **Define precisely
 
 ## E. Stewardship, conceptual integrity, and continuity
 
-| Term | Concise definition anchor / epitome | Maturity |
+| Term | Concise definition / epitome | Maturity |
 |---|---|---|
 | **Openness Prime** | The originating formulation, preserving traceable authorship and continuity without unquestionable authority over future developments. | Developed |
 | **An Openness Fork** | A transparent alternate development of Openness; distinguish changes to philosophical foundations from elective spiritual preferences. | Developed |
-| **Canonical / Foundational Definition** | The stable minimal meaning and necessary distinctions used across works; exploratory richness does not silently revise the anchor. | Developed |
+| **Canonical / Foundational Definition** | The stable minimal meaning and necessary distinctions used across works; exploratory richness does not silently revise the identifying meaning. | Developed |
 | **Applied Philosophical Contemplation** | A work using P's existing conceptual resources to investigate a subject, which may in turn expose an assumption needing revision. | Developed |
 | **Conceptual / Foundational Revision** | A justified, explicit change to a shared concept whose consequences may propagate through other works and classifications. | Developed |
 | **Generative Succession / Internal Renewal** | Systems may revise themselves or enable independent successor forms; neither their survival nor their collapse alone establishes goodness or progress. | Exploratory; systems analogy |
 
 ## F. Existing Engine definitions to **reference**, not redundantly redefine in P
 
-These **24 Engine entries are already part of the narrower G framework**. P uses many of them as intellectual foundations and should link to their established definitions; their presence here is **not** a request to produce competing P definitions. Listed for completeness of the P README's reference map.
+These **23 listed Engine entries are already part of the narrower G framework**. P uses many of them as intellectual foundations and should link to their established definitions; their presence here is **not** a request to produce competing P definitions. Listed as the P README's reference map.
 
-| Resonating Chamber (7) | Constitution (10) | Orientation (7) |
+| Resonating Chamber (6) | Constitution (10) | Orientation (7) |
 |---|---|---|
 | Saltem Hoc | The Mystery | Poiesis |
-| Anchored Ambiguity | Awareness | Transcendence |
+| — | Awareness | Transcendence |
 | Precise Ambiguity | Self | The Marriage of Truth and Beauty |
 | The Lens of Openness | The Self-Confession of Not-Knowing | Recursive Becoming |
 | Dimensionalization | Epistemic Humility | The Fruit of a Possibility |

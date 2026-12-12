@@ -124,9 +124,9 @@ A person is told that their willingness to step back from their beliefs will dem
 - Is *gaining some distance* sufficiently recognizable, or would another description better distinguish the movement from simply noticing a thought?
 - Must a perspective be available for examination, or could a movement of release precede any recognizable examination?
 - Is one's relationship to the perspective always part of what becomes recognizable, or is examination of the perspective alone enough?
-- Does the anchor extend adequately to bodily, emotional, tacit, and partly unrecognized perspectives without claiming a psychological mechanism?
-- Could a further realization of Stepping Back be compatible with the present anchor while not yet recognizable through these examples?
-- What would warrant revising the anchor, rather than exploring a further possibility within its **Anchored Ambiguity**?
+- Does the generative pattern extend adequately to bodily, emotional, tacit, and partly unrecognized perspectives without claiming a psychological mechanism?
+- Could a further realization of Stepping Back be compatible with the present generative pattern while not yet recognizable through these examples?
+- What would warrant revising the generative pattern, rather than exploring a further possibility within its **Generative Ambiguity**?
 
 ## Returning to Experience
 

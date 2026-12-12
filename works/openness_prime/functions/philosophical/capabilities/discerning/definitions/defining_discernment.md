@@ -95,7 +95,7 @@ Discernment distinguishes what is experienced from what is inferred, what is con
 
 The available grounds may include direct experiences, testimony, records, experimental findings, arguments, contextual knowledge, or other appropriate relations. **Epistemic Groundedness** makes such relations examinable. **Self-Honesty** asks that one's grounds, preferences, and limitations be represented faithfully. **Epistemic Humility** sustains proportionate confidence and responsiveness to correction. **Epistemic Hospitality** keeps relevant alternatives available without requiring equal credibility. Discernment continues to examine the significance and fit of these contributions rather than becoming identical to any one of them.
 
-Within **Anchored Ambiguity**, Discernment can distinguish whether a speculation preserves an adopted **Foundational Definition** from whether it is plausible, valuable, or well supported. A coherent interpretation is not thereby true; an interpretation outside the chosen anchor may remain worthy of inquiry elsewhere or motivate explicit **Conceptual Revision**. **Fiat Form** and **Fiat Anchor** make choices of conceptual form recognizable without deciding that the form exhausts what unfolds.
+Within **Generative Ambiguity**, Discernment can distinguish whether a speculation preserves an adopted **Foundational Definition** from whether it is plausible, valuable, or well supported. A coherent interpretation is not thereby true; an interpretation outside the chosen identifying meaning may remain worthy of inquiry elsewhere or motivate explicit **Conceptual Revision**. **Fiat Form** and **Fiat Anchor** make choices of conceptual form recognizable without deciding that the form exhausts what unfolds.
 
 Through **Perspective-Taking** and **The Lens of Openness**, changing standpoints may disclose aspects previously neglected. Discernment can examine what a perspective reveals or obscures, and whether **Preferential Inhabitation** is appropriate. A provisional preference can guide understanding and living without becoming a final truth. **Discernment** remains revisable; reconsiderability does not demand abandoning a well-supported preference merely because another possibility can be imagined.
 
@@ -111,7 +111,7 @@ Through **Perspective-Taking** and **The Lens of Openness**, changing standpoint
 
 **Experienced event versus inferred meaning.** A person may experience fear during an encounter without thereby knowing the other person's intentions. The experience and its interpretation can both be considered without being conflated.
 
-**Conceptual fit versus factual warrant.** A speculative account may fit an **Anchored Ambiguity** while lacking evidence; a claim may be well evidenced yet require a different concept or an explicit revision of the current anchor.
+**Conceptual fit versus factual warrant.** A speculative account may match a generative pattern while lacking evidence; a claim may be well evidenced yet require a different concept or an explicit revision of the current identifying meaning.
 
 **Possibility versus credibility.** An interpretation's conceivability does not require confidence in it. Conversely, a strongly supported explanation need not be reopened merely because another explanation is conceivable.
 
@@ -149,7 +149,7 @@ Through **Perspective-Taking** and **The Lens of Openness**, changing standpoint
 
 ## Conceptual Dependencies
 
-No independently established Openness Concept is required to recognize the basic activity of continuing to sense, distinguish, and reconsider what one encounters. **Self-Honesty**, **Suspending Judgment**, **Epistemic Groundedness**, **Epistemic Hospitality**, **Epistemic Humility**, **Ish-ness**, **Dimensionalization**, **Perspective-Taking**, and **Precise Ambiguity** can refine or illuminate discernment without constituting a mandatory learning sequence or all becoming conditions of its minimal anchor. **River-Truth** is relevant to the broader philosophical understanding without being a strict prerequisite for recognizing Discernment. **Fruitional Discernment** and **Analogical Discernment** describe particular applications rather than definitional prerequisites.
+No independently established Openness Concept is required to recognize the basic activity of continuing to sense, distinguish, and reconsider what one encounters. **Self-Honesty**, **Suspending Judgment**, **Epistemic Groundedness**, **Epistemic Hospitality**, **Epistemic Humility**, **Ish-ness**, **Dimensionalization**, **Perspective-Taking**, and **Precise Ambiguity** can refine or illuminate discernment without constituting a mandatory learning sequence or all becoming conditions of its minimal identifying meaning. **River-Truth** is relevant to the broader philosophical understanding without being a strict prerequisite for recognizing Discernment. **Fruitional Discernment** and **Analogical Discernment** describe particular applications rather than definitional prerequisites.
 
 ## Relationship to Openness
 
@@ -169,7 +169,7 @@ No independently established Openness Concept is required to recognize the basic
 
 ## Naming and Usage
 
-**Discernment** — canonical P Concept for the continuing, self-honest, whole-Self engagement with what is encountered as it unfolds, through which distinctions and provisional understandings develop and remain revisable during **Suspending Judgment**. Its **Fiat Anchor** admits **Anchored Ambiguity**; its minimum does not require success, conscious articulation, or a final answer.
+**Discernment** — canonical P Concept for the continuing, self-honest, whole-Self engagement with what is encountered as it unfolds, through which distinctions and provisional understandings develop and remain revisable during **Suspending Judgment**. Its **Fiat Anchor** admits **Generative Ambiguity**; its minimum does not require success, conscious articulation, or a final answer.
 
 *discern*, *discerning*, *discernment* — ordinary uses may describe particular elements of this activity without invoking its full Openness meaning.
 
@@ -199,11 +199,11 @@ Several independent lines of reliable evidence support an explanation. A competi
 
 **Discernment** permits the evidence-supported conclusion to be preferred with strong confidence. **Epistemic Hospitality** does not require treating the unsupported alternative as equally plausible or rehearsing it indefinitely. Confidence can remain responsive to meaningful correction.
 
-### Example — A Speculation Under Anchored Ambiguity (fit before warrant)
+### Example — A Speculation Through Generative Ambiguity (fit and warrant)
 
 A reader considers whether **The Mind** may involve relationships extending beyond the brain into body and environment. That possibility may preserve the conceptual pattern established by **The Mind** while proposing something further about its organization.
 
-**Discernment** first examines whether the proposal fits the anchor, then separately asks what evidence supports the proposed extension. Its eligibility for exploration does not establish its truth, and its possible fruit does not supply that missing evidence.
+**Discernment** examines whether the proposal matches the generative pattern and separately asks what evidence supports the proposed extension. Its eligibility for exploration does not establish its truth, and its possible fruit does not supply that missing evidence.
 
 ### Example — A Harmful Encounter (responsible limits)
 

@@ -79,11 +79,11 @@ In the spirit of **For I Know I Do Not Know**, this document explores questions 
 - What would it mean to keep an open heart while refusing to cooperate with deception?
 - How might the [**Preferential Inhabitation**](../../../../philosophical/capabilities/inhabiting/definitions/defining_preferential_inhabitation.md) of [**The Truth of Lies**](defining_the_truth_of_lies.md) sustain preparedness without becoming a [**Preferred Story**](../../../../philosophical/capabilities/inhabiting/definitions/defining_preferred_stories.md) that refuses evidence of trustworthiness?
 
-## The Paradox of Love's Minimal Anchor
+## The Paradox of Love's Minimal Generative pattern
 
 - Does *attention given freely* include hostile attention that is chosen without benevolence?
 - Is **the Noble Heart**'s positive attention different in kind from [**the Master Liar**](defining_the_master_liar.md)'s negative attention, or principally in purpose and consequence?
-- Can a person attend deeply while withholding freedom, and what does that reveal about the current [**Fiat Anchor**](../../../../generative/capabilities/creating/definitions/defining_fiat_anchor.md) of [**Love**](../../loving/definitions/defining_love.md)?
+- Can a person attend deeply while withholding freedom, and what does that reveal about the current generative pattern of [**Love**](../../loving/definitions/defining_love.md)?
 - What happens when my attention is driven by fear or obligation rather than given freely?
 - Could the experience of [**Love**](../../loving/definitions/defining_love.md) through its absence illuminate a new dimension without making abuse itself an expression of care?
 
@@ -118,10 +118,10 @@ After humiliating someone in anger, a person recognizes what they did, listens t
 
 A person quietly makes room for others, cares for dependents, and admits mistakes without claiming any special ideal. Could this express **The Noble Heart** more meaningfully than public declarations of nobility?
 
-## Questions About the Anchor and Naming
+## Questions About the Generative pattern and Naming
 
 - Is **The Noble Heart** best understood as an archetypal [**Self**](../../../../foundational/capabilities/projecting/definitions/defining_the_self.md), while [**The Path of the Noble Heart**](defining_the_noble_heart.md#the-path-of-the-noble-heart) names the practice of becoming toward it?
-- Must the anchor explicitly include [**Love**](../../loving/definitions/defining_love.md) of everyone and every experience, or is that a further aspiration of its unfolding?
+- Must the generative pattern explicitly include [**Love**](../../loving/definitions/defining_love.md) of everyone and every experience, or is that a further aspiration of its unfolding?
 - Does *always falls short* clarify its unfinished character, or could it suggest that every accomplishment must be interpreted as failure?
 - Is the aspiration to relinquish control intrinsic to the archetype, or an especially consequential application of [**Nonimposition**](../../../../foundational/capabilities/allowing/definitions/defining_nonimposition.md)?
 - What would distinguish a genuinely noble aspiration from a role performed to secure admiration or power?
@@ -132,7 +132,7 @@ When the aspiration becomes difficult, what am I actually experiencing? What am 
 
 ## Ethical Commitments for Separate Examination
 
-The choices and responses explored here need not be settled by the Concept's defining anchor. [**The Ethics of Choosing**](../../../ethics/the_ethics_of_choosing.md) and [**The Ethics of Allowing**](../../../ethics/the_ethics_of_allowing.md) articulate Openness's separately adopted preferences, including responsible boundaries, coercion, available agency, and [**Nonimposition**](../../../../foundational/capabilities/allowing/definitions/defining_nonimposition.md). Readers remain free to examine or reject those commitments.
+The choices and responses explored here need not be settled by the Concept's defining generative pattern. [**The Ethics of Choosing**](../../../ethics/the_ethics_of_choosing.md) and [**The Ethics of Allowing**](../../../ethics/the_ethics_of_allowing.md) articulate Openness's separately adopted preferences, including responsible boundaries, coercion, available agency, and [**Nonimposition**](../../../../foundational/capabilities/allowing/definitions/defining_nonimposition.md). Readers remain free to examine or reject those commitments.
 
 ## Continuing Question
 

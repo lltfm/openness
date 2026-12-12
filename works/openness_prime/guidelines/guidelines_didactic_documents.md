@@ -33,7 +33,7 @@ A definition's version-specific authority is not authority over what independent
 
 **Didactic documents are interfaces to the conceptual reference works.** They invite readers into ideas, use familiar experiences and explanatory images, connect relevant concepts, and show paths toward further inquiry. Their priorities are recognition, truthful engagement, progressive unfolding, accessible navigation, and respect for the reader's interpretive independence.
 
-They may choose their own order, tone, questions, images, examples, and amount of detail. They may introduce a concept through a concise paraphrase, then link to the maintained definition. **A simplification may omit complexity temporarily, but cannot knowingly assert something that conflicts with the source anchor.** Important qualifications may arrive later only when the opening remains accurate on its own.
+They may choose their own order, tone, questions, images, examples, and amount of detail. They may introduce a concept through a concise paraphrase, then link to the maintained definition. **A simplification may omit complexity temporarily, but cannot knowingly assert something that conflicts with the source identifying meaning.** Important qualifications may arrive later only when the opening remains accurate on its own.
 
 | Concern | Canonical definition | Didactic document |
 |---|---|---|
@@ -41,7 +41,7 @@ They may choose their own order, tone, questions, images, examples, and amount o
 | Principal responsibility | Precision and sufficient coverage | Recognition and progressively useful understanding |
 | Length | Whatever conceptual adequacy requires | Whatever the reading path warrants |
 | Structure | Definition-specific sections | Flexible order, imagery, examples, and navigation |
-| Authority | Maintained, approved meaning within its version | Explanatory and curatorial; subordinate to approved anchors |
+| Authority | Maintained, approved meaning within its version | Explanatory and curatorial; subordinate to approved identifying meanings |
 | Revision | Requires review of changes to conceptual identity | Editorial freedom without silent redefinition |
 
 The project's *software Bible* analogy expresses the distinction between conceptual reference and approachable interface. It does not make the system infallible or require readers to adopt any of it.
@@ -72,7 +72,7 @@ Distinguish:
 - **Negation-led framing:** placing exclusions and defenses ahead of an intelligible positive beginning.
 - **Contrastive explanation:** illuminating relationships by carefully distinguishing two already recognizable ideas. This remains welcome where useful.
 
-**Affirmative Hospitality Before Negation** extends this principle beyond the opening. When a compatible metaphysical, physical, spiritual, or other interpretation remains unresolved, **welcome it as a possibility for examination** before listing what the anchor fails to establish. Distinguish **not required**, **not established**, and **excluded**. Neither speculative hospitality nor beautiful prose makes an unsupported interpretation true or as credible as a well-grounded account.
+**Affirmative Hospitality Before Negation** extends this principle beyond the opening. When a compatible metaphysical, physical, spiritual, or other interpretation remains unresolved, **welcome it as a possibility for examination** before listing what the identifying meaning fails to establish. Distinguish **not required**, **not established**, and **excluded**. Neither speculative hospitality nor beautiful prose makes an unsupported interpretation true or as credible as a well-grounded account.
 
 This is an editorial orientation, not a rigid three-step Method. Direct exclusions remain appropriate where an interpretation contradicts the concept, misstates evidence, or would license harm.
 
@@ -131,13 +131,13 @@ Accessible expression must not silently flatten the ideas that distinguish Openn
 - [**Not-Knowing**](../functions/foundational/capabilities/projecting/definitions/defining_not_knowing.md) acknowledges incomplete understanding, while [**The Mystery**](../functions/foundational/capabilities/projecting/definitions/defining_the_mystery.md) concerns what remains unknown or incompletely understood. They are related, not identical.
 - [**Suspending Judgment**](../functions/philosophical/core/definitions/defining_suspending_judgment.md) is Openness's standing posture even where evidence makes one account overwhelmingly preferable; it does not cancel discernment or forbid practical decision and action.
 - The broad movement of **being open → deciding → acting → returning to openness** is a recognizable orientation, **not a mandatory temporal procedure**. Action may involve acknowledged temporary closedness. The **[Epitome](../functions/generative/capabilities/writing/definitions/defining_epitome.md) of Openness** likewise invites contemplation, not a compulsory series of steps.
-- [**Closedness**](../functions/philosophical/core/definitions/defining_closedness.md), under the current P Core anchor, concerns **the refusal to listen**, including socially organized forms. Lack of attention, fatigue, inability, or temporary focus is not by itself such refusal. [**Blind Certainty**](../functions/philosophical/core/definitions/defining_blind_certainty.md) names **an unawareness of closedness**, not merely high confidence or a forceful tone.
+- [**Closedness**](../functions/philosophical/core/definitions/defining_closedness.md), under the current P Core identifying meaning, concerns **the refusal to listen**, including socially organized forms. Lack of attention, fatigue, inability, or temporary focus is not by itself such refusal. [**Blind Certainty**](../functions/philosophical/core/definitions/defining_blind_certainty.md) names **an unawareness of closedness**, not merely high confidence or a forceful tone.
 - [**Epistemic Hospitality**](../functions/foundational/capabilities/cultivating/definitions/defining_epistemic_hospitality.md) welcomes compatible possibilities for inquiry while [**Discernment**](../functions/philosophical/definitions/defining_discernment.md) can strongly favor some explanations and reject others on their evidence.
 - **Nonimposition** grants the world latitude, including the freedom to protect oneself and withdraw. Any separate G/P specifications or ethical commitments should be represented in their actual approved context rather than casually fused or treated as competing definitions without review.
 - **G, P, S, and T** emphasize Creating, Understanding, Living, and Relating respectively. The Symbolic Tree expresses relationships among them, not a required sequence or hierarchy.
-- [**That Which Is Larger**](../functions/transcendent/core/defining_that_which_is_larger.md) is a deliberately chosen **Mental Model**, [**Fiat Anchor**](../functions/generative/capabilities/creating/definitions/defining_fiat_anchor.md), and [**Anchored Ambiguity**](../functions/generative/capabilities/imagining/definitions/defining_anchored_ambiguity.md) for considering relationships between a standpoint's grasp and what might exceed it. Its **Shadow**, **Rendering**, and **Faithful Rendering** are named distinctions in one parent definition, not separate entities discovered in the world.
+- [**That Which Is Larger**](../functions/transcendent/core/defining_that_which_is_larger.md) is a deliberately chosen **Mental Model**, [**Fiat Form**](../functions/generative/capabilities/creating/definitions/defining_fiat_form.md), and [**Conceptual Lens**](../functions/generative/capabilities/imagining/definitions/defining_the_lens_of_openness.md#conceptual-lens) for considering relationships between a standpoint's grasp and what might exceed it. Its **Shadow**, **Rendering**, and **Faithful Rendering** are named distinctions in one parent definition, not separate entities discovered in the world.
 
-If an existing README disagrees with a subsequently approved anchor, identify the discrepancy for editorial alignment; do not quietly redefine the concept to preserve familiar prose.
+If an existing README disagrees with a subsequently approved identifying meaning, identify the discrepancy for editorial alignment; do not quietly redefine the concept to preserve familiar prose.
 
 ### 9. Curate Without Quietly Rewriting
 
@@ -226,7 +226,7 @@ Do not invent or regenerate originator-managed metadata, contributor records, ti
 
 **Conceptual and editorial integrity**
 
-- [ ] Approved concept names, anchors, G/P/S/T relationships, statuses, and distinctions are represented accurately.
+- [ ] Approved concept names, identifying meanings, G/P/S/T relationships, statuses, and distinctions are represented accurately.
 - [ ] Didactic simplifications have not silently rewritten definitions, including [**Closedness**](../functions/philosophical/core/definitions/defining_closedness.md), [**Blind Certainty**](../functions/philosophical/core/definitions/defining_blind_certainty.md), and [**TWIL**](../functions/transcendent/core/defining_that_which_is_larger.md).
 - [ ] Capitalized canonical names **and clear grammatical singular/plural variants** are linked when appropriate; unrelated or merely associated expressions, quoted material, tables, Prelude/Coda, and nearby repetitions remain unlinked.
 - [ ] Destinations, heading anchors, image paths, Markdown rendering, and planned `.txt` migrations are checked.

@@ -202,7 +202,7 @@ If its author calls a critic *closed* or *captured* simply for disagreeing, the 
 
 **Freedom of expression versus compelled audience.** One person may speak; another may refuse to listen or disengage. Freedom to offer is not a guarantee of another person's assent or attention.
 
-**Ethical stance versus descriptive anchor.** The fact that a perspective is imaginal, unnoticed, unbound, or imposed does not, by itself, settle whether its use is right or wrong.
+**Ethical stance versus descriptive identifying meaning.** The fact that a perspective is imaginal, unnoticed, unbound, or imposed does not, by itself, settle whether its use is right or wrong.
 
 **Freedom of assent versus evidence.** A person may refuse a well-supported account; that freedom does not weaken the evidence or remove the possible consequences of acting on the refusal.
 

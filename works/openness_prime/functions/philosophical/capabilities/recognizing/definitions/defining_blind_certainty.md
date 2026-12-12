@@ -29,7 +29,7 @@ What is **Blind Certainty**?
 
 ### Blind Certainty and Blind Closedness
 
-**Blind Closedness** names the minimal, recognizable dimension of **Blind Certainty**: an unawareness of **Closedness**, a refusal to listen that goes unrecognized. It is not a fully synonymous alternative name for the entire, unfolding concept. **Blind Certainty** retains the **Fiat Anchor** *an unawareness of closedness* while inviting inquiry into what more may accompany or extend beyond that beginning.
+**Blind Closedness** names the minimal, recognizable dimension of **Blind Certainty**: an unawareness of **Closedness**, a refusal to listen that goes unrecognized. It is not a fully synonymous alternative name for the entire, unfolding concept. **Blind Certainty** retains the generative pattern *an unawareness of closedness* while inviting inquiry into what more may accompany or extend beyond that beginning.
 
 The familiar encounter behind the name often involves a person who is overconfident, smug, arrogant, haughty, contemptuous, or seemingly certain beyond question. Such a person may overtly refuse to listen, or may appear to listen while interpreting every response through a Preferred Story whose limits remain invisible to them. These signs can be important **indicators for inquiry** before the relevant Closedness becomes recognizable. They do not, by themselves, reveal another person's inward condition or establish that every confident person exhibits Blind Certainty.
 
@@ -37,9 +37,9 @@ A person may genuinely listen in one respect and remain blindly closed in anothe
 
 ## The Definition Unfolded
 
-**Blind Certainty** is a **Fiat Anchor** with **Anchored Ambiguity**. Its minimal identifying meaning is **an unawareness of closedness**. **Closedness** is independently anchored in **P — Philosophical Openness** as **the refusal to listen**, whether inwardly, outwardly, or through communal practices that foreclose opportunities for listening. In personal experience, this may be a refusal to receive what an encounter, question, feeling, or evidence might reveal. This refusal can be an automatic or habituated shutting-out of attention, without a consciously chosen or declared decision to refuse. The blindness arises when this closedness itself goes unrecognized. Neither an explicit declaration of certainty nor a fully articulated belief is required.
+**Blind Certainty** is a **Fiat Anchor** employing **Generative Ambiguity**. Its minimal identifying meaning is **an unawareness of closedness**. **Closedness** is independently defined in **P — Philosophical Openness** as **the refusal to listen**, whether inwardly, outwardly, or through communal practices that foreclose opportunities for listening. In personal experience, this may be a refusal to receive what an encounter, question, feeling, or evidence might reveal. This refusal can be an automatic or habituated shutting-out of attention, without a consciously chosen or declared decision to refuse. The blindness arises when this closedness itself goes unrecognized. Neither an explicit declaration of certainty nor a fully articulated belief is required.
 
-Some limitations of listening arise from fatigue, disability, unavailable information, or other constraints on capacity rather than refusal. They deserve attention in their own terms. Similarly, ordinary practical concentration can narrow responsiveness without establishing this concept. The anchor concerns an **unnoticed refusal of listening in a relevant respect**, not the impossible expectation of limitless attention.
+Some limitations of listening arise from fatigue, disability, unavailable information, or other constraints on capacity rather than refusal. They deserve attention in their own terms. Similarly, ordinary practical concentration can narrow responsiveness without establishing this concept. The generative pattern concerns an **unnoticed refusal of listening in a relevant respect**, not the impossible expectation of limitless attention.
 
 An inherited assumption may direct what seems worth considering. A defensive response may divert attention from words before their meaning is heard. A familiar interpretation may dispose someone to discount contrary evidence without noticing that the interpretation is already governing what counts as evidence. A person may feel open-minded while remaining unaware of the particular respect in which listening has ceased. These are possible forms of **Blind Certainty** when the operative closedness remains unrecognized.
 
@@ -49,7 +49,7 @@ The closedness may concern outward encounters—another person's words, contrary
 
 **Recognizing closedness ends the blindness concerning that closedness.** The recognition can occur without a spoken confession, a change of belief, an apology, or any outward action. In that limited and important sense, noticing is itself a transformative mental act. The closedness may nevertheless remain: attention may still be narrowed, the person may still decline engagement, and a defensive response may continue. Awareness of the limitation is distinguishable from removing it. Recognition may arise through intentional reflection, another person's question, unexpected evidence, or an unplanned moment of noticing; it need not be preceded by a conscious effort to search for blindness.
 
-The anchor does not turn every limit of attention into a refusal to listen. Finite attention, sleep, fatigue, limited information, temporary concentration, and the inability to inspect every possible question are not, merely by themselves, instances of **Blind Certainty**. Nor does the anchor condemn deliberate, justified boundaries. During necessary action, attention may narrow and engagement with alternatives may be deliberately postponed. **The Transformative Cycle of Openness** recognizes that acting can involve an acknowledged degree of closedness; where that limitation is recognized, its presence alone is not **Blind Certainty**. A relevant refusal of listening must actually be present **and go unrecognized**.
+The generative pattern does not turn every limit of attention into a refusal to listen. Finite attention, sleep, fatigue, limited information, temporary concentration, and the inability to inspect every possible question are not, merely by themselves, instances of **Blind Certainty**. Nor does the generative pattern condemn deliberate, justified boundaries. During necessary action, attention may narrow and engagement with alternatives may be deliberately postponed. **The Transformative Cycle of Openness** recognizes that acting can involve an acknowledged degree of closedness; where that limitation is recognized, its presence alone is not **Blind Certainty**. A relevant refusal of listening must actually be present **and go unrecognized**.
 
 **Blind Certainty** may make **Artifice**, inherited assumptions, and **Mental Models** appear as though they exhaust the reality they represent. A map may seem identical to the landscape; a preferred interpretation may cease to be recognizable as an interpretation. The problem is not that an interpretation must be false. It is that its unrecognized exclusion of further encounter becomes invisible to the person relying on it. The original interpretation might be accurate, partly accurate, mistaken, or adequate for a particular purpose.
 
@@ -71,7 +71,7 @@ A person who has recognized a deception may become more attentive to certain rep
 
 ### Further Questioning
 
-How far can **Blind Certainty** extend beyond its minimal anchor? How might one recognize an unnoticed inward refusal or distinguish apparent listening from genuine receptivity? [**Questioning Blind Certainty**](questioning_blind_certainty.md) examines these and other possibilities.
+How far can **Blind Certainty** extend beyond its minimal generative pattern? How might one recognize an unnoticed inward refusal or distinguish apparent listening from genuine receptivity? [**Questioning Blind Certainty**](questioning_blind_certainty.md) examines these and other possibilities.
 
 ## Ethical Relationships
 
@@ -91,7 +91,7 @@ These movements illustrate a possible encounter with **Blind Certainty** and its
 
 ## Essential Distinctions
 
-**Blind Certainty versus Closedness and Blind Closedness.** **Closedness** is independently anchored as *the refusal to listen*, including habitual, automatic, deliberate, and socially organized forms. **Blind Closedness** names unawareness of that refusal and thus the minimal dimension of **Blind Certainty**. The wider Blind Certainty inquiry explores associated captivity of interpretation, self-assurance, and defensive patterns without requiring those additional dimensions in every instance.
+**Blind Certainty versus Closedness and Blind Closedness.** **Closedness** is independently defined as *the refusal to listen*, including habitual, automatic, deliberate, and socially organized forms. **Blind Closedness** names unawareness of that refusal and thus the minimal dimension of **Blind Certainty**. The wider Blind Certainty inquiry explores associated captivity of interpretation, self-assurance, and defensive patterns without requiring those additional dimensions in every instance.
 
 **Blind Certainty versus ordinary certainty.** In ordinary language, *certainty* concerns what is treated as settled. A well-grounded, strongly held conclusion need not involve blindness; apparent certainty, particularly when coupled with contempt or defensiveness, may nevertheless warrant further examination. Blindness may occur without an overconfident demeanor. The ordinary word needs no separate canonical definition for this distinction.
 
@@ -123,15 +123,15 @@ These movements illustrate a possible encounter with **Blind Certainty** and its
 
 **Individual blindness versus collective practice.** An institution may routinely reject criticism without recognizing how its rules exclude relevant questions. Such an application concerns the organization's practices, not proof that it possesses one experiencing subject or that every participant is personally unaware.
 
-**Possible cause versus established explanation.** Fear, attachment, habit, conformity, interest, and the desire to dominate may contribute to closedness. The anchor does not establish which cause operates in a particular instance, whether the person was deceived, or whether their preferred account is false.
+**Possible cause versus established explanation.** Fear, attachment, habit, conformity, interest, and the desire to dominate may contribute to closedness. The generative pattern does not establish which cause operates in a particular instance, whether the person was deceived, or whether their preferred account is false.
 
 ## Relationship to Openness
 
-**G — Generative Openness.** **Blind Certainty** can interrupt the development of possibilities before they become recognizable. **Perspective-Taking**, **The Lens of Openness**, **Saltem Hoc**, and **Anchored Ambiguity** may expose previously unnoticed exclusions. **Self-Honesty**, **Epistemic Hospitality**, and **Nonimposition** help prevent a creator's preferences from being covertly imposed as the only permissible interpretations. The absence of noticeable alternatives does not establish that an inquiry has exhausted them.
+**G — Generative Openness.** **Blind Certainty** can interrupt the development of possibilities before they become recognizable. **Perspective-Taking**, **The Lens of Openness**, **Saltem Hoc**, and **Generative Ambiguity** may expose previously unnoticed exclusions. **Self-Honesty**, **Epistemic Hospitality**, and **Nonimposition** help prevent a creator's preferences from being covertly imposed as the only permissible interpretations. The absence of noticeable alternatives does not establish that an inquiry has exhausted them.
 
 **P — Philosophical Openness.** **Blind Certainty** belongs in **P — Philosophical Openness** alongside **Closedness** and **Heretica**. It supports examination of **Suspending Judgment**, **Preferred Stories**, **Mental Models**, **Artifice**, **Epistemic Groundedness**, and **Discernment**. **The Philomath** may investigate a strongly preferred explanation without deciding its ultimate truth and may also examine whether that inquiry has become closed in a respect not previously noticed.
 
-**S — Spiritual Openness.** Inward listening may make defensive reactions, painful attachments, or the unrecognized refusal of an uncomfortable experience available for contemplation. **Love**, preferentially inhabited within Openness as *attention given freely*, may invite such attention without requiring approval of harm, self-abandonment, or involuntary exposure. Spiritual interpretations of the underlying closedness remain possible rather than established by the anchor.
+**S — Spiritual Openness.** Inward listening may make defensive reactions, painful attachments, or the unrecognized refusal of an uncomfortable experience available for contemplation. **Love**, preferentially inhabited within Openness as *attention given freely*, may invite such attention without requiring approval of harm, self-abandonment, or involuntary exposure. Spiritual interpretations of the underlying closedness remain possible rather than established by the generative pattern.
 
 **T — Transcendent Openness.** Encounters with another person, unfamiliar being, or **That Which Is Larger** may reveal that an established **Rendering** omitted something consequential. The recognition may permit further relationship or inquiry without guaranteeing a transformative outcome, the accuracy of a new interpretation, or a supernatural explanation.
 
@@ -139,9 +139,9 @@ These movements illustrate a possible encounter with **Blind Certainty** and its
 
 ## Naming and Usage
 
-**Blind Certainty** — the canonical name, anchored at least in *an unawareness of closedness*. The name does not automatically diagnose overconfidence or arrogance. **Blind Closedness** names its minimum, not the entire unfolding Concept. Its wider associations are explored in [**Questioning Blind Certainty**](questioning_blind_certainty.md).
+**Blind Certainty** — the canonical name, defined at least as *an unawareness of closedness*. The name does not automatically diagnose overconfidence or arrogance. **Blind Closedness** names its minimum, not the entire unfolding Concept. Its wider associations are explored in [**Questioning Blind Certainty**](questioning_blind_certainty.md).
 
-**Closedness** — the distinct P Concept anchored as *the refusal to listen*. It identifies the refusal itself, whether or not its recognition has been established; refusal remains distinguishable from limits of capacity and finite attention.
+**Closedness** — the distinct P Concept defined as *the refusal to listen*. It identifies the refusal itself, whether or not its recognition has been established; refusal remains distinguishable from limits of capacity and finite attention.
 
 *Certainty* — an ordinary-language word for regarding something as settled. It remains useful in prose and in the Epitome *Questioning Certainty*, while no separate P definition is maintained. Treating something as settled may coexist with **Blind Certainty**, but it is neither a prerequisite nor sufficient evidence of that condition.
 
@@ -215,7 +215,7 @@ Recognition of the closedness interrupts that particular blindness. It does not 
 
 Attributions of **Blind Certainty** to others remain inferential: disagreement, silence, boundaries, and the inability to inspect another's inward experience are insufficient grounds by themselves. Institutional applications concern operative practices rather than proof of a collective **Awareness**.
 
-The concept does not establish that **Blind Certainty** causes every harmful act or lies at the root of all evil. Such wider claims may be explored through Epitomes, **Saltem Hoc**, and other inquiries, but they remain further possibilities rather than consequences guaranteed by the minimal anchor.
+The concept does not establish that **Blind Certainty** causes every harmful act or lies at the root of all evil. Such wider claims may be explored through Epitomes, **Saltem Hoc**, and other inquiries, but they remain further possibilities rather than consequences guaranteed by the minimal generative pattern.
 
 **Blind Certainty** invites questions such as: What has become closed? In what respect is the closedness unnoticed? What did a preferred story exclude before its exclusions became visible? What might recognition change without requiring a change of belief? When is a boundary justified? How might a person or institution notice closedness without compelling another to agree?
 
@@ -225,6 +225,6 @@ The familiar image of a person imprisoned within a preferred interpretation illu
 
 ## Summary
 
-**Blind Certainty** begins with **an unawareness of Closedness**: its minimal dimension, **Blind Closedness**, names a refusal to listen that goes unrecognized. The familiar name also invites exploration of interpretive captivity, defensive identification, overconfidence, arrogance, apparent listening, and inward blindness. **Openness does not yet fully understand this deeper well.** It preserves the anchor while openly curating further questions, counterexamples, and possible responses, so the inquiry may continue without pretending to have reached its conclusion.
+**Blind Certainty** begins with **an unawareness of Closedness**: its minimal dimension, **Blind Closedness**, names a refusal to listen that goes unrecognized. The familiar name also invites exploration of interpretive captivity, defensive identification, overconfidence, arrogance, apparent listening, and inward blindness. **Openness does not yet fully understand this deeper well.** It preserves the generative pattern while openly curating further questions, counterexamples, and possible responses, so the inquiry may continue without pretending to have reached its conclusion.
 
 *The sky need not change for a window to be noticed.*

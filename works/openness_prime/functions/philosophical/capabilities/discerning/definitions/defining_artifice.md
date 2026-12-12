@@ -30,7 +30,7 @@ What is **Artifice**?
 
 ## The Definition Unfolded
 
-**Artifice** names a **deliberately chosen conceptual category**, here established as a [**Fiat Anchor**](../../generative/capabilities/creating/definitions/defining_fiat_anchor.md) with [**Anchored Ambiguity**](../../generative/capabilities/imagining/definitions/defining_anchored_ambiguity.md). Its anchor gives primacy to **a form as subjectively or intersubjectively encountered**, rather than requiring the inquirer to know its complete material origin in advance. This is what makes the category useful when a familiar form appears entirely [**Unchosen**](defining_the_unchosen.md) but later inquiry reveals choices that had been [**Unseen**](defining_the_unseen.md).
+**Artifice** names a **deliberately chosen conceptual category**, here established as a [**Fiat Anchor**](../../generative/capabilities/creating/definitions/defining_fiat_anchor.md) employing [**Generative Ambiguity**](../../../../generative/capabilities/imagining/definitions/defining_precise_ambiguity.md#generative-ambiguity). Its generative pattern gives primacy to **a form as subjectively or intersubjectively encountered**, rather than requiring the inquirer to know its complete material origin in advance. This is what makes the category useful when a familiar form appears entirely [**Unchosen**](defining_the_unchosen.md) but later inquiry reveals choices that had been [**Unseen**](defining_the_unseen.md).
 
 A word, picture, institutional practice, classification, map, tool, managed woodland, or inherited social role may be **Artifice**. So can the *forest-as-understood*: the recognizable form named *forest*, the sense that it is *untouched*, and the meanings an inquirer brings to that encounter. **This does not decide whether the forest's trees, soil, or ecological processes were materially manufactured by humans.** The encountered and interpreted form, its possible physical referent, and the historical causes of that referent are distinct dimensions.
 
@@ -146,7 +146,7 @@ These movements make an Artifice and its possible chosen history recognizable wi
 
 ## Naming and Usage
 
-**Artifice** — canonical P concept and, in this proposed revision, a **Fiat Anchor** with **Anchored Ambiguity** for forms recognized, inherited, organized, represented, or made through human ways of choosing and distinguishing. It includes **the form-as-presented** without asserting a complete causal history of its referent.
+**Artifice** — canonical P concept and, in this proposed revision, a **Fiat Anchor** employing **Generative Ambiguity** for forms recognized, inherited, organized, represented, or made through human ways of choosing and distinguishing. It includes **the form-as-presented** without asserting a complete causal history of its referent.
 
 *subjectively-real Artifice* — a form as experienced or organized from a particular Self's first-person standpoint. In first-person passages, *my-reality* can make the beginning explicit. This does not imply that the person deliberately created the form.
 

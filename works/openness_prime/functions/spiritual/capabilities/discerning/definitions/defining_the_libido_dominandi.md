@@ -23,7 +23,7 @@ What is **The Libido Dominandi**?
 
 *But also perhaps more?*
 
-**The Libido Dominandi**, traditionally translated as the *lust for domination*, belongs primarily to **S — Spiritual Openness**, under **Discerning**. As a [**Fiat Anchor**](../../../../generative/capabilities/creating/definitions/defining_fiat_anchor.md) with [**Anchored Ambiguity**](../../../../generative/capabilities/imagining/definitions/defining_anchored_ambiguity.md), it makes recognizable the desire to bring another [**Self**](../../../../foundational/capabilities/projecting/definitions/defining_the_self.md)'s agency under one's own direction. This desire may be discerned inwardly as well as through its possible expressions in relationships.
+**The Libido Dominandi**, traditionally translated as the *lust for domination*, belongs primarily to **S — Spiritual Openness**, under **Discerning**. As a [**Fiat Anchor**](../../../../generative/capabilities/creating/definitions/defining_fiat_anchor.md) employing [**Generative Ambiguity**](../../../../generative/capabilities/imagining/definitions/defining_precise_ambiguity.md#generative-ambiguity), it makes recognizable the desire to bring another [**Self**](../../../../foundational/capabilities/projecting/definitions/defining_the_self.md)'s agency under one's own direction. This desire may be discerned inwardly as well as through its possible expressions in relationships.
 
 In the spirit of **For I Know I Do Not Know**, this definition gives form to what Openness presently recognizes and understands about **The Libido Dominandi**. Its companion, [**Questioning The Libido Dominandi**](questioning_the_libido_dominandi.md), invites exploration of its inward beginnings, expressions, and what else it might be.
 
@@ -86,7 +86,7 @@ The desire to dominate is distinguishable from responsible holding, persuasive i
 
 ### The Self and the Desire for Power
 
-The desire may accompany fear, ambition, insecurity, pride, resentment, humiliation, attachment to a [**Preferred Story**](../../../../philosophical/capabilities/inhabiting/definitions/defining_preferred_stories.md), or the hope of protecting something cherished. These are possible relationships, not explanations established by the anchor.
+The desire may accompany fear, ambition, insecurity, pride, resentment, humiliation, attachment to a [**Preferred Story**](../../../../philosophical/capabilities/inhabiting/definitions/defining_preferred_stories.md), or the hope of protecting something cherished. These are possible relationships, not explanations established by the generative pattern.
 
 It is possible to encounter the pattern inwardly:
 
@@ -108,7 +108,7 @@ This possible reversal is central to Augustine's discussion of the *libido domin
 
 ### Blind Certainty and The Master Liar
 
-[**Blind Certainty**](../../../../philosophical/capabilities/recognizing/definitions/defining_blind_certainty.md) is anchored as *an unawareness of closedness*. It may accompany the desire to dominate when a person cannot recognize how their preferred interpretation refuses what might challenge it.
+[**Blind Certainty**](../../../../philosophical/capabilities/recognizing/definitions/defining_blind_certainty.md) is defined as *an unawareness of closedness*. It may accompany the desire to dominate when a person cannot recognize how their preferred interpretation refuses what might challenge it.
 
 A manipulator may know that a particular statement is false and deliberately use it to control, while remaining unaware of their own refusal to listen about their larger entitlement to govern. Knowing deception does not, by itself, establish **Blind Certainty**. Conversely, someone may exhibit **Blind Certainty** without desiring authority over others.
 

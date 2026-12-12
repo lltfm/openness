@@ -29,7 +29,7 @@ David Foster Wallace's blizzard parable, the Epitome *Noticing a Blind Certainty
 
 ## 1. Where Does Blind Certainty End?
 
-**Q1 — The minimum and the further dimensions.** If someone demonstrates arrogance and absolutist certainty while genuinely considering every relevant objection they encounter, should we describe their experience as a further possibility of Blind Certainty, as a related but distinct phenomenon, or as a situation in which we simply do not yet recognize the relevant blind spot? What could help us decide whether the anchor itself needs revision?
+**Q1 — The minimum and the further dimensions.** If someone demonstrates arrogance and absolutist certainty while genuinely considering every relevant objection they encounter, should we describe their experience as a further possibility of Blind Certainty, as a related but distinct phenomenon, or as a situation in which we simply do not yet recognize the relevant blind spot? What could help us decide whether the generative pattern itself needs revision?
 
 **Q2 — Refusal versus inability.** A person may sincerely want to listen yet find their attention captured by a defensive response. Is this an unchosen or habitual refusal, a limitation of capacity, a threat response, or some combination? How can the distinction be maintained without reducing an actual incapacity to a moral failing?
 
@@ -127,7 +127,7 @@ An unexpected discovery, continued disagreement, uncertainty, and no special dis
 
 ## 9. Further Encounters
 
-What new experiences, alternative interpretations, counterexamples, or changes over time could expose limits in the present anchor or in a proposed further dimension? When would a newly encountered pattern be an instance of Blind Certainty, a related phenomenon, or a reason to reconsider the existing Concept?
+What new experiences, alternative interpretations, counterexamples, or changes over time could expose limits in the present generative pattern or in a proposed further dimension? When would a newly encountered pattern be an instance of Blind Certainty, a related phenomenon, or a reason to reconsider the existing Concept?
 
 ## Naming and Further Dimensions
 
@@ -139,7 +139,7 @@ The familiar image of someone imprisoned within their own interpretation—assoc
 - How should an observer distinguish repeated behavioral exclusion from unknowable inward motives?
 - Which parts of the imprisoned-person metaphor illuminate the phenomenon, and which risk imposing a story upon someone else?
 
-These are questions about the figure and its possible dimensions, not added requirements for the anchor.
+These are questions about the figure and its possible dimensions, not added requirements for the generative pattern.
 
 ## Ethical Questions for Separate Examination
 

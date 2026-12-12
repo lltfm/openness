@@ -23,7 +23,7 @@ What is **River-Truth**?
 
 *But also perhaps more?*
 
-**River-Truth** is a **Fiat Anchor** with **Anchored Ambiguity**, expressing a **Precise Ambiguity** between the unfolding of what is and the necessarily partial forms through which it becomes recognizable. Its name does not decide whether the unfolding as experienced through Awareness can ultimately be distinguished from an unfolding independent of Awareness. What we encounter and what we make of it remain distinguishable for inquiry without presuming an unmediated view beyond every standpoint.
+**River-Truth** is a **Fiat Anchor** employing **Generative Ambiguity**, expressing **Precise Ambiguity** in distinguishing between the unfolding of what is and the necessarily partial forms through which it becomes recognizable. Its name does not decide whether the unfolding as experienced through Awareness can ultimately be distinguished from an unfolding independent of Awareness. What we encounter and what we make of it remain distinguishable for inquiry without presuming an unmediated view beyond every standpoint.
 
 In this definition, **River-Truth** names the unfolding; an expressed *truth* is a situated understanding of that unfolding, given recognizable form through words, definitions, observations, models, or other representations. Truths may be accurate and useful for their purposes without finally containing River-Truth. They can be examined, refined, and revised as what is encountered, the standpoint, or the form itself changes.
 
@@ -101,7 +101,7 @@ A familiar form may cease to fit what it once helped us recognize. **Returning t
 
 **Experiential Derivation** makes this return more examinable. It traces a Concept's identifying meaning through recognizable experiential beginnings and the abstractions, projections, and chosen boundaries developed from them. A reader may revisit the derivation through their own experiences and ask: *What can I recognize? What has been added or assumed? What does this form illuminate? What may it have missed? Does its application still fit?*
 
-The reader's encounter may support the established form, reveal a limitation, suggest a different derivation, or expose a question that cannot yet be answered. Returning does not guarantee a standpoint free of interpretation, nor does it require revision whenever a novel possibility is imagined. **Self-Honesty**, **Discernment**, and **Suspending Judgment** keep both fidelity and limits available for examination. Where a Concept's identifying meaning needs to change, **Conceptual Revision** permits a deliberate new form rather than an unnoticed shift in its anchor.
+The reader's encounter may support the established form, reveal a limitation, suggest a different derivation, or expose a question that cannot yet be answered. Returning does not guarantee a standpoint free of interpretation, nor does it require revision whenever a novel possibility is imagined. **Self-Honesty**, **Discernment**, and **Suspending Judgment** keep both fidelity and limits available for examination. Where a Concept's identifying meaning needs to change, **Conceptual Revision** permits a deliberate new form rather than an unnoticed shift in its identifying meaning.
 
 This relationship also illuminates **The Shadow of TWIL**, **The Rendering of TWIL's Shadow**, and **The Faithful Rendering**. An encounter can become recognizable through a rendering that preserves, selects, or adds interpretation. Faithfulness seeks to honor what is recognizable while distinguishing experience, inference, imagination, preference, and justification. A rendering can be returned to its experiential relationships and reconsidered when further encounter reveals something it left out or misrepresented. River-Truth names neither the rendering nor its supposed source as a final possession of understanding.
 
@@ -157,13 +157,13 @@ The unresolved relationships among independent reality, Awareness, identity acro
 
 ## Conceptual Dependencies
 
-The recognizable experience of change while a familiar name remains useful offers a beginning without demanding prior mastery of Openness's other Concepts. **Fiat Form**, **Fiat Anchor**, **Anchored Ambiguity**, **Precise Ambiguity**, **Experiential Derivation**, **Ish-ness**, **Dimensionalization**, **Perspectivity**, **Discernment**, and **The Mystery** develop different aspects of the relationship. Their relevance does not make each a definitional prerequisite.
+The recognizable experience of change while a familiar name remains useful offers a beginning without demanding prior mastery of Openness's other Concepts. **Fiat Form**, **Fiat Anchor**, **Generative Ambiguity**, **Precise Ambiguity**, **Experiential Derivation**, **Ish-ness**, **Dimensionalization**, **Perspectivity**, **Discernment**, and **The Mystery** develop different aspects of the relationship. Their relevance does not make each a definitional prerequisite.
 
 ## Relationship to Openness
 
 **F — Foundational Openness.** **My Awareness**, **My Self**, and **My Self-Confession of Not-Knowing** provide first-person beginnings for recognizing something while acknowledging that its meaning remains incomplete. **The Mystery** can be encountered within and beyond familiar experience without requiring a completed explanation.
 
-**G — Generative Openness.** **Fiat Form** and **Fiat Anchor** create and maintain recognizable conceptual forms; **Anchored Ambiguity** preserves compatible further meanings. **Experiential Derivation** and **Experiential Re-Imagining** can return a form to the experience through which it becomes recognizable. **Precise Ambiguity**, **Ish-ness**, **Dimensionalization**, and **Recursive Becoming** support the examination and development of its boundaries and possibilities.
+**G — Generative Openness.** **Fiat Form** and **Fiat Anchor** create and maintain recognizable conceptual forms; **Generative Ambiguity** preserves compatible further meanings. **Experiential Derivation** and **Experiential Re-Imagining** can return a form to the experience through which it becomes recognizable. **Precise Ambiguity**, **Ish-ness**, **Dimensionalization**, and **Recursive Becoming** support the examination and development of its boundaries and possibilities.
 
 **P — Philosophical Openness.** River-Truth primarily belongs to P because it invites stepping back from the identification of a word, model, or preferred interpretation with everything it seeks to name. **Discernment** examines the ongoing fit of these forms; **Suspending Judgment** preserves revisability. **Blind Certainty** and **Closedness** may obscure or prevent encounters with their limits.
 

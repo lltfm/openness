@@ -7,13 +7,13 @@ Status: needs review
 
 # The Playspace
 
-## Fiat Anchored Ambiguity
+## Saltem Hoc
 
 **The Playspace — At least this: a bounded, mutually recognized encounter in which participants uphold restraint from harm and may explore, enact, or create possibilities together without requiring those possibilities to become literal transactions between them. But perhaps more?**
 
 ## Foundational Definition
 
-**The Playspace** is a Fiat Anchored Ambiguity within the Transcendent Function of Openness (T), naming a recognizable container of shared participation in which imaginative, exploratory, expressive, or improvisational possibilities may develop under a mutual commitment to restraint from harm.
+**The Playspace** is a chosen conceptual form employing Generative Ambiguity within the Transcendent Function of Openness (T), naming a recognizable container of shared participation in which imaginative, exploratory, expressive, or improvisational possibilities may develop under a mutual commitment to restraint from harm.
 
 The Playspace permits participants to enter an activity whose possibilities are not fully determined in advance while maintaining boundaries that distinguish the activity from ordinary transactions and their consequences.
 
@@ -379,7 +379,7 @@ Its cultivation may permit forms of encounter, imagination, creation, and relati
 
 No Transcendence is guaranteed.
 
-The anchor invites questions such as:
+The generative pattern invites questions such as:
 
 What establishes the container? Do the participants recognize and accept its bounds? How is restraint from harm maintained? Which actions belong to play, and which would become literal transactions? What happens when a participant wishes to stop? What freedom becomes available through the boundaries? What possibilities arise between participants that neither could have anticipated? What might an encounter reveal about TWIL? What further creation or becoming may follow?
 

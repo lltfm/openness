@@ -125,7 +125,7 @@ The derivation does not imply that all readers react in the same way or that not
 
 **Authorial intent versus observed effect.** The meaning a reader draws from a passage may differ from what its author intended. Evidence for intent and evidence for reader response are separate inquiries.
 
-**Perspective classification versus ethical classification.** Calling a passage *unbound* or *imposed* describes features as interpreted by an analyst; calling it *propaganda*, *fair*, *deceptive*, or *responsible* introduces a contestable judgment beyond the anchor. Both may be open to alternative analyses.
+**Perspective classification versus ethical classification.** Calling a passage *unbound* or *imposed* describes features as interpreted by an analyst; calling it *propaganda*, *fair*, *deceptive*, or *responsible* introduces a contestable judgment beyond the identifying meaning. Both may be open to alternative analyses.
 
 **Intersubjectivity versus consensus.** A standpoint can be offered by one writer and subsequently shared, debated, or revised. Many collective accounts develop through durable consensus; the concept of intersubjectivity does not require unanimity.
 
@@ -193,7 +193,7 @@ A friend tells me of a presence they interpret spiritually. I directly encounter
 
 **Perspectivity**, and its analytical sub-concept **Perspectival Dimensionalization**, do not promise full visibility into unconscious processing, complete control over spontaneous representation, or access to a standpoint outside [**My Awareness**](../../foundational/capabilities/becoming_open/definitions/defining_my_awareness.md). Nor does it establish that a perspective shift is malicious, that an account is false, or that a referent is imaginary.
 
-The named operation describes an analytical possibility within a broader phenomenon. The choice to apply it, the value of disclosure, the ethics of persuasion, and the consequences of accepting or declining accounts are examined in [**The Ethics of Perspectivity**](../ethics/the_ethics_of_perspectivity.md). Openness's specific publication conventions belong in the writing guidelines, not as membership criteria in this concept's anchor.
+The named operation describes an analytical possibility within a broader phenomenon. The choice to apply it, the value of disclosure, the ethics of persuasion, and the consequences of accepting or declining accounts are examined in [**The Ethics of Perspectivity**](../ethics/the_ethics_of_perspectivity.md). Openness's specific publication conventions belong in the writing guidelines, not as membership criteria in this concept's identifying meaning.
 
 ## Summary
 

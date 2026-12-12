@@ -146,7 +146,7 @@ These records may change as files evolve. They distinguish **who contributed to 
 
 Openness begins with [**Not-Knowing**](functions/foundational/capabilities/projecting/definitions/defining_not_knowing.md)—the recognition that our understanding remains incomplete—and [**The Mystery**](functions/foundational/capabilities/projecting/definitions/defining_the_mystery.md)—what remains unknown or incompletely understood. Uncertainty is a permanent part of embodied life. We can know much, develop strong evidence-informed preferences, and act responsibly while remaining receptive to what we may yet discover.
 
-Through [**Discernment**](functions/philosophical/capabilities/discerning/definitions/defining_discernment.md), Openness examines evidence, explores possibilities, and distinguishes experience from its interpretation. Scientific, spiritual, and other perspectives remain available for inquiry, with confidence guided by their respective grounds. 
+Through [**Discernment**](functions/philosophical/capabilities/discerning/definitions/defining_discernment.md), Openness examines evidence, explores possibilities, and distinguishes experience from its interpretation. Scientific, spiritual, and other perspectives remain available for inquiry, with confidence guided by their respective grounds.
 
 Through [**Suspending Judgment**](functions/philosophical/capabilities/becoming/definitions/defining_suspending_judgment.md), Openness develops and examines preferences, even overwhelmingly well-supported ones, without requiring an epistemic decision among possibilities. When life requires a decision, we may decide and act firmly; when the need has passed, we may un-decide and return to Openness.
 

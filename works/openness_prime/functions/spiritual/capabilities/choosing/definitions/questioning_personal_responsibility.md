@@ -138,10 +138,10 @@ How might accepting help express agency rather than diminish it? What responsibi
 ## Questions About the Foundational Definition
 
 - Is Personal Responsibility best understood as **responsibility for available choices**, or more deeply as **the first-person undertaking of cultivating the possibility of choosing**?
-- Does the current anchor distinguish sufficiently between **the ability to choose an interpretation** and **the ability to investigate one without choosing its outcome**?
+- Does the current identifying meaning distinguish sufficiently between **the ability to choose an interpretation** and **the ability to investigate one without choosing its outcome**?
 - Is responsibility primarily an ethical commitment, an experienced capacity, or a Precise Ambiguity between the two?
 - Are thinking, expression, and aspiring the right three dimensions, or is an essential dimension missing?
-- Should the minimum include action already taken and its consequences, or can those remain developments of the first-person anchor?
+- Should the minimum include action already taken and its consequences, or can those remain developments of the first-person identifying meaning?
 - Does the language of *sovereignty* illuminate the Concept, or might it mislead readers into assuming unrestricted command over the Self?
 - What would constitute a counterexample to the claim that some first-person agency may remain possible even under profound constraint?
 
@@ -161,7 +161,7 @@ The exercise need not produce a verdict. It can reveal a choice, a constraint, a
 
 ## Ethical Commitments for Separate Examination
 
-The choices and responses explored here need not be settled by the Concept's defining anchor. [**The Ethics of Choosing**](../../../../philosophical/ethics/the_ethics_of_choosing.md) and [**The Ethics of Allowing**](../../../../philosophical/ethics/the_ethics_of_allowing.md) articulate Openness's separately adopted preferences, including responsible boundaries, coercion, available agency, and Nonimposition. Readers remain free to examine or reject those commitments.
+The choices and responses explored here need not be settled by the Concept's defining identifying meaning. [**The Ethics of Choosing**](../../../../philosophical/ethics/the_ethics_of_choosing.md) and [**The Ethics of Allowing**](../../../../philosophical/ethics/the_ethics_of_allowing.md) articulate Openness's separately adopted preferences, including responsible boundaries, coercion, available agency, and Nonimposition. Readers remain free to examine or reject those commitments.
 
 ## Continuing Question
 

@@ -21,7 +21,7 @@ In the spirit of **For I Know I Do Not Know**, this document explores questions 
 - How do language, imagination, fear, desire, social organization, and imperfect understanding participate differently in the persistence of deception?
 - Can a person live without intentionally lying while unwittingly sustaining misleading stories?
 - What forms of evidence or future experience might lead a reader to question, refine, or relinquish this expectation?
-- If we discovered a society with very little deliberate lying, which parts of the anchor would remain recognizable?
+- If we discovered a society with very little deliberate lying, which parts of the generative pattern would remain recognizable?
 - Does being human entail the capacity to deceive, the inevitability of being deceived, or only the possibility of both?
 
 ## Questioning the Preferential Inhabitation
@@ -172,11 +172,11 @@ A family or institution continues to use an old term after its use in the wider 
 ## Questions About the Foundational Definition
 
 - Does the Concept principally name the persistence of deception, our vulnerability to it, our participation in it, or their relationship?
-- Does the current anchor sufficiently distinguish lies and deception from mistakes and incomplete but faithful accounts?
+- Does the current generative pattern sufficiently distinguish lies and deception from mistakes and incomplete but faithful accounts?
 - Is unrecognized participation essential to this Concept, or one important further dimension?
 - What must be added, if anything, to make deliberate deception we ourselves practice recognizable?
-- How can the chosen expectation of enduring deception remain a [**Preferential Inhabitation**](../../../../philosophical/capabilities/inhabiting/definitions/defining_preferential_inhabitation.md) without becoming a necessary empirical condition of the minimum anchor?
-- Which counterexample would show that the anchor has become too broad or too narrow?
+- How can the chosen expectation of enduring deception remain a [**Preferential Inhabitation**](../../../../philosophical/capabilities/inhabiting/definitions/defining_preferential_inhabitation.md) without becoming a necessary empirical condition of the minimum generative pattern?
+- Which counterexample would show that the generative pattern has become too broad or too narrow?
 
 ## Returning to Experience
 

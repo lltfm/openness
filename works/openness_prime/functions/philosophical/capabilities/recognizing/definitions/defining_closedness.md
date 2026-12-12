@@ -25,11 +25,11 @@ What is **Closedness**?
 
 *But also perhaps more?*
 
-**Closedness** is a **Fiat Anchor** expressed through **Anchored Ambiguity**. Its minimal meaning identifies a refusal of receptive attention: a person, group, or operative practice **does not permit something relevant to be heard, received, considered, or encountered as a live possibility**. The refusal may be explicit, deliberate, automatic, habituated, defensive, or sustained through social arrangements. It may be recognized or unrecognized, justified or unjustified, momentary or enduring. These differences matter profoundly, but none is built into the minimal anchor.
+**Closedness** is a **Fiat Anchor** employing **Generative Ambiguity**, expressed through **Saltem Hoc**. Its minimal meaning identifies a refusal of receptive attention: a person, group, or operative practice **does not permit something relevant to be heard, received, considered, or encountered as a live possibility**. The refusal may be explicit, deliberate, automatic, habituated, defensive, or sustained through social arrangements. It may be recognized or unrecognized, justified or unjustified, momentary or enduring. These differences matter profoundly, but none is built into the minimal generative pattern.
 
 **Listening** here includes both inward and outward receptivity. Outward listening may concern another person's words, an unwelcome question, evidence, a changed circumstance, or the response of the world to what we have done. Inward listening may concern feeling, memory, bodily experience, fear, intuition, or a reaction we would prefer to dismiss. Listening is the availability of encounter, **not a requirement to agree, give equal weight to all claims, or continuously entertain every possibility**.
 
-The anchor works at two especially important scales. In **personal closedness**, a person refuses to listen in some respect. In **social closedness**, the refusal is sustained through shared expectations, practices, threats, or sanctions that keep questions and perspectives from being safely heard or discussed within a community. Social closedness need not imply that every member inwardly refuses to listen: a rule that punishes people for asking a question can close a community's opportunities for listening even if those enforcing the rule understand the question perfectly well.
+The generative pattern works at two especially important scales. In **personal closedness**, a person refuses to listen in some respect. In **social closedness**, the refusal is sustained through shared expectations, practices, threats, or sanctions that keep questions and perspectives from being safely heard or discussed within a community. Social closedness need not imply that every member inwardly refuses to listen: a rule that punishes people for asking a question can close a community's opportunities for listening even if those enforcing the rule understand the question perfectly well.
 
 **Openness does not prescribe one fixed degree of openness.** An embodied life requires finite attention, preferences, choices, boundaries, and decisive action, often with incomplete information. In undertaking action, a person may deliberately refuse further consideration of some alternatives for the time needed to act. Such **acknowledged, temporary closedness** can serve a practical purpose within **The Transformative Cycle of Openness**. Whether and when to return to listening remains a question for situated **Discernment**.
 
@@ -61,7 +61,7 @@ Sometimes a refusal is unmistakable: a person explicitly declines to hear a ques
 
 The difficulty also arises inwardly. I may notice myself listening to another person while turning away from an unwelcome feeling, memory, fear, or assumption within my own life. Before I recognize that possible refusal, I may encounter only indirect signs such as repeated avoidance or unexpected defensiveness. The meaning of those signs remains open to examination.
 
-A further question concerns the boundary between **refusal and inability**. The anchor remains *the refusal to listen* and does not automatically classify fatigue, disability, or limits of capacity as refusal. Yet people sometimes report wanting to listen while a defensive or deeply habituated pattern seems to prevent receptive attention. Whether and how to describe such a pattern as unchosen functional refusal, inability, or something else is a **live inquiry**, not a revision silently introduced into this anchor.
+A further question concerns the boundary between **refusal and inability**. The generative pattern remains *the refusal to listen* and does not automatically classify fatigue, disability, or limits of capacity as refusal. Yet people sometimes report wanting to listen while a defensive or deeply habituated pattern seems to prevent receptive attention. Whether and how to describe such a pattern as unchosen functional refusal, inability, or something else is a **live inquiry**, not a revision silently introduced into this generative pattern.
 
 These questions are developed in a companion **[Inquiry into Blind Certainty](../inquiries/questioning_blind_certainty.md)**, where possible indicators, competing interpretations, and methods of engagement may be explored without becoming settled definitions.
 
@@ -75,7 +75,7 @@ A person may be receptive in many respects and closed in one. They may listen ca
 
 ### Recognized closedness and Blind Certainty
 
-**Closedness**, **Blind Closedness**, and **Blind Certainty** should be distinguished. Closedness concerns **the refusal to listen**. Blind Closedness concerns **unawareness of that refusal** and identifies the minimum anchor of Blind Certainty. The broader Blind Certainty inquiry may consider apparent listening, defensive identification, and overconfident self-regard. A person can deliberately close attention to additional alternatives while completing a task; that is recognized Closedness. A person who sincerely believes they are listening while automatically excluding a relevant challenge may be exhibiting Blind Closedness.
+**Closedness**, **Blind Closedness**, and **Blind Certainty** should be distinguished. Closedness concerns **the refusal to listen**. Blind Closedness concerns **unawareness of that refusal** and identifies the minimum generative pattern of Blind Certainty. The broader Blind Certainty inquiry may consider apparent listening, defensive identification, and overconfident self-regard. A person can deliberately close attention to additional alternatives while completing a task; that is recognized Closedness. A person who sincerely believes they are listening while automatically excluding a relevant challenge may be exhibiting Blind Closedness.
 
 Becoming aware of a specific refusal interrupts that particular blindness, even if the refusal continues. A person may say, *I recognize that I am unable or unwilling to hear this now.* Such recognition need not determine whether the refusal is justified. It makes the limitation available for examination, a possible change of course, or a later return.
 
@@ -101,7 +101,7 @@ This must be distinguished from a community **punishing or coercively preventing
 
 ### Social closedness: refusing the space in which listening can occur
 
-**Social Closedness** expresses the anchor at the level of a community's shared life. A group, institution, family, profession, or state may organize itself so that a question cannot safely be raised, an account cannot be heard without retaliation, or people are discouraged from considering an alternative before its evidence is examined.
+**Social Closedness** expresses the generative pattern at the level of a community's shared life. A group, institution, family, profession, or state may organize itself so that a question cannot safely be raised, an account cannot be heard without retaliation, or people are discouraged from considering an alternative before its evidence is examined.
 
 This is a refusal to listen **in a social or operative sense**: structures of permission, authority, fear, shame, incentive, and punishment close the **space for listening**, even where some individuals would willingly listen privately. Some participants may recognize the suppression and deliberately maintain it. Others may have so internalized the norm that the exclusion is scarcely noticeable to them. No unified collective **Awareness** is required for a social practice to exhibit Closedness.
 
@@ -111,7 +111,7 @@ This is a refusal to listen **in a social or operative sense**: structures of pe
 
 The concept of **Closedness** describes the refusal to listen; it does not, by itself, determine the ethics of that refusal. A personal protective boundary, a temporary concentration on an action, and an institutional punishment for asking a question can all narrow listening while differing profoundly in purpose, agency, power, and consequence.
 
-**Openness's chosen ethical response**—including its rejection of social punishment for mere expression, the freedom to decline a conversation, and its use of separately defined **[Openness Containers](../../relating/definitions/defining_openness_container.md)** for Heretica and more difficult expression—is developed in **[The Ethics of Closedness](../../../ethics/the_ethics_of_closedness.md)**. These positions are offered for separate examination and voluntary adoption; they are not extra premises of the minimal anchor.
+**Openness's chosen ethical response**—including its rejection of social punishment for mere expression, the freedom to decline a conversation, and its use of separately defined **[Openness Containers](../../relating/definitions/defining_openness_container.md)** for Heretica and more difficult expression—is developed in **[The Ethics of Closedness](../../../ethics/the_ethics_of_closedness.md)**. These positions are offered for separate examination and voluntary adoption; they are not extra premises of the minimal generative pattern.
 
 ### Listening, evidence, and preferred stories
 
@@ -143,7 +143,7 @@ Recognition, examination, and return are possible developments, not necessary st
 
 **Closedness versus openness.** Closedness refuses listening in a relevant respect; lowercase *openness* names a quality or degree of receptivity. **Openness**, the developing system and posture, permits temporary recognized Closedness where embodied action or boundaries call for it, while inviting return.
 
-**Closedness versus Blind Closedness and Blind Certainty.** Closedness is the refusal to listen. **Blind Closedness** is an unawareness of that refusal: the minimum anchor of **Blind Certainty**, whose further possible dimensions remain under inquiry. Recognition of a particular refusal ends the blindness concerning that refusal without requiring that the refusal cease or that all other limitations become known.
+**Closedness versus Blind Closedness and Blind Certainty.** Closedness is the refusal to listen. **Blind Closedness** is an unawareness of that refusal: the minimum generative pattern of **Blind Certainty**, whose further possible dimensions remain under inquiry. Recognition of a particular refusal ends the blindness concerning that refusal without requiring that the refusal cease or that all other limitations become known.
 
 **Closedness versus ordinary certainty.** A settled conviction may coexist with genuine listening. A person may also refuse listening without feeling certain about anything. **Certainty** remains an ordinary-language term; Closedness and Blind Certainty do not depend upon a separately reified Certainty concept.
 
@@ -169,15 +169,15 @@ Recognition, examination, and return are possible developments, not necessary st
 
 **Nonimposition versus compulsory listening.** Giving the world latitude raises different questions about someone's freedom to decline an encounter and a group's effort to prevent willing discussion. Openness's preferred answer is presented in **The Ethics of Closedness**.
 
-**Closedness versus a moral diagnosis.** The anchor describes a recognizable relation, not a complete verdict about someone's intelligence, personality, humility, truthfulness, goodness, or worth.
+**Closedness versus a moral diagnosis.** The generative pattern describes a recognizable relation, not a complete verdict about someone's intelligence, personality, humility, truthfulness, goodness, or worth.
 
 ## Relationship to Openness
 
 **G — Generative Openness.** **Closedness** may restrict which forms, interpretations, and questions become available for creation. **The Lens of Openness**, **Perspective-Taking**, **Saltem Hoc**, and **Transformative Inquiry** can make excluded possibilities recognizable. **Self-Honesty** and **Nonimposition** inform whether a creator is openly inviting inquiry or forcing a preferred response. Practical creative decisions may require recognized Closedness to complete a work.
 
-**P — Philosophical Openness.** **Closedness** belongs in **P — Philosophical Openness** with **Blind Certainty** and **Heretica**. It gives a minimal descriptive anchor to refusals of listening while allowing **Discernment**, **Suspending Judgment**, **Epistemic Groundedness**, **Preferred Stories**, and **The Philomath** to examine their reasons and consequences. The former separate **Certainty** definition is unnecessary to this relationship.
+**P — Philosophical Openness.** **Closedness** belongs in **P — Philosophical Openness** with **Blind Certainty** and **Heretica**. It gives a minimal descriptive generative pattern to refusals of listening while allowing **Discernment**, **Suspending Judgment**, **Epistemic Groundedness**, **Preferred Stories**, and **The Philomath** to examine their reasons and consequences. The former separate **Certainty** definition is unnecessary to this relationship.
 
-**S — Spiritual Openness.** **Closedness** may be recognized through inward listening, protective boundaries, difficulty with the unchosen, and the practice of **Holding Yet Not Clinging**. **Love**, preferentially anchored as *attention given freely*, can include the freedom to give or withhold one's attention; neither the anchor nor the practice requires surrendering to harm.
+**S — Spiritual Openness.** **Closedness** may be recognized through inward listening, protective boundaries, difficulty with the unchosen, and the practice of **Holding Yet Not Clinging**. **Love**, preferentially inhabited as *attention given freely*, can include the freedom to give or withhold one's attention; neither the generative pattern nor the practice requires surrendering to harm.
 
 **T — Transcendent Openness.** Relations with other people, possible entities, and **That Which Is Larger** may reveal the limitations of an established **Rendering**. **Closedness** may occur when further encounter is refused. Respect for another's autonomy also includes their right to decline a relationship, interpretation, or invitation.
 
@@ -185,13 +185,13 @@ Recognition, examination, and return are possible developments, not necessary st
 
 ## Naming and Usage
 
-**Closedness** — canonical P name for the anchored concept *the refusal to listen*. Use the ordinary lowercase word when formal identification is unnecessary.
+**Closedness** — canonical P name for the defined concept *the refusal to listen*. Use the ordinary lowercase word when formal identification is unnecessary.
 
 **Personal Closedness** — a descriptive dimensionalization of Closedness in a person's inward or outward listening, not a second concept.
 
-**Social Closedness** — a descriptive dimensionalization of Closedness in the practices, expectations, penalties, or rules through which a community refuses or prevents listening, not a second independent anchor.
+**Social Closedness** — a descriptive dimensionalization of Closedness in the practices, expectations, penalties, or rules through which a community refuses or prevents listening, not a second independent generative pattern.
 
-**Blind Certainty** — distinct P concept anchored as *an unawareness of closedness* and open to wider inquiry into interpretive captivity, defensive certainty, and apparent listening. **Blind Closedness** names its minimal dimension, **not** an official synonym.
+**Blind Certainty** — distinct P concept defined as *an unawareness of closedness* and open to wider inquiry into interpretive captivity, defensive certainty, and apparent listening. **Blind Closedness** names its minimal dimension, **not** an official synonym.
 
 **Heretica** — a distinct P concept identifying ideas whose discussion may attract credible social punishment in a specific community. The term names a socially risky subject, not an endorsement of its factual truth.
 
@@ -213,7 +213,7 @@ A person repeatedly interrupts a friend after hearing the first few words of a d
 
 ### Example — An acknowledged protective boundary
 
-Someone ends a conversation after repeated threats. They recognize that they are refusing further listening and choose to protect themselves. The recognized refusal may be Closedness in the anchored sense and still be a justified expression of agency and Nonimposition. Nothing in the definition requires reopening the unsafe conversation.
+Someone ends a conversation after repeated threats. They recognize that they are refusing further listening and choose to protect themselves. The recognized refusal may be Closedness in the defined sense and still be a justified expression of agency and Nonimposition. Nothing in the definition requires reopening the unsafe conversation.
 
 ### Example — Deciding in an emergency
 
@@ -241,13 +241,13 @@ Members of a community openly dispute an unpopular interpretation, criticizing i
 
 ## Boundary
 
-**Closedness** is anchored in **the refusal to listen**. It can be personal or social; recognized or unrecognized; deliberate, automatic, or sustained by practices; temporary or enduring; protective, practical, or oppressive. These differences remain available for examination without being inserted as extra necessary conditions of the anchor.
+**Closedness** is defined through **the refusal to listen**. It can be personal or social; recognized or unrecognized; deliberate, automatic, or sustained by practices; temporary or enduring; protective, practical, or oppressive. These differences remain available for examination without being inserted as extra necessary conditions of the generative pattern.
 
 The definition does not turn ordinary limited attention into culpable refusal, convert an inferred mental state into directly observed fact, demand equal regard for all interpretations, or require any individual to listen endlessly or remain in an unsafe encounter. The evaluation of boundaries, consent, and responsible action under incomplete inquiry is developed within Openness and further addressed in **The Ethics of Closedness**.
 
 **The Ethics of Closedness** sets out Openness's particular commitments regarding speech, social punishment, consenting participants, and the support of persecuted speakers. Those choices can be accepted or rejected separately from the descriptive meaning of **Closedness**, and do not determine the truth of a socially punished idea or the mental state of an entire community.
 
-A recognition of Closedness may invite a return to listening. Where the refusal was recognized all along, no Blind Certainty need have occurred. Where Closedness remains justified, return may involve keeping the boundary while releasing an unnecessary claim that its guiding interpretation is final. The anchor never settles on its own which action the individual must take.
+A recognition of Closedness may invite a return to listening. Where the refusal was recognized all along, no Blind Certainty need have occurred. Where Closedness remains justified, return may involve keeping the boundary while releasing an unnecessary claim that its guiding interpretation is final. The generative pattern never settles on its own which action the individual must take.
 
 ## Summary
 

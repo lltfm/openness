@@ -75,11 +75,11 @@ An AI-generated or edited file is **a proposed revision until reviewed and accep
 
 Distinguish approved canonical files, proposed revisions, illustrative works, notes, and `historica` material. A file's directory, capitalization, or resemblance to a definition does not automatically confer canonical status. Historic drafts may preserve retired ideas; do not silently import them into current definitions.
 
-Update only the material authorized by the task. For substantive changes, identify what was retained, relocated, condensed, or revised. Where names, anchors, dependencies, classifications, or Method statuses change, document the implications for linked files. Do not assume that the latest conversational draft supersedes a separately approved file unless the originator says so.
+Update only the material authorized by the task. For substantive changes, identify what was retained, relocated, condensed, or revised. Where names, identifying meanings, dependencies, classifications, or Method statuses change, document the implications for linked files. Do not assume that the latest conversational draft supersedes a separately approved file unless the originator says so.
 
 ### 3. Single Canonical Home for Each Independent Concept
 
-Prefer **one canonical definition per independently stewarded concept**. Named internal distinctions belong in their parent concept's definition unless an explicit decision establishes independent stewardship. A later explanation, glossary, essay, or didactic paraphrase may point to that home without creating a competing anchor.
+Prefer **one canonical definition per independently stewarded concept**. Named internal distinctions belong in their parent concept's definition unless an explicit decision establishes independent stewardship. A later explanation, glossary, essay, or didactic paraphrase may point to that home without creating a competing identifying meaning.
 
 Where two actual files appear to define the same concept—such as the listed G and P versions of **Nonimposition**—**do not silently choose a canonical destination**. Flag the ambiguity for originator review; if a provisional link is authorized, disclose its status. Do not infer that a related term has its own file simply because its name is capitalized.
 
@@ -113,7 +113,7 @@ Quotation and Prelude/Coda exclusions are intentional: preserve a reader's encou
 
 **Link a term once at its first useful occurrence in a paragraph or tightly connected passage.** When it repeats almost immediately, leave the next occurrence unlinked—for example, in “**The Mind** — Let **The Mind** be at least ...”, link the first name, not the second. A later section or substantially separate discussion may link the name again where navigation would help. There is no rigid once-per-document quota.
 
-Avoid link density that makes writing harder to read. Prefer an exact-name link over linking an entire clause or an adjacent explanatory phrase. Links support navigation; **they do not endorse the truth of a speculative referent or authorize a new interpretation of an anchor**.
+Avoid link density that makes writing harder to read. Prefer an exact-name link over linking an entire clause or an adjacent explanatory phrase. Links support navigation; **they do not endorse the truth of a speculative referent or authorize a new interpretation of an identifying meaning**.
 
 ### 4. Path Resolution and Migration
 
@@ -135,9 +135,9 @@ An internal term's section makes it linkable and independently locatable **witho
 
 ### 1. Affirm Meaning and Welcome Compatible Possibilities
 
-Begin by making the subject positively recognizable. Where speculation is compatible with an established anchor, **present it as an available avenue of contemplation or investigation**, not solely as something the definition fails to establish. Then distinguish what is established from what remains inferred, imagined, or unsettled. This is **Affirmative Hospitality Before Negation**, an editorial orientation rather than a compulsory Method.
+Begin by making the subject positively recognizable. Where speculation is compatible with an established identifying meaning, **present it as an available avenue of contemplation or investigation**, not solely as something the definition fails to establish. Then distinguish what is established from what remains inferred, imagined, or unsettled. This is **Affirmative Hospitality Before Negation**, an editorial orientation rather than a compulsory Method.
 
-Distinguish **not required**, **not established**, and **excluded**. A proposed interpretation may fit an anchor but lack evidence; another may fail the anchor and require separate inquiry or explicit revision. Do not create false equivalence between well-supported knowledge and merely possible accounts. Use explicit negative boundaries where they protect meaning, safety, or honest attribution, but avoid repeating them so often that they read as ontological verdicts.
+Distinguish **not required**, **not established**, and **excluded**. A proposed interpretation may fit an identifying meaning but lack evidence; another may fail the identifying meaning and require separate inquiry or explicit revision. Do not create false equivalence between well-supported knowledge and merely possible accounts. Use explicit negative boundaries where they protect meaning, safety, or honest attribution, but avoid repeating them so often that they read as ontological verdicts.
 
 ### 2. Use Writing Conventions Without Flattening Meaning
 
@@ -164,7 +164,7 @@ Before proposing a new or revised document:
 5. **Verify paths.** Are Markdown links source-relative, exact-name, appropriately spaced, and aimed at actual canonical files or verified parent-section anchors? Have `.txt` migration targets been flagged?
 6. **Protect special text.** Are quotations, Markdown tables, section titles, Prelude/Coda, fenced code, image alt text, and existing links free of inappropriate term links?
 7. **Respect provenance.** Have existing metadata and originator-managed records been preserved without invented headers, timestamps, approval, or authorship?
-8. **Review consequences.** Are renamed files, changed anchors, internal-heading links, broken references, and unresolved dual homes recorded for stewardship review?
+8. **Review consequences.** Are renamed files, changed identifying meanings, internal-heading links, broken references, and unresolved dual homes recorded for stewardship review?
 
 ## Governing Standard
 

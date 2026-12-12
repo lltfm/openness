@@ -56,7 +56,7 @@ The **vital darkness of the sky** imagines a night revealing stars that daylight
 
 ## Love, the Noble Heart, and Embodied Aspiration
 
-**Love** has the minimal conceptual anchor **attention given freely**, with further possibilities that may include compassion, intimacy, benevolence, devotion, and Grace. Attention alone does not prove benign intention: deception can also involve close attention. **Aspiration to Love** is Self's freely chosen orientation toward developing loving attention, including toward experiences it cannot presently approach lovingly. It is not a demand to like everything, condone cruelty, forgive, reconcile, or remain in danger.
+**Love** has the minimal generative pattern **attention given freely**, with further possibilities that may include compassion, intimacy, benevolence, devotion, and Grace. Attention alone does not prove benign intention: deception can also involve close attention. **Aspiration to Love** is Self's freely chosen orientation toward developing loving attention, including toward experiences it cannot presently approach lovingly. It is not a demand to like everything, condone cruelty, forgive, reconcile, or remain in danger.
 
 **The Noble Heart** personifies this aspiration while remaining fallible and vulnerable to self-deception. **The Reflexive Fruit of Love** invites attention to the frightened, grieving, or outraged Self responding to suffering, without requiring Love for the harmful act itself. **Ruthless Love**, **Impossible Desire**, and **Necessary Disappointment** explore attention that encounters unwelcome truths, impossible demands, and the limits of what can be restored; none turns suffering into a required spiritual achievement.
 
@@ -146,15 +146,15 @@ S is **not a universal moral code or compulsory spiritual path**. It asks what *
 
 # Definition backlog — Spiritual Openness
 
-**Purpose:** An index of S terms, interpretive distinctions, and provisional possibilities, **not** an instruction to reify them all. Many already have substantive descriptions in the integrated summary; **“Developed” means developed in the corpus, *not* that a final canonical S definition has been approved**. **“Provisional”** means a useful named anchor or candidate warranting further work. **“Cross-functional”** means a term also has important P or G applications; define its distinctive S reading only where it adds something. The final section lists concepts **to reference, not duplicate**.
+**Purpose:** An index of S terms, interpretive distinctions, and provisional possibilities, **not** an instruction to reify them all. Many already have substantive descriptions in the integrated summary; **“Developed” means developed in the corpus, *not* that a final canonical S definition has been approved**. **“Provisional”** means a useful named meaning or candidate warranting further work. **“Cross-functional”** means a term also has important P or G applications; define its distinctive S reading only where it adds something. The final section lists concepts **to reference, not duplicate**.
 
-These are compact **meaning anchors**, not automatically Epitomes or canonical definitions. When fuller definitions are justified, preserve epistemic status, central distinctions, examples, and important boundaries; avoid imposing a Saltem Hoc structure where it does not naturally fit.
+These are compact **working meanings**, not automatically Epitomes or canonical definitions. When fuller definitions are justified, preserve epistemic status, central distinctions, examples, and important boundaries; avoid imposing a Saltem Hoc structure where it does not naturally fit.
 
 ## A. Spiritual identity, faith, and The Mystery
 
 | Term | Compressed meaning / prospective definition | Status |
 |---|---|---|
-| **Spiritual Openness (S)** | Cultivates wisdom through lived experience, contemplation, choosing, and becoming; explores existential, moral, spiritual, and mythopoetic possibilities without requiring belief. | Architectural anchor |
+| **Spiritual Openness (S)** | Cultivates wisdom through lived experience, contemplation, choosing, and becoming; explores existential, moral, spiritual, and mythopoetic possibilities without requiring belief. | Architectural description |
 | **Spiritual Preferred Story** | A sincerely favored existential or spiritual interpretation whose meaning or fruit can matter without proof or irreversible belief. | Developed; S-specific reading |
 | **Spiritual Transcendence** | Possible growth beyond present limits of living, understanding, and loving; transcendent origins remain separately speculative. | Developed; cross-functional |
 | **Faith** | Freely cultivated trust that further meaning, goodness, and becoming may remain possible beyond what is presently visible; not promised outcomes. | Developed |
@@ -169,7 +169,7 @@ These are compact **meaning anchors**, not automatically Epitomes or canonical d
 | **The Great Mystery** | Spiritually charged encounter with The Mystery; personification does not settle ontology. | Developed; elective |
 | **The First Great Mystery** | What is the ultimate origin of embodied existence? No mandatory cosmological or divine answer. | Developed |
 | **The Second Great Mystery** | Whence Awareness, and what—if anything—becomes of it beyond bodily life? No asserted survival. | Developed |
-| **Spiritual Personification of The Mystery** | The Mystery may be imaginatively addressed as divine or otherwise personal without becoming a proven entity. | Provisional; linked to P/G anchor |
+| **Spiritual Personification of The Mystery** | The Mystery may be imaginatively addressed as divine or otherwise personal without becoming a proven entity. | Provisional; linked to P/G concept |
 
 ## B. Gifts, benevolence, and continuity
 
@@ -194,7 +194,7 @@ These are compact **meaning anchors**, not automatically Epitomes or canonical d
 
 | Term | Compressed meaning / prospective definition | Status |
 |---|---|---|
-| **Love** | **At least this: attention given freely; but perhaps more?** Benevolence, intimacy, devotion, and Grace remain additional possibilities. | Developed anchor; S reading |
+| **Love** | **At least this: attention given freely; but perhaps more?** Benevolence, intimacy, devotion, and Grace remain additional possibilities. | Developed meaning; S reading |
 | **Aspiration to Love** | Freely chosen hope of becoming able to offer loving attention even toward what cannot presently be loved; never a command to approve. | Developed |
 | **The Noble Heart** | Imagined Self aspiring to Love while acknowledging limits, vulnerability, uncertainty, and temptation to self-deception. | Developed; personification |
 | **The Path of the Noble Heart** | Adopting and cultivating Aspiration to Love; recent work distinguishes this aspiration from its enacted embodiment through The First Crossing, without creating a compulsory sequence of attainment. | Developed thematic expression |
@@ -300,10 +300,10 @@ These are compact **meaning anchors**, not automatically Epitomes or canonical d
 
 The following established **Engine of Transformative Inquiry** entries are **canonical reference concepts housed in G**, not additional S definitions to duplicate. S can develop specific elective readings or commentaries while preserving their general meanings:
 
-| Resonating Chamber (7) | Constitution (10) | Orientation (7) |
+| Resonating Chamber (6) | Constitution (10) | Orientation (7) |
 |---|---|---|
 | Saltem Hoc | The Mystery | Poiesis |
-| Anchored Ambiguity | Awareness | Transcendence |
+| — | Awareness | Transcendence |
 | Precise Ambiguity | Self | The Marriage of Truth and Beauty |
 | The Lens of Openness | The Self-Confession of Not-Knowing | Recursive Becoming |
 | Dimensionalization | Epistemic Humility | The Fruit of a Possibility |

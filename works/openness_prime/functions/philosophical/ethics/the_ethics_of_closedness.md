@@ -21,7 +21,7 @@ Status: needs review
 
 Its conceptual foundations remain separately definable and independently assessable, including the newly defined consent-based structure of an **Openness Container**:
 
-- **Closedness** — *at least this: the refusal to listen*. It describes personal or social refusal of receptivity. Its anchor alone does not decide whether a particular refusal is justified.
+- **Closedness** — *at least this: the refusal to listen*. It describes personal or social refusal of receptivity. Its generative pattern alone does not decide whether a particular refusal is justified.
 - **Blind Certainty** — *at least this: an unawareness of closedness*. It describes a refusal that goes unrecognized, without establishing the person's arrogance, culpability, or the truth of what was refused.
 - **Heretica** — *at least this: an idea whose mere discussion can carry a credible risk of social punishment within a particular community*. It identifies situated social risk, without determining the idea's truth or requiring any one response to it.
 - **Openness Container** — a mutually recognized, consent-based arrangement whose participants agree to the scope and conditions of what may be expressed, heard, explored, or represented, and how participation may change or end. It is directly defined in **[Openness Container](../definitions/defining_openness_container.md)**.
@@ -80,7 +80,7 @@ The ordinary Openness practice is to avoid unexpectedly introducing Heretica in 
 1. **Before disclosing the subject**, state that the proposed discussion is Heretica, describe the kinds of social risk without gratuitously revealing the very subject, and ask whether a private invitation is welcome.
 2. **Before exploring the content**, identify the subject in a context the invitee has accepted, explain material participation or exposure risks, and obtain renewed consent. Allow participants to clarify terms, ask questions, decline, pause, or withdraw.
 
-These are **ethical practices of Nonimposition** for one kind of **Openness Container**, not additional necessary conditions in Heretica's minimal anchor and not a reified Method every encounter must mechanically perform. Anyone may propose a container; the participating people choose its terms and scope. A person's consent must be freely given and reasonably informed; power differences, social pressure, recording, retransmission, and uncertain privacy all matter. Promises of perfect confidentiality or safety should not be made where they cannot be kept.
+These are **ethical practices of Nonimposition** for one kind of **Openness Container**, not additional necessary conditions in Heretica's minimal generative pattern and not a reified Method every encounter must mechanically perform. Anyone may propose a container; the participating people choose its terms and scope. A person's consent must be freely given and reasonably informed; power differences, social pressure, recording, retransmission, and uncertain privacy all matter. Promises of perfect confidentiality or safety should not be made where they cannot be kept.
 
 **The baseline commitment to participate is only to listen within the agreed bounds.** Listening means receiving the proposed material as a possible object of encounter; it does not mean agreement, endorsement, moral approval, factual acceptance, suspension of self-protective boundaries, agreement to disclose, or willingness to undertake additional risks. **Consent to discuss a Heretica topic is not advance consent to threats, intimidation, declarations of actual intent to harm, targeted harassment, private identifying disclosures, or even fictional portrayals of these.** Such forms require a more specific agreement when they can be responsibly and lawfully represented. Even the extent and manner of listening remain subject to consent and withdrawal.
 
@@ -138,7 +138,7 @@ The present ethics does not require maximum openness at every moment. It **does*
 
 **Freedom to speak versus a right to a captive audience.** Openness prefers open inquiry and expression while honoring another person's freedom to decline participation.
 
-**Personal Closedness versus Social Closedness.** Personal refusal can protect agency or enable action; social refusal may punish willing inquiry. Neither the anchor alone nor the social label settles all judgments about particular situations.
+**Personal Closedness versus Social Closedness.** Personal refusal can protect agency or enable action; social refusal may punish willing inquiry. Neither the generative pattern alone nor the social label settles all judgments about particular situations.
 
 **Blind Certainty versus deliberate censorship.** Unrecognized refusal is Blind Certainty; suppression may be intentional and need not involve anyone's inward unawareness.
 
@@ -160,13 +160,13 @@ The present ethics does not require maximum openness at every moment. It **does*
 
 **Privacy versus enforced secrecy.** Protecting participant identity and exposure is compatible with refusing to declare an idea forbidden. A Heretica label neither commands silence nor guarantees confidentiality.
 
-**Ethical aspiration versus obligation to adopt Openness.** Openness states its preferred ethics strongly; another reader or community may examine, prefer, revise, reject, or independently develop any commitment without thereby changing the meaning of its descriptive anchors.
+**Ethical aspiration versus obligation to adopt Openness.** Openness states its preferred ethics strongly; another reader or community may examine, prefer, revise, reject, or independently develop any commitment without thereby changing the meaning of its descriptive generative patterns.
 
 ## Relationship to Openness
 
 **G — Generative Openness.** Creation and communication may bring any possible subject into expression. G's **Nonimposition** constitution specifically rejects covertly engineering assent. **The Ethics of Closedness** adds a broader orientation toward expressive freedom, permission to explore difficult possibilities, and responsibility for how an audience encounters them.
 
-**P — Philosophical Openness.** The anchors **Closedness**, **Blind Certainty**, and **Heretica**, together with the directly defined **Openness Container**, provide conceptual clarity without requiring agreement with Openness's ethical response. **Discernment**, **Suspending Judgment**, and **Preferred Stories** preserve inquiry into reasons and evidence alongside Openness's firmly held, revisable preference to believe credibly persecuted firsthand testimony enough to listen from a position of trust rather than default suspicion.
+**P — Philosophical Openness.** The concepts **Closedness**, **Blind Certainty**, and **Heretica**, together with the directly defined **Openness Container**, provide conceptual clarity without requiring agreement with Openness's ethical response. **Discernment**, **Suspending Judgment**, and **Preferred Stories** preserve inquiry into reasons and evidence alongside Openness's firmly held, revisable preference to believe credibly persecuted firsthand testimony enough to listen from a position of trust rather than default suspicion.
 
 **T — Transcendent Openness.** **The Playspace** is a particular **Openness Container** in which participants can explore even troubling representations through consent, **Mutuality**, **Restraint from Harm**, and **Discrepancy**. The encounter can make possibilities recognizable beyond an individual's initial standpoint without obliging literal enactment or promising healing or transcendence.
 

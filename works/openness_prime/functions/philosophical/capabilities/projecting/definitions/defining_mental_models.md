@@ -19,7 +19,7 @@ Status: needs review
 
 **Analogical Projection**: *“...whose possible applications to new situations, referents, and standpoints I may imagine and examine...”*
 
-**Anchored Ambiguity**: *“...which are **at least this**—but also perhaps more?”*
+**Saltem Hoc**: *“...which are **at least this**—but also perhaps more?”*
 
 ## Foundational Definition
 
@@ -38,9 +38,9 @@ What are **Mental Models**?
 
 ## The Definition Unfolded
 
-**Mental Models** is a **Fiat Anchor** for investigating distinguishable patterns through which aspects of experience, reality, or possibility are anticipated, interpreted, imagined, explained, or responded to. In this definition, the anchor concerns possible organizations within individual minds. Its experiential beginning is found in what can be encountered or inferred from first-person mental life; the concept is then generalized for inquiry beyond that standpoint. The term does not assume that such patterns are consciously chosen, verbal, stable, or directly observable.
+**Mental Models** is a **Fiat Anchor** for investigating distinguishable patterns through which aspects of experience, reality, or possibility are anticipated, interpreted, imagined, explained, or responded to. In this definition, the recursive generative pattern concerns possible organizations within individual minds. Its experiential beginning is found in what can be encountered or inferred from first-person mental life; the concept is then generalized for inquiry beyond that standpoint. The term does not assume that such patterns are consciously chosen, verbal, stable, or directly observable.
 
-The anchor gathers a *kind of possible mental organization* into a conceptual unity. It does not create every organization to which it may refer. A person may anticipate how a door opens, infer another person's intentions, or navigate a familiar room without ever naming a Mental Model. Some operative organization may precede its recognition; whether any particular behavior actually depends on an identifiable model remains a matter for inquiry.
+The chosen conceptual unity gathers a *kind of possible mental organization*. It does not create every organization to which it may refer. A person may anticipate how a door opens, infer another person's intentions, or navigate a familiar room without ever naming a Mental Model. Some operative organization may precede its recognition; whether any particular behavior actually depends on an identifiable model remains a matter for inquiry.
 
 This distinction parallels **The Mind**, but it is not identical to it. **The Mind** gathers mental activities, capacities, inferred processes, and their possible relationships into a broader conceptual unity. **Mental Models** provisionally distinguishes *some patterns within that mental life*, especially those through which a situation is made intelligible, an expectation takes shape, or possible responses are organized. **The Mind** need not consist only of Mental Models, and Mental Models need not be separate components from which a mind is assembled.
 
@@ -158,7 +158,7 @@ These movements can overlap and recur. **Epistemic Remembering** helps make visi
 
 ## Relationship to Openness
 
-**G — Generative Openness.** **Mental Models** illustrates how **Experiential Derivation** and **Experiential Generalization** can develop a **Fiat Anchor** from first-person experience without claiming to create the experiences or operative patterns to which it refers. A particular model may then be adapted, transferred, or reimagined across referents and standpoints; that movement is distinct from establishing the general concept. **Anchored Ambiguity** preserves compatible possibilities for how models may be constituted. **Epistemic Remembering** recovers unnoticed choices in familiar model boundaries; **Analogical Projection** and **Analogical Discernment** examine new applications and attributed models.
+**G — Generative Openness.** **Mental Models** illustrates how **Experiential Derivation** and **Experiential Generalization** can develop a **Fiat Anchor** from first-person experience without claiming to create the experiences or operative patterns to which it refers. A particular model may then be adapted, transferred, or reimagined across referents and standpoints; that movement is distinct from establishing the general concept. **Generative Ambiguity** preserves compatible possibilities for how models may be constituted. **Epistemic Remembering** recovers unnoticed choices in familiar model boundaries; **Analogical Projection** and **Analogical Discernment** examine new applications and attributed models.
 
 **P — Philosophical Openness.** The concept belongs primarily to P, supporting inquiry into **The Mind**, **Knowing**, interpretation, justification, **Epistemic Groundedness**, **Artifice**, **Closedness**, and **Blind Certainty**. It makes a possible organization of understanding available for examination without requiring that organization to be fully understood. An interpretation may be useful and justified while its own mechanisms and boundaries remain partly unknown.
 
@@ -268,7 +268,7 @@ The repeated response alone does not justify that conclusion. The person might b
 
 **Mental Models** is a provisional way to recognize and investigate patterns of expectation and interpretation within **The Mind**. It does not establish that each such pattern is an isolable representation, that every mental activity is organized by a model, or that all knowing depends upon model-based processing.
 
-The chosen anchor neither determines the physiological, computational, embodied, or other possible constitution of the organization being investigated nor excludes evidence for one explanation over another. Scientific inquiry may discover mechanisms, and theoretical differences may matter; the **Foundational Definition** does not settle those differences in advance.
+The chosen generative pattern neither determines the physiological, computational, embodied, or other possible constitution of the organization being investigated nor excludes evidence for one explanation over another. Scientific inquiry may discover mechanisms, and theoretical differences may matter; the **Foundational Definition** does not settle those differences in advance.
 
 The first-person derivation grounds the concept in encounterable effects, including expectation, surprise, imagination, and response. It does not claim direct observation of every model or an exact reconstruction of how the word and concept arose historically. The recognition of a pattern may be strongly supported even where its mechanisms and boundaries remain unresolved.
 
@@ -280,4 +280,4 @@ An incomplete model need not be mistaken; an accurate model need not be final; a
 
 **Mental Models** names a chosen conceptual unity for investigating possible patterns of expectation, interpretation, and response within **The Mind**. Its experiential beginning lies not in directly discovering little objects called *models*, but in encountering anticipation, surprise, imagination, interpretation, response, and change—and considering what organization may help explain them. From that first-person beginning, the concept is generalized; particular models may then be applied inwardly and outwardly, adapted to unfamiliar circumstances, considered from other standpoints, or extended through analogy and metaphor.
 
-**The concept is anchored; the patterns it names are investigated. A model may travel beyond its original encounter without becoming its referent—or determining where reality must draw its boundaries.**
+**The conceptual unity is established; the patterns it names are investigated. A model may travel beyond its original encounter without becoming its referent—or determining where reality must draw its boundaries.**

@@ -21,13 +21,13 @@ In the spirit of **For I Know I Do Not Know**, this document explores questions 
 - What remains unknown about the relation between continuity of embodied life and [**My Awareness**](../../../../foundational/capabilities/grounding/definitions/defining_my_awareness.md)?
 - Can the pattern be recognizable even if a person does not anticipate a continuing life of their own?
 
-## A Chosen Form and a Stable Anchor
+## A Chosen Form and a Stable Generative pattern
 
-[**Fiat Form**](../../../../generative/capabilities/creating/definitions/defining_fiat_form.md) and [**Anchored Ambiguity**](../../../../generative/capabilities/imagining/definitions/defining_anchored_ambiguity.md) help distinguish the chosen form from its further possible meanings.
+[**Fiat Form**](../../../../generative/capabilities/creating/definitions/defining_fiat_form.md) and [**Generative Ambiguity**](../../../../generative/capabilities/imagining/definitions/defining_precise_ambiguity.md#generative-ambiguity) help distinguish the chosen form from its further possible meanings.
 
 - Is the temporal relationship of possible becoming sufficiently recognizable to distinguish this concept from any future event or person?
 - Would classifying The Future Self as a [**Fiat Anchor**](../../../../generative/capabilities/creating/definitions/defining_fiat_anchor.md) illuminate a meaningful choice about where one temporal self ends and another begins, or about what lives are included within a unity of selfhood?
-- Which features of a particular imagined future are variations of application, and which propose further meanings that the anchor leaves open?
+- Which features of a particular imagined future are variations of application, and which propose further meanings that the generative pattern leaves open?
 - How might a reader choose a different horizon of selfhood while preserving the identifying pattern? When would that choice instead require explicit Conceptual Revision?
 - Can the concept remain recognizable even if different readers understand personal identity and continuity quite differently?
 
@@ -62,7 +62,7 @@ The possibility of a distinct concept of prime benevolence invites further inqui
 - How might it include people who oppose us, people who do not know us, or people whose lives will unfold after ours has ended?
 - Can a person embrace a larger Self without treating another's experiences, boundaries, or choices as their own possessions?
 - Which extensions of the concept are supported by [**Analogical Projection**](../../../../generative/capabilities/projecting/definitions/defining_analogical_projection.md), and what grounds and limits become recognizable through [**Analogical Discernment**](../../../../philosophical/capabilities/discerning/definitions/defining_discernment.md#naming-and-usage)?
-- Is a wider understanding of selfhood an extension of The Future Self, a further application of The Self, or a distinct concept requiring its own anchor?
+- Is a wider understanding of selfhood an extension of The Future Self, a further application of The Self, or a distinct concept requiring its own generative pattern?
 
 ## Self-Chosen and the Moment of Alignment
 

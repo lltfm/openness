@@ -23,7 +23,7 @@ What is **The Noble Heart**?
 
 *But also perhaps more?*
 
-**The Noble Heart** belongs primarily to **S — Spiritual Openness**, under **Discerning**, as the aspirational mythopoetic pole opposed to [**The Master Liar**](defining_the_master_liar.md). Its [**Anchored Ambiguity**](../../../../generative/capabilities/imagining/definitions/defining_anchored_ambiguity.md) preserves further possibilities around the continuing choice to aspire, recognize incompleteness, and return. **The Path of the Noble Heart** names this unfinished becoming, rather than an achieved state of perfection.
+**The Noble Heart** belongs primarily to **S — Spiritual Openness**, under **Discerning**, as the aspirational mythopoetic pole opposed to [**The Master Liar**](defining_the_master_liar.md). Its [**Generative Ambiguity**](../../../../generative/capabilities/imagining/definitions/defining_precise_ambiguity.md#generative-ambiguity) preserves further possibilities around the continuing choice to aspire, recognize incompleteness, and return. **The Path of the Noble Heart** names this unfinished becoming, rather than an achieved state of perfection.
 
 In the spirit of **For I Know I Do Not Know**, this definition gives form to **The Noble Heart** as a mythopoetic archetype of aspiring, falling short, and returning to Openness. Its companion, [**Questioning The Noble Heart**](questioning_the_noble_heart.md), invites exploration of this aspiration, its lived tensions, and what else its path might become.
 
@@ -136,7 +136,7 @@ The opposing archetypes both direct attention toward others.
 
 **The Noble Heart** tries to offer attention without making the recipient's submission its price. [**The Master Liar**](defining_the_master_liar.md) may direct intense negative attention toward controlling, humiliating, or categorizing another person.
 
-Because [**Love**](../../loving/definitions/defining_love.md)'s minimal anchor is *attention given freely*, this contrast exposes an ambiguity: negative attention can be deliberately given, yet lack benevolent care; an attention that has become compulsively governed by the desire to dominate may not be free in the same sense.
+Because [**Love**](../../loving/definitions/defining_love.md)'s minimal generative pattern is *attention given freely*, this contrast exposes an ambiguity: negative attention can be deliberately given, yet lack benevolent care; an attention that has become compulsively governed by the desire to dominate may not be free in the same sense.
 
 **The Noble Heart** does not resolve that ambiguity by pretending all attention has the same fruit. It examines the direction, freedom, consequences, and limits of the attention it offers.
 
@@ -176,7 +176,7 @@ This possible experiential beginning distinguishes what arises unchosen from the
 
 **The Noble Heart** **versus** **The Path of the Noble Heart.** The first names the idealized figure; the second names the unfinished practice of becoming toward it. They belong to one defining relationship here.
 
-**Attention versus benevolence.** Freely given attention is [**Love**](../../loving/definitions/defining_love.md)'s minimal anchor; **the Noble Heart** aspires also to care, not merely to attend intensely.
+**Attention versus benevolence.** Freely given attention is [**Love**](../../loving/definitions/defining_love.md)'s minimal generative pattern; **the Noble Heart** aspires also to care, not merely to attend intensely.
 
 **Love** **versus approval.** One may attend compassionately without endorsing harm, yielding consent, or accepting a false account.
 

@@ -108,7 +108,7 @@ Members repeat a misleading story. Some believe it, some know it is misleading, 
 
 ## Ethical Questions Held Separately
 
-What commitments does Openness choose when it recognizes this desire? How far should a person attempt to relinquish control? When is intervention warranted against coercion? [**The Ethics of Choosing**](../../../ethics/the_ethics_of_choosing.md) and [**The Ethics of Allowing**](../../../ethics/the_ethics_of_allowing.md) articulate adopted preferences without making them conditions of the Concept's anchor.
+What commitments does Openness choose when it recognizes this desire? How far should a person attempt to relinquish control? When is intervention warranted against coercion? [**The Ethics of Choosing**](../../../ethics/the_ethics_of_choosing.md) and [**The Ethics of Allowing**](../../../ethics/the_ethics_of_allowing.md) articulate adopted preferences without making them conditions of the Concept's generative pattern.
 
 ## Returning to Experience
 

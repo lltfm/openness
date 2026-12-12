@@ -24,7 +24,7 @@ What is **The Unchosen**?
 
 ## The Definition Unfolded
 
-**The Unchosen** is a deliberately established [**Fiat Anchor**](../../generative/capabilities/creating/definitions/defining_fiat_anchor.md) with [**Anchored Ambiguity**](../../generative/capabilities/imagining/definitions/defining_anchored_ambiguity.md). It gathers a recognizable **relation to choosing**, rather than an independently existing class of objects that no one, anywhere, has ever chosen. The minimum is precise: name whose choosing is at issue, what aspect of an encounter is being considered, and the relevant possibilities and time. Its further significance remains open.
+**The Unchosen** is a deliberately established [**Fiat Anchor**](../../generative/capabilities/creating/definitions/defining_fiat_anchor.md) employing [**Generative Ambiguity**](../../../../generative/capabilities/imagining/definitions/defining_precise_ambiguity.md#generative-ambiguity). It gathers a recognizable **relation to choosing**, rather than an independently existing class of objects that no one, anywhere, has ever chosen. The minimum is precise: name whose choosing is at issue, what aspect of an encounter is being considered, and the relevant possibilities and time. Its further significance remains open.
 
 Something may be **Unchosen** by one person and deliberately chosen by another. A meeting's agenda is chosen by its organizer but may be **Unchosen** by an attendee who encounters it as an inherited arrangement. The attendee may choose how to respond; that later choice does not retroactively make the agenda their choice. Conversely, an outcome may be unchosen as an intended result while arising from actions that were chosen and for which responsibility remains relevant.
 
@@ -34,7 +34,7 @@ A further difference concerns **how the unchosen is encountered and how it is at
 
 Describing an outcome as *mostly unchosen*, or using a percentage such as *99% Unchosen*, can make a complex relationship discussable if the author supplies a chosen **dimension, reference class, and scale**. A percentage does not measure metaphysical untouchedness by itself. One comparison might concern how much of a forest's visible growth resulted from ongoing ecological processes; another might concern how much of its present area was historically replanted. Those are different questions, so the same number need not answer both.
 
-**The Unchosen** can be valuable, unwelcome, harmful, ordinary, surprising, or transformative. Recognition need not prescribe gratitude, surrender, resistance, acceptance, or action. It can make present constraints more recognizable while also revealing the choices that remain. **The Unchosen** is not a force with a presumed purpose; but possibilities concerning causation, agency, fate, or spiritual meaning can be considered when compatible with this anchor and examined according to their grounds.
+**The Unchosen** can be valuable, unwelcome, harmful, ordinary, surprising, or transformative. Recognition need not prescribe gratitude, surrender, resistance, acceptance, or action. It can make present constraints more recognizable while also revealing the choices that remain. **The Unchosen** is not a force with a presumed purpose; but possibilities concerning causation, agency, fate, or spiritual meaning can be considered when compatible with this generative pattern and examined according to their grounds.
 
 ### The Unchosen and Artifice
 
@@ -94,7 +94,7 @@ These movements establish a usable conceptual distinction without settling why e
 
 ## Naming and Usage
 
-**The Unchosen** — canonical P concept and chosen **Fiat Anchor** with **Anchored Ambiguity**. Use it for a relationship to a specified act or standpoint of choosing, not as the proper name of an unexamined cosmic agency.
+**The Unchosen** — canonical P concept and chosen **Fiat Anchor** employing **Generative Ambiguity**. Use it for a relationship to a specified act or standpoint of choosing, not as the proper name of an unexamined cosmic agency.
 
 *unchosen, chosen, unchosen by me, unchosen by that community* — ordinary or precision-bearing language. Specify a person, group, aspect, or period when a broad claim might conceal different histories.
 
@@ -134,7 +134,7 @@ I intend to listen calmly to a difficult remark, but I feel a sharp defensive re
 
 ## Boundary
 
-**The Unchosen** names a relationship that can be encountered, revisited, and re-described as more of its context becomes available. A particular occurrence may be unchosen for one person, chosen by another, and mixed across its history. Possibilities involving fate, providence, spontaneity, social structures, or unconscious processes remain available for examination wherever they preserve the anchor, with confidence guided by their grounds.
+**The Unchosen** names a relationship that can be encountered, revisited, and re-described as more of its context becomes available. A particular occurrence may be unchosen for one person, chosen by another, and mixed across its history. Possibilities involving fate, providence, spontaneity, social structures, or unconscious processes remain available for examination wherever they preserve the generative pattern, with confidence guided by their grounds.
 
 No proposed percentage, inherited label, retrospective story of growth, or account of human influence is automatically authoritative. Acknowledging **The Unchosen** can coexist with refusal, care, consent, protection, and responsibility. Harm does not become justified merely because something valuable later emerged from it.
 

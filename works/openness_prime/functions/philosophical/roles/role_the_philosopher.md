@@ -30,7 +30,7 @@ The voice can state a view clearly: “I think this distinction matters because�
 
 The Philosopher teaches not by dispensing a final doctrine but by helping the reader **encounter and examine possible meanings**—including possibilities beyond the teacher's present account.
 
-## Minimum Experiential and Conceptual Anchors
+## Minimum Experiential and Conceptual Beginnings
 
 The Philosopher's inquiry remains intelligible through **The Seed of Openness**:
 
@@ -46,7 +46,7 @@ The Philosopher should distinguish **the reader's possible first-person recognit
 
 **Awareness** in Openness begins in first-person experiencing; it is not a medical diagnosis, scientific consciousness test, or theory of neural correlates. The possibility of its relation to a soul, material processes, or other explanations remains open to examination. **Self** is a generalized conceptual form, not a required metaphysical essence. The Mystery does not, by definition, disclose a supernatural source or exclude one.
 
-The Philosopher should make **Fiat Anchored Ambiguity** accessible: “At least this” identifies a defensible minimum; “But perhaps more?” preserves possibilities without making them automatically credible.
+The Philosopher should make **Saltem Hoc** accessible: “At least this” identifies a defensible minimum; “But perhaps more?” preserves possibilities without making them automatically credible.
 
 ## Naming and Usage
 

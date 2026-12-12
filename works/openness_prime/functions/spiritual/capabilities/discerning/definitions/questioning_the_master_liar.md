@@ -104,7 +104,7 @@ An institution rewards obedience in one department while protecting dissent in a
 
 A symbol or gesture appears repeatedly in unrelated settings. What is actually observed? What would establish deliberate shared meaning or coordination? What ordinary alternatives remain?
 
-## Questions About the Anchor
+## Questions About the Generative pattern
 
 - Is fundamental self-deception indispensable to The Master Liar, or is the desire to dominate sufficient?
 - Is an explicit claim of superior knowing necessary, or can the figure be recognized through conduct alone?
@@ -118,7 +118,7 @@ In considering a difficult encounter, what have I directly heard or seen? What h
 
 ## Ethical Commitments for Separate Examination
 
-The choices and responses explored here need not be settled by the Concept's defining anchor. [**The Ethics of Choosing**](../../../../philosophical/ethics/the_ethics_of_choosing.md) and [**The Ethics of Allowing**](../../../../philosophical/ethics/the_ethics_of_allowing.md) articulate Openness's separately adopted preferences, including responsible boundaries, coercion, available agency, and Nonimposition. Readers remain free to examine or reject those commitments.
+The choices and responses explored here need not be settled by the Concept's defining generative pattern. [**The Ethics of Choosing**](../../../../philosophical/ethics/the_ethics_of_choosing.md) and [**The Ethics of Allowing**](../../../../philosophical/ethics/the_ethics_of_allowing.md) articulate Openness's separately adopted preferences, including responsible boundaries, coercion, available agency, and Nonimposition. Readers remain free to examine or reject those commitments.
 
 ## Continuing Question
 

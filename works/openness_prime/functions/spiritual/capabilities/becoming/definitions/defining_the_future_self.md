@@ -25,7 +25,7 @@ What is **The Future Self**?
 
 *But also perhaps more?*
 
-**The Future Self** belongs primarily to **S — Spiritual Openness**, under Becoming. It is a [**Fiat Form**](../../../../generative/capabilities/creating/definitions/defining_fiat_form.md) with [**Anchored Ambiguity**](../../../../generative/capabilities/imagining/definitions/defining_anchored_ambiguity.md). It makes recognizable a relationship to becoming through which we may receive the gifts of earlier lives, offer [**Love**](../../loving/definitions/defining_love.md) toward possible later selves, and consider what an imagined future standpoint might illuminate about living today.
+**The Future Self** belongs primarily to **S — Spiritual Openness**, under Becoming. It is a [**Fiat Form**](../../../../generative/capabilities/creating/definitions/defining_fiat_form.md) employing [**Generative Ambiguity**](../../../../generative/capabilities/imagining/definitions/defining_precise_ambiguity.md#generative-ambiguity). It makes recognizable a relationship to becoming through which we may receive the gifts of earlier lives, offer [**Love**](../../loving/definitions/defining_love.md) toward possible later selves, and consider what an imagined future standpoint might illuminate about living today.
 
 In the spirit of **For I Know I Do Not Know**, this definition gives form to what Openness presently understands and chooses to establish about **The Future Self**. Its companion, [**Questioning The Future Self**](questioning_the_future_self.md), invites exploration of its experiential beginnings, spiritual possibilities, and the foundations of this understanding.
 
@@ -50,7 +50,7 @@ Through [**Experiential Generalization**](../../../../generative/capabilities/gr
 
 **The Future Self** gives a stable identifying meaning to possible later selfhood in relation to a present standpoint. It is not a prediction of who will arrive. Readers may imagine different ages, capacities, circumstances, desires, and boundaries of selfhood without adopting different definitions simply by doing so.
 
-[**Fiat Anchor**](../../../../generative/capabilities/creating/definitions/defining_fiat_anchor.md) may illuminate the choices involved in delineating temporal selves or a wider unity of selfhood. There need not be one naturally given point at which an earlier self ends and a later self begins. The present classification emphasizes **Fiat Form** with **Anchored Ambiguity** rather than insisting that the concept's identity requires a separate classification as a Fiat Anchor. Its minimum remains recognizable; further meanings concern what continuity and becoming might encompass. Different applications and different imagined futures alone do not establish further ambiguity in its meaning.
+[**Fiat Anchor**](../../../../generative/capabilities/creating/definitions/defining_fiat_anchor.md) may illuminate the choices involved in delineating temporal selves or a wider unity of selfhood. There need not be one naturally given point at which an earlier self ends and a later self begins. The present classification emphasizes **Fiat Form** employing **Generative Ambiguity** rather than insisting that the concept's identity requires a separate classification as a Fiat Anchor. Its minimum remains recognizable; further meanings concern what continuity and becoming might encompass. Different applications and different imagined futures alone do not establish further ambiguity in its meaning.
 
 [**Analogical Projection**](../../../../generative/capabilities/projecting/definitions/defining_analogical_projection.md) may help represent a possible future standpoint. Such a representation arises in present mental life; it may be informed by knowledge, longing, fear, experience, or imagination. Its usefulness is distinguishable from the likelihood that a corresponding later life will occur. [**Analogical Discernment**](../../../../philosophical/capabilities/discerning/definitions/defining_discernment.md#naming-and-usage) examines the fit and grounds of extensions beyond the familiar beginning.
 
@@ -146,7 +146,7 @@ These movements distinguish remembered and presently encountered life, the gener
 
 *Past self* and *present self* identify corresponding temporal standpoints. They are not independently established definitions here. The imagined loving elder is a possible representation of The Future Self, rather than its required form or an independently maintained concept in this document.
 
-In contemplative speech, *Self* may be an affectionate address extending across temporal or relational standpoints. Where an expanded identity is meant, make that choice recognizable instead of silently identifying it with the first-person anchor of **My Self**.
+In contemplative speech, *Self* may be an affectionate address extending across temporal or relational standpoints. Where an expanded identity is meant, make that choice recognizable instead of silently identifying it with the first-person generative pattern of **My Self**.
 
 ## Examples
 

@@ -24,7 +24,7 @@ What is **The Unseen**?
 
 ## The Definition Unfolded
 
-**The Unseen** is a deliberately established [**Fiat Anchor**](../../generative/capabilities/creating/definitions/defining_fiat_anchor.md) with [**Anchored Ambiguity**](../../generative/capabilities/imagining/definitions/defining_anchored_ambiguity.md). It identifies **a relation to outward perceptual access**, not a metaphysically separate domain whose contents are all known to exist. Its beginning is contextual: unseen to whom, in which encounter, and through which means of outward perception?
+**The Unseen** is a deliberately established [**Fiat Anchor**](../../generative/capabilities/creating/definitions/defining_fiat_anchor.md) employing [**Generative Ambiguity**](../../../../generative/capabilities/imagining/definitions/defining_precise_ambiguity.md#generative-ambiguity). It identifies **a relation to outward perceptual access**, not a metaphysically separate domain whose contents are all known to exist. Its beginning is contextual: unseen to whom, in which encounter, and through which means of outward perception?
 
 The relevant contrast is with what is **outwardly perceptible from that standpoint**, not only with what cannot literally be seen by an eye. Hearing a voice is outward perception even without visually seeing the speaker. Encountering grief as a felt experience, by contrast, differs from another person's outward observation of a face or report. This is why **The Unseen** can include directly experienced inward life, reliably inferred processes, and hypotheses that await justification, without treating these as the same epistemic kind.
 
@@ -64,7 +64,7 @@ The derivation makes the relation between perception, testimony, inference, and 
 
 ### Speculative Unseen
 
-**Speculative Unseen** concerns possibilities entertained without grounds sufficient to establish their claimed existence or properties. An unseen intelligence, spiritual relationship, undiscovered process, or unfamiliar form of [**Awareness**](../../foundational/capabilities/recognizing_openness/definitions/defining_awareness.md) may be considered. A conjecture that preserves the anchor remains available for **Epistemic Hospitality**, while its warrant remains open to examination.
+**Speculative Unseen** concerns possibilities entertained without grounds sufficient to establish their claimed existence or properties. An unseen intelligence, spiritual relationship, undiscovered process, or unfamiliar form of [**Awareness**](../../foundational/capabilities/recognizing_openness/definitions/defining_awareness.md) may be considered. A conjecture that preserves the generative pattern remains available for **Epistemic Hospitality**, while its warrant remains open to examination.
 
 ### Representationally Unseen
 
@@ -110,7 +110,7 @@ The four terms distinguish modes of access and inquiry; they are not independent
 
 ## Naming and Usage
 
-**The Unseen** — canonical P concept, established as a **Fiat Anchor** with **Anchored Ambiguity**. Use for a relation to outward perceptual accessibility from a specified standpoint, not as a synonym for everything spiritual or mysterious.
+**The Unseen** — canonical P concept, established as a **Fiat Anchor** employing **Generative Ambiguity**. Use for a relation to outward perceptual accessibility from a specified standpoint, not as a synonym for everything spiritual or mysterious.
 
 **Experienced Unseen**, **Inferred Unseen**, **Speculative Unseen**, and **Representationally Unseen** — named internal distinctions developed above. They help disclose the different grounds and functions of a claim; they do not reify separate worlds or entities.
 
@@ -148,9 +148,9 @@ I read a novel: “Elena smiled, while privately fearing that the bridge would c
 
 ## Boundary
 
-**The Unseen** begins with a recognizable limitation of outward perceptual access and leaves open what further observation, testimony, inference, or contemplation may disclose. Some unseen phenomena can be well established; some remain hypothetical; some may turn out not to exist. That range is part of its **Anchored Ambiguity**, not a license to make equal claims about every possibility.
+**The Unseen** begins with a recognizable limitation of outward perceptual access and leaves open what further observation, testimony, inference, or contemplation may disclose. Some unseen phenomena can be well established; some remain hypothetical; some may turn out not to exist. That range is part of its **Generative Ambiguity**, not a license to make equal claims about every possibility.
 
-It is appropriate to name a source, a risk, or intentional concealment when evidence warrants doing so. The anchor itself does not infer such a source merely from an absence of perception, and it does not treat a reader's willingness to imagine a perspective as evidence that the depicted referent exists.
+It is appropriate to name a source, a risk, or intentional concealment when evidence warrants doing so. The generative pattern itself does not infer such a source merely from an absence of perception, and it does not treat a reader's willingness to imagine a perspective as evidence that the depicted referent exists.
 
 ## Summary
 

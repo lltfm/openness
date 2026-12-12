@@ -15,7 +15,7 @@ Status: needs review
 
 **Experiential Generalization**: *“...first recognized as My Imagination, then generalized beyond my own standpoint...”*
 
-**Anchored Ambiguity**: *“...which is **at least this**—but also perhaps more?”*
+**Saltem Hoc**: *“...which is **at least this**—but also perhaps more?”*
 
 **Analogical Projection**: *“...which I can imagine might apply beyond myself...”*
 
@@ -36,7 +36,7 @@ What is **The Imagination**?
 
 ## The Definition Unfolded
 
-**The Imagination** is a [**Fiat Anchor**](../../generative/capabilities/creating/definitions/defining_fiat_anchor.md) with [**Anchored Ambiguity**](../../generative/capabilities/imagining/definitions/defining_anchored_ambiguity.md), first recognized provisionally as *My Imagination* through lived imaginative activities, capacities recognized in their exercise, and processes inferred from their effects. It gathers an expansive family of capacities and activities: imagining a scene; considering an absent place; following an account of an event never witnessed; reconstructing a conversation; provisionally entering an author's perspective; contemplating another person's possible experience; inventing a story; entertaining a hypothesis; or understanding a possibility through words and relationships without seeing a mental picture. These may overlap or differ in mechanism. The anchor identifies what becomes recognizable for inquiry, rather than claiming that one separate psychological faculty has been scientifically established as the cause of all these activities.
+**The Imagination** is a [**Fiat Anchor**](../../generative/capabilities/creating/definitions/defining_fiat_anchor.md) employing [**Generative Ambiguity**](../../../../generative/capabilities/imagining/definitions/defining_precise_ambiguity.md#generative-ambiguity), first recognized provisionally as *My Imagination* through lived imaginative activities, capacities recognized in their exercise, and processes inferred from their effects. It gathers an expansive family of capacities and activities: imagining a scene; considering an absent place; following an account of an event never witnessed; reconstructing a conversation; provisionally entering an author's perspective; contemplating another person's possible experience; inventing a story; entertaining a hypothesis; or understanding a possibility through words and relationships without seeing a mental picture. These may overlap or differ in mechanism. The generative pattern identifies what becomes recognizable for inquiry, rather than claiming that one separate psychological faculty has been scientifically established as the cause of all these activities.
 
 *My Imagination* is a **definition-local first-person expression**, not a second independently established concept or a separately experienced mental object. Particular acts of imagining may be encountered within [**My Awareness**](../../foundational/capabilities/becoming_open/definitions/defining_my_awareness.md) in relation to **My Self**; capacities are recognized through their exercise, while proposed mechanisms are often inferred. Grouping them as *My Imagination* is already a conceptual act rather than direct observation of a distinct inner faculty.
 
@@ -46,7 +46,7 @@ The relevant contrast is **between a first-person encounter and what is made ava
 
 The important conceptual distinction is developed more fully in [**Imaginality**](defining_imaginality.md): *imaginal* describes the representational dimension of a particular encounter or account. **The Imagination** names the broader capacity and activity through which such representations may arise or be used. The former concerns **how something becomes available as represented**; the latter concerns **the capacity and activity of representing, considering, exploring, and transforming**. Neither label determines what the representation refers to or what evidence supports its claims.
 
-The activity can be visual, auditory, bodily, affective, spatial, conceptual, linguistic, mathematical, narrative, or otherwise organized. It need not feel like looking at an internal picture. Someone may comprehend a report of a distant election, consider an ethical dilemma, or represent a friend's possible distress without any vivid sensory image. An individual's imagery abilities may vary; that variation should not automatically disqualify less vivid or non-imagistic forms of consideration from the anchor.
+The activity can be visual, auditory, bodily, affective, spatial, conceptual, linguistic, mathematical, narrative, or otherwise organized. It need not feel like looking at an internal picture. Someone may comprehend a report of a distant election, consider an ethical dilemma, or represent a friend's possible distress without any vivid sensory image. An individual's imagery abilities may vary; that variation should not automatically disqualify less vivid or non-imagistic forms of consideration from the generative pattern.
 
 Imaginative activity may arise deliberately or without a present choice. A reader can find a scene forming spontaneously; a dream can arise without waking direction; an unwanted recollection or association may occur despite resistance. Noticing such activity gives an opportunity for inquiry and sometimes further choice, without promising immediate control of every representation or reaction. The distinction between **The Imagination** and [**The Unchosen**](defining_the_unchosen.md) helps make this visible.
 
@@ -86,7 +86,7 @@ These movements may overlap or recur. The genealogy identifies an available firs
 
 ## Essential Distinctions
 
-**My Imagination versus The Imagination.** *My Imagination* is the provisional first-person expression through which I gather encountered imaginative activities, recognizable capacities, and inferred processes into a conceptual unity. **The Imagination** is the generalized concept available for inquiry beyond that first-person standpoint. Only the latter is independently anchored here; the first-person expression is not a new constituent of **The Seed of Openness**.
+**My Imagination versus The Imagination.** *My Imagination* is the provisional first-person expression through which I gather encountered imaginative activities, recognizable capacities, and inferred processes into a conceptual unity. **The Imagination** is the generalized concept available for inquiry beyond that first-person standpoint. Only the latter is independently defined here; the first-person expression is not a new constituent of **The Seed of Openness**.
 
 **Experiential Generalization versus Analogical Projection.** Generalization develops a concept beyond the original *My Imagination* standpoint; projection considers applying that generalized concept to a particular further referent. Neither step alone proves that another being has the capacities imagined.
 
@@ -128,7 +128,7 @@ These movements may overlap or recur. The genealogy identifies an available firs
 
 *My Imagination* — definition-local first-person expression used in the experiential genealogy; not a separate globally stewarded Fiat Anchor. Use only when the standpoint itself matters.
 
-**The Imagination** — canonical capitalized P concept and the broad Fiat Anchor with Anchored Ambiguity. Use when the capacity and activity themselves are under examination: “**The Imagination** can support a historian's reconstruction as well as a novelist's invention.”
+**The Imagination** — canonical capitalized P concept and the broad Fiat Anchor with Generative Ambiguity. Use when the capacity and activity themselves are under examination: “**The Imagination** can support a historian's reconstruction as well as a novelist's invention.”
 
 *imagination*, *imagine*, *imagining*, *imaginatively* — ordinary expressions, appropriate in natural prose. Do not force technical capitalization into every sentence.
 
@@ -140,7 +140,7 @@ These movements may overlap or recur. The genealogy identifies an available firs
 
 *perspectival imagination* — activity making another proposed vantage available. “I consider what the meeting may have been like for the chair without claiming direct access to the chair's feelings.”
 
-*mental imagery* — the more specific expression for sensory-like imagery; do not treat it as necessary for every instance of **The Imagination**. *Reproductive imagery*, *quasi-perceptual experience*, and *appresentation* may be useful in their specialized contexts, but are not automatic substitutes for the broader anchor.
+*mental imagery* — the more specific expression for sensory-like imagery; do not treat it as necessary for every instance of **The Imagination**. *Reproductive imagery*, *quasi-perceptual experience*, and *appresentation* may be useful in their specialized contexts, but are not automatic substitutes for the broader generative pattern.
 
 [**My Self**](../../foundational/capabilities/becoming_open/definitions/defining_my_self.md) and [**The Self**](../../foundational/capabilities/recognizing_openness/definitions/defining_the_self.md) have independently established conceptual identities. Representing another Self is an activity to be examined, not a definition of that Self as fictional.
 
@@ -198,7 +198,7 @@ I hear someone describe an encounter with a presence they interpret as spiritual
 
 ## Boundary
 
-**The Imagination** makes absent, indirect, possible, and transformed contents available for consideration. Its relationship with perception, memory, language, embodiment, and other possible modes of experiencing remains open to inquiry. A representation can illuminate something true, develop an invention, or mislead; the anchor is compatible with examining all these possibilities and their distinct grounds.
+**The Imagination** makes absent, indirect, possible, and transformed contents available for consideration. Its relationship with perception, memory, language, embodiment, and other possible modes of experiencing remains open to inquiry. A representation can illuminate something true, develop an invention, or mislead; the generative pattern is compatible with examining all these possibilities and their distinct grounds.
 
 The first-person occurrence of imagining can be acknowledged without claiming exhaustive access to the processes that contributed to it. Imagining an independently existing person does not make that person imaginary; imagining a fictional person does not make the character an additional independent experiencer. Recognizing the capacity does not entail that every human mental process is imaginative or that every representation is a sensory image.
 

@@ -39,7 +39,7 @@ What is **Existential Faith**?
 
 *But also perhaps more?*
 
-**Existential Faith** belongs primarily to **S — Spiritual Openness**. It is a **Fiat Anchor** with **Anchored Ambiguity** that offers a **Mental Model** for understanding continued engagement with mortal Life, including what operates before conscious recognition. Openness may later choose to inhabit the model; **Faith In The Journey** is its preferentially inhabited trust-oriented form.
+**Existential Faith** belongs primarily to **S — Spiritual Openness**. It is a **Fiat Anchor** employing **Generative Ambiguity** that offers a **Mental Model** for understanding continued engagement with mortal Life, including what operates before conscious recognition. Openness may later choose to inhabit the model; **Faith In The Journey** is its preferentially inhabited trust-oriented form.
 
 ### Example Speculations
 
@@ -64,7 +64,7 @@ What is **Existential Faith**?
 
 **The Mental Model is a conceptual lens offered to encounter a mystery.** When I infer that patterns of expectation, habit, relationship, and response participate in my engagement with Life, I can use **Existential Faith** as a meaningful organization of what I encounter. Through **Perspectivity**, the lens and the possible processes or referents it helps me contemplate are distinguishable. **Analogical Projection** then permits me to consider whether corresponding orientations operate in others; **Analogical Discernment** examines their possible fit. Neither the name nor the usefulness of the model needs to specify in advance whether the underlying processes are neurological, embodied, relational, spiritual, or something else.
 
-**Existential Faith is similar to, but distinct from, ordinary faith.** In ordinary language *faith* may mean religious belief, reliance, loyalty, sincerity, allegiance, or confidence. Openness does not replace those meanings with a new generic **Faith** anchor. **Existential Faith** instead names its particular model of continued engagement with Life amid uncertainty and mortality, which may operate implicitly, be recognized retrospectively, and later be deliberately inhabited. A religious or nonreligious commitment may illuminate the model without needing to be reduced to it.
+**Existential Faith is similar to, but distinct from, ordinary faith.** In ordinary language *faith* may mean religious belief, reliance, loyalty, sincerity, allegiance, or confidence. Openness does not replace those meanings with a new generic **Faith** generative pattern. **Existential Faith** instead names its particular model of continued engagement with Life amid uncertainty and mortality, which may operate implicitly, be recognized retrospectively, and later be deliberately inhabited. A religious or nonreligious commitment may illuminate the model without needing to be reduced to it.
 
 **Religious traditions can illuminate Existential Faith without being defined by it.** Worship, service, communal care, duties, sacred stories, convictions about death, and practices of devotion may help people remain engaged with Life. Their understandings differ, including among participants in the same tradition. **Intersubjectivity**, **Perspective-Taking**, and **Epistemic Hospitality** invite consideration of their own reported meanings before making a comparison with Openness. Fictional or historically inspired examples may illustrate this relationship without purporting to speak for a living or ancient religious community.
 
@@ -120,7 +120,7 @@ These are further ways to consider the model, not conditions added to its **Foun
 
 ## Essential Distinctions
 
-**Existential Faith versus ordinary faith.** Ordinary *faith* includes belief, allegiance, reliance, confidence, fidelity, sincerity, and religious uses. **Existential Faith** is Openness's particular **Mental Model** for continuing engagement with mortal Life. It does not replace the everyday word or presume that every use of it meets this model's anchor.
+**Existential Faith versus ordinary faith.** Ordinary *faith* includes belief, allegiance, reliance, confidence, fidelity, sincerity, and religious uses. **Existential Faith** is Openness's particular **Mental Model** for continuing engagement with mortal Life. It does not replace the everyday word or presume that every use of it meets this model's generative pattern.
 
 **Existential Faith versus Faith In The Journey.** The former supplies a broader model for engagement, including implicit or consciously recognized orientations. The latter identifies mysterious implicit trust discovered through the remembered journey and is Openness's chosen **Preferential Inhabitation**. **Faith In Becoming** is a synonym for Faith In The Journey alone.
 
@@ -140,7 +140,7 @@ These are further ways to consider the model, not conditions added to its **Foun
 
 **The Mystery versus a preferred explanation.** The model makes continued engagement recognizable as a mystery worth investigating. An explanation—biological, relational, psychological, religious, or spiritual—adds its own claims and grounds.
 
-**Existential Faith versus Love.** **Love** is anchored as *attention given freely*. It may help us attend to engagement and disruption, but is not the general cause or synonym of the Existential Faith model.
+**Existential Faith versus Love.** **Love** is defined as *attention given freely*. It may help us attend to engagement and disruption, but is not the general cause or synonym of the Existential Faith model.
 
 **A religious rendering versus a universal religious definition.** A person's tradition may provide an understanding of why and how to engage with Life; Openness can compare it to Existential Faith without rewriting that tradition from outside.
 
@@ -154,23 +154,23 @@ These are further ways to consider the model, not conditions added to its **Foun
 
 ## Relationship to Openness
 
-**G — Generative Openness.** **Fiat Anchor** establishes a chosen conceptual identity, while **Mental Models** names the wider P concept that can illuminate patterns not consciously chosen. **Experiential Re-Imagining**, **Experiential Derivation**, and **Experiential Generalization** explore the first-person genealogy and further application; **Anchored Ambiguity**, **Analogical Projection**, **Analogical Discernment**, and **Recursive Becoming** keep compatible possibilities open to examination.
+**G — Generative Openness.** **Fiat Anchor** establishes a chosen conceptual identity, while **Mental Models** names the wider P concept that can illuminate patterns not consciously chosen. **Experiential Re-Imagining**, **Experiential Derivation**, and **Experiential Generalization** explore the first-person genealogy and further application; **Generative Ambiguity**, **Analogical Projection**, **Analogical Discernment**, and **Recursive Becoming** keep compatible possibilities open to examination.
 
 **P — Philosophical Openness.** **My Self**, **My Awareness**, **The Self**, **Awareness**, **The Unchosen**, **Mental Models**, **Perspectivity**, **Imaginality**, **Epistemic Groundedness**, **Discernment**, **Epistemic Hospitality**, **Closedness**, and **Blind Certainty** help distinguish lived engagement, implicit patterns, deliberately offered concepts, interpretive projection, and possibilities that may be overlooked. The recognition of a model need not bring every process it concerns into conscious view.
 
-**S — Spiritual Openness.** Existential Faith gives living inquiry a model for examining engagement, possible disruption, and renewed forms of participation in mortal Life. **Faith In The Journey** is the specific trust-oriented **Preferential Inhabitation** Openness chooses. **Love**, **The Path of the Noble Heart**, and the private learning contemplated through **The River-Truth of Tears** may deepen the inquiry without becoming necessary conditions of the anchor.
+**S — Spiritual Openness.** Existential Faith gives living inquiry a model for examining engagement, possible disruption, and renewed forms of participation in mortal Life. **Faith In The Journey** is the specific trust-oriented **Preferential Inhabitation** Openness chooses. **Love**, **The Path of the Noble Heart**, and the private learning contemplated through **The River-Truth of Tears** may deepen the inquiry without becoming necessary conditions of the generative pattern.
 
 **T — Transcendent Openness.** **That Which Is Larger** can help contemplate what exceeds—or might exceed—present understanding, including possible purposes, relationships, and the fate of Awareness. **The Shadow of TWIL**, **The Rendering of TWIL's Shadow**, and **The Faithful Rendering** offer distinctions among what is encountered, represented, and inferred. They invite inquiry without supplying a compulsory religious or metaphysical answer.
 
 ## Naming and Usage
 
-**Existential Faith** — canonical S — Spiritual Openness **Mental Model** and **Fiat Anchor** with **Anchored Ambiguity** for continuing engagement with mortal Life, including implicit, unrecognized, and consciously inhabited orientations. **The conceptual anchor** is deliberately stewarded; **the possible operative pattern** need not have been knowingly chosen.
+**Existential Faith** — canonical S — Spiritual Openness **Mental Model** and **Fiat Anchor** employing **Generative Ambiguity** for continuing engagement with mortal Life, including implicit, unrecognized, and consciously inhabited orientations. **The conceptual generative pattern** is deliberately stewarded; **the possible operative pattern** need not have been knowingly chosen.
 
 **Faith In The Journey** — Openness's preferentially inhabited form of **Existential Faith**, independently stewarded through its own minimal **Fiat Anchor**. The two concepts are related but do not share identical boundaries.
 
 **Faith In Becoming** — accepted synonym for **Faith In The Journey**. It is not a separate maintained concept and should not be used as the name of the general Existential Faith model.
 
-*faith, religious faith, keeping faith, good faith, faith in a friend* — ordinary-language uses retain their diverse inherited meanings. No independent generic **Faith** anchor is adopted in this package.
+*faith, religious faith, keeping faith, good faith, faith in a friend* — ordinary-language uses retain their diverse inherited meanings. No independent generic **Faith** generative pattern is adopted in this package.
 
 *My engagement with Life* — a contextual description for the model's experiential starting point, not an additional Seed constituent or independently maintained concept.
 
@@ -220,7 +220,7 @@ An infant wakes and grows through bodily rhythms, relationships, and dependencie
 
 ## Boundary
 
-**Existential Faith** is an Openness **Mental Model** and **Fiat Anchor** with **Anchored Ambiguity** for continued engagement with Life amid uncertainty and mortality. It can be examined as an implicit or consciously inhabited organization of expectation, interpretation, and response; the philosophical concept and whatever underlies a particular life remain distinguishable. The reader may look for these patterns in first-person memory, changes in engagement, the stories of others, and experiences of ordinary or spiritual life.
+**Existential Faith** is an Openness **Mental Model** and **Fiat Anchor** employing **Generative Ambiguity** for continued engagement with Life amid uncertainty and mortality. It can be examined as an implicit or consciously inhabited organization of expectation, interpretation, and response; the philosophical concept and whatever underlies a particular life remain distinguishable. The reader may look for these patterns in first-person memory, changes in engagement, the stories of others, and experiences of ordinary or spiritual life.
 
 **Its application is open to further inquiry.** Disengagement, numbness, boredom, diminished interest, depression, and suicidal thinking may illuminate a possible disruption of Existential Faith; they may also involve other important processes and circumstances. Openness does not close the inquiry by decree or replace the person's situated needs with a total explanation. The model is compatible with seeking care, protecting oneself, resting, and changing direction. The possibility that **My Awareness** ends with embodied life remains open beside other compatible accounts; neither is compulsory.
 

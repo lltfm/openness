@@ -10,7 +10,7 @@
 
 - Can Discernment occur before a Self recognizes that it is discerning?
 - What is the difference between noticing, distinguishing, interpreting, and deciding?
-- Does the anchor's phrase *whole Self* describe a unity that can be encountered, or an aspiration toward integrating partially accessible influences?
+- Does the identifying meaning's phrase *whole Self* describe a unity that can be encountered, or an aspiration toward integrating partially accessible influences?
 - Can discernment occur in silent attention, dream, play, bodily action, or an encounter without deliberate reasoning?
 - Does the discovery of an error necessarily imply that no discernment occurred earlier?
 - When does continuing Discernment become rumination, and how might its difference become recognizable?
@@ -26,7 +26,7 @@
 
 ## Discernment and Blind Certainty
 
-- Is the **Self-Honesty** specified in the anchor sufficient to distinguish discernment from a manipulator's highly developed practical intelligence?
+- Is the **Self-Honesty** specified in the identifying meaning sufficient to distinguish discernment from a manipulator's highly developed practical intelligence?
 - Can someone accurately predict and exploit another's vulnerabilities while remaining in Blind Certainty regarding their own superior-knowing story?
 - May a person genuinely discern in one respect while remaining unknowingly closed in another?
 - How does recognizing one previously unnoticed refusal change Discernment without guaranteeing complete openness?

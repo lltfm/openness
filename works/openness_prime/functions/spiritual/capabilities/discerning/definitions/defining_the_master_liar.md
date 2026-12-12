@@ -97,11 +97,11 @@ In seeking to master outcomes, it becomes governed by the need for mastery.
 
 The Master Liar gives intense attention: it watches, categorizes, rewards, ridicules, instructs, and selects what another person is permitted to become. Sometimes that attention is deliberately and freely given, though it is hostile, instrumental, or degrading.
 
-This permits a provocative **Anchored Ambiguity**: at the minimal anchor, such negative attention may be examined as a dark manifestation of Love, even while the Master Liar has abandoned love in the familiar sense of benevolent care for another's freedom and well-being.
+This invites a provocative possibility through **Generative Ambiguity**: from Love’s generative pattern, such negative attention may be examined as a dark manifestation of Love, even while the Master Liar has abandoned love in the familiar sense of benevolent care for another's freedom and well-being.
 
 The archetype neither loves others nor itself in that familiar benevolent sense. Its apparent devotion to Self is entangled with contempt for vulnerability, dependency, and the limits of its own knowing.
 
-**Attention is not approval. Love's minimal anchor is not a moral endorsement of what attention does.** Whether attention directed toward domination is meaningfully *free*, or is itself compelled by the desire to control, remains a consequential question for [**Questioning The Master Liar**](questioning_the_master_liar.md).
+**Attention is not approval. Love's minimal generative pattern is not a moral endorsement of what attention does.** Whether attention directed toward domination is meaningfully *free*, or is itself compelled by the desire to control, remains a consequential question for [**Questioning The Master Liar**](questioning_the_master_liar.md).
 
 ### The Master Liar Within
 

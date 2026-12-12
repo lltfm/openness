@@ -23,7 +23,7 @@ What is **Stepping Back**?
 
 *But also perhaps more?*
 
-**Stepping Back** belongs primarily to **P — Philosophical Openness**, under **Stepping Back**, within the family of concepts concerned with [**Perspectivity**](defining_perspectivity.md). It is a [**Fiat Anchor**](../../../../generative/capabilities/creating/definitions/defining_fiat_anchor.md) with [**Anchored Ambiguity**](../../../../generative/capabilities/imagining/definitions/defining_anchored_ambiguity.md), gathering a recognizable mental movement without deciding all the ways it may arise or be realized. The movement makes room for reconsideration, reaffirmation, or change without requiring the rejection of a perspective or departure from an encounter.
+**Stepping Back** belongs primarily to **P — Philosophical Openness**, under **Stepping Back**, within the family of concepts concerned with [**Perspectivity**](defining_perspectivity.md). It is a [**Fiat Anchor**](../../../../generative/capabilities/creating/definitions/defining_fiat_anchor.md) employing [**Generative Ambiguity**](../../../../generative/capabilities/imagining/definitions/defining_precise_ambiguity.md#generative-ambiguity), gathering a recognizable mental movement without deciding all the ways it may arise or be realized. The movement makes room for reconsideration, reaffirmation, or change without requiring the rejection of a perspective or departure from an encounter.
 
 In the spirit of **For I Know I Do Not Know**, this definition gives form to what Openness presently recognizes as **Stepping Back**. Its companion, [**Questioning Stepping Back**](questioning_stepping_back.md), invites exploration of its beginnings, limits, further meanings, and possible fruits.
 
@@ -42,7 +42,7 @@ A perspective can organize what we attend to, how we interpret what we encounter
 
 **Stepping Back** makes the perspective itself available for attention and examination, along with our relationship to it. The mental distance is relational: it is distance from *this* perspective as an unquestioned or exclusively operative way of understanding, not distance from all possible perspectives. We may continue to understand, use, or cherish the perspective while examining what it contributes and what it leaves unrecognized.
 
-The anchor gathers these movements into a chosen conceptual unity. It does not create the movements themselves or identify one necessary psychological mechanism. The distance may be momentary, gradual, partial, or sustained; its further dimensions remain open through **Anchored Ambiguity**.
+The generative pattern gathers these movements into a chosen conceptual unity. It does not create the movements themselves or identify one necessary psychological mechanism. The distance may be momentary, gradual, partial, or sustained; its further dimensions remain open through **Generative Ambiguity**.
 
 ### Returning to What Is Encountered
 
@@ -66,7 +66,7 @@ The first convincing interpretation may begin to organize attention before alter
 
 Stepping back can occur as an interpretation first arises, after a perspective becomes habitual, or long after it becomes part of an identity. It can allow an already favored interpretation to be reaffirmed on stronger grounds, modified, relinquished, or left unsettled. It need not convert every encounter into an explicit competition among explanations.
 
-[**Closedness**](../../recognizing/definitions/defining_closedness.md) becomes relevant when listening is refused. [**Blind Certainty**](../../recognizing/definitions/defining_blind_certainty.md), anchored as *an unawareness of closedness*, may become recognizable through renewed attention to one's own refusals. Neither having a perspective nor failing to notice it immediately establishes either condition. Stepping back can also occur from a well-supported account to understand its scope more clearly.
+[**Closedness**](../../recognizing/definitions/defining_closedness.md) becomes relevant when listening is refused. [**Blind Certainty**](../../recognizing/definitions/defining_blind_certainty.md), defined as *an unawareness of closedness*, may become recognizable through renewed attention to one's own refusals. Neither having a perspective nor failing to notice it immediately establishes either condition. Stepping back can also occur from a well-supported account to understand its scope more clearly.
 
 ### The Unchosen and the Available
 
@@ -82,7 +82,7 @@ Stepping back from emotional attachment to the *truth of an explanation* is dist
 
 [**Suspending Judgment**](../../becoming/definitions/defining_suspending_judgment.md) preserves openness to further understanding without permanently deciding the truth of a perspective. [**Preferential Inhabitation**](../../inhabiting/definitions/defining_preferential_inhabitation.md) permits a deliberate, revisable choice to live or inquire from one perspective while Suspending Judgment continues. Stepping back may renew either possibility, without requiring a person to repeatedly reopen a well-supported conclusion in the absence of relevant reasons. Practical decisions may be necessary even when inquiry remains incomplete.
 
-Other Selves can help us notice what our present understanding excludes. Through [**Intersubjectivity**](defining_intersubjectivity.md), conversation, disagreement, corroboration, and shared inquiry may provide further perspectives. The offered interpretations of others are also available for examination; none acquires automatic ownership of our assent. Openness's freely offered ethical preferences regarding this freedom are developed in [**The Ethics of Perspectivity**](../../../ethics/the_ethics_of_perspectivity.md), rather than made conditions of the anchor.
+Other Selves can help us notice what our present understanding excludes. Through [**Intersubjectivity**](defining_intersubjectivity.md), conversation, disagreement, corroboration, and shared inquiry may provide further perspectives. The offered interpretations of others are also available for examination; none acquires automatic ownership of our assent. Openness's freely offered ethical preferences regarding this freedom are developed in [**The Ethics of Perspectivity**](../../../ethics/the_ethics_of_perspectivity.md), rather than made conditions of the generative pattern.
 
 ### TWIL as a Lens for Stepping Back
 
@@ -192,7 +192,7 @@ Someone applies TWIL to an unfamiliar event and begins assuming that every puzzl
 
 **Stepping Back** identifies a possible mental movement, not a duty to examine every thought, abandon emotional investment in life, cultivate permanent detachment, or doubt every well-grounded understanding. It does not establish access to a perspective-free standpoint, guarantee control over belief, or require a particular further choice. Neither not stepping back nor finding the movement difficult establishes moral deficiency or Blind Certainty.
 
-The conceptual anchor leaves open how this movement may develop, how far it may extend, and what other forms of recognition or change may be compatible with it. Openness's preference for cultivating it is distinguishable from its identifying meaning.
+The conceptual generative pattern leaves open how this movement may develop, how far it may extend, and what other forms of recognition or change may be compatible with it. Openness's preference for cultivating it is distinguishable from its identifying meaning.
 
 ## Summary
 

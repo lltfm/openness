@@ -231,7 +231,7 @@ This can be an expression of **Recursive Becoming**, not a promise of progressiv
 
 ## Relationship to Openness
 
-**G — Generative Openness.** The cycle is already intuitively operative in generating possibilities and making art. **Saltem Hoc**, **Anchored Ambiguity**, **The Lens of Openness**, **Perspective-Taking**, **Poiesis**, and **Transformative Inquiry** may unfold meanings without deciding their ultimate truth. Completing and sharing **Transformative Art** can require a concentrated, temporarily closed commitment to particular forms. When a work is finished—or attachment to its exclusive meaning is noticed—return may occur naturally. The function need not recite the cycle explicitly at every step.
+**G — Generative Openness.** The cycle is already intuitively operative in generating possibilities and making art. **Saltem Hoc**, **Generative Ambiguity**, **The Lens of Openness**, **Perspective-Taking**, **Poiesis**, and **Transformative Inquiry** may unfold meanings without deciding their ultimate truth. Completing and sharing **Transformative Art** can require a concentrated, temporarily closed commitment to particular forms. When a work is finished—or attachment to its exclusive meaning is noticed—return may occur naturally. The function need not recite the cycle explicitly at every step.
 
 **P — Philosophical Openness.** P gives the epistemic relationships especially explicit expression. **The Philomath** investigates, learns, discerns, and develops more or less strongly supported preferences. **Discernment** and **Epistemic Groundedness** help evaluate reasons and evidence; **Epistemic Hospitality** welcomes relevant possibilities; **Preferential Inhabitation** permits a perspective to guide investigation **during** suspension. **P does not decide truths for the reader or Openness.** It may prefer how to guide a finite unfolding without claiming to exhaust an unbounded possibility space.
 
@@ -239,7 +239,7 @@ This can be an expression of **Recursive Becoming**, not a promise of progressiv
 
 **T — Transcendent Openness.** Encounters with other people, possible entities, relationships, and **That Which Is Larger** may exceed existing Renderings. The cycle permits exploration without assuming a beneficial revelation or granting another participant a right to impose their interpretations. Genuine relationships can call for decisions about care, distance, collaboration, consent, or boundaries. Their consequences remain while inquiry continues.
 
-**Open Stewardship.** A maintained definition may be approved, relied upon, and explicitly revised without making it a final decree about reality or obliging others to adopt it. **Openness Prime** can maintain faithful conceptual continuity while permitting readers to reject, adapt, or fork its works. A new preference does not silently amend a stewarded anchor.
+**Open Stewardship.** A maintained definition may be approved, relied upon, and explicitly revised without making it a final decree about reality or obliging others to adopt it. **Openness Prime** can maintain faithful conceptual continuity while permitting readers to reject, adapt, or fork its works. A new preference does not silently amend a stewarded identifying meaning.
 
 ## Naming and Usage
 
