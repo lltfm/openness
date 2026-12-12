@@ -150,7 +150,7 @@ The wider ethical questions of freely chosen attention, consent, influence, and 
 
 ## Naming and Usage
 
-**Love** — the capitalized Openness Concept, a **Fiat Form** employing **Generative Ambiguity** through **Saltem Hoc**, minimally *attention given freely*. It is intended as a synonym for all uses of *love* though this should be evaluated on a case-by-case basis. It is not a demand for affection, or a claim that loving conduct is always beneficial.
+**Love** — the capitalized Openness Concept, a **Fiat Form** employing **Generative Ambiguity** through **Saltem Hoc**, minimally *attention given freely*. It is intended to be used synonymously for all uses of *love* though this should be evaluated on a case-by-case basis. It is not a demand for affection, or a claim that loving conduct is always beneficial.
 
 *love*, *loving*, *being in love* — ordinary expressions for feelings, relationships, commitments, practices, and experiences. Use lowercase when the distinct Openness generative pattern is not intended.
 

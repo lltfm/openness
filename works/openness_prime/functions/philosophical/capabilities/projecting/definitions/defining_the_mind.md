@@ -150,7 +150,7 @@ These movements may overlap, recur, or emerge in a different order. They offer a
 
 **Analogical Projection versus Analogical Discernment.** Projection imagines a possible correspondence; [**Analogical Discernment**](../../discerning/definitions/defining_discernment.md#naming-and-usage) investigates whether it fits and why. Correspondence in one function does not establish identical organization, [**Awareness**](../../../../foundational/capabilities/projecting/definitions/defining_awareness.md), or selfhood.
 
-**Default versus explicit Analogical Discernment.** In ordinary encounters with other humans, attributing minds is generally well supported and need not be rebuilt from first principles. Unfamiliar or contested applications call for closer examination. Familiarity alone is not evidence, but not every well-supported belief must be endlessly reopened.
+**Default versus explicit Analogical Discernment.** In ordinary encounters with other humans, attributing minds is generally well supported and need not be rebuilt from first principles. Unfamiliar or contested applications call for closer examination. Familiarity alone is not evidence, but Suspending Judgment does not require continually re-examining every well-supported understanding.
 
 **Correspondence versus identity.** Biological, computational, collective, functional, or speculative applications may illuminate different aspects of **The Mind** without establishing a shared underlying mechanism, identical capacities, or equal confidence in every attribution.
 
@@ -227,6 +227,20 @@ The child projects **The Mind** onto Mira while knowingly treating Mira's mental
 A toy plays a prerecorded crying sound when pressed.
 
 The sound resembles an expression of distress, but by itself gives little reason for an adult to attribute the wider mental life or felt suffering of a distressed person. A younger child might take the toy to have a mind; an older child might knowingly pretend that it does. These different attitudes toward the same projected form should not be confused with evidence that the toy experiences distress, or that the imaginal projection itself is imaginary, or that the projection exists outside the mind that imagines it.
+
+### Example — The Notebook (recursive generative contemplation)
+
+A person regularly records names, recollections, questions, and unfinished thoughts in a notebook. Returning to the notebook sometimes restores a forgotten train of thought, reveals a previously unnoticed relationship, or makes further reasoning possible.
+
+Through **The Mind**, we might initially contemplate the notebook as something external that influences or assists mental activity.
+
+But perhaps more? Might the relationship between the person and the notebook partly constitute what we choose to gather into the conceptual unity called **The Mind**, rather than merely influence it?
+
+Contemplating this alternative delineation gives rise to a new *generative pattern*. From this pattern, further possibilities become recognizable: might a shared notebook participate in the mental life of several people? Might a library, through its relationships with generations of readers, participate in a conceptual unity of mental activity extending across time?
+
+These possibilities illustrate the recursive character of employing **Fiat Anchor**. We may contemplate new ways of delineating the unity and then contemplate possibilities matching those newly formed generative patterns. Whether these formations resonate, bear fruit, or faithfully render what we encounter remains available for **Discernment**.
+
+Contemplating another formation need not change the maintained definition of **The Mind**.
 
 ## Boundary
 
