@@ -31,7 +31,7 @@ This posture is symbolized by the **open circle**: an imprecisely drawn, encircl
 
 ![The open circle of Openness — an unfinished Enso](../../images/openness-enso.jpg)
 
-The opening symbolizes [**My Self-Confession of Not-Knowing**](functions/foundational/capabilities/becoming/definitions/defining_my_self_confession_of_not_knowing.md), through which we acknowledge the limits of our own understanding and remain receptive to [**The Mystery**](functions/foundational/capabilities/projecting/definitions/defining_the_mystery.md)—what remains unknown or incompletely understood, both within and beyond our own familiar experience.
+The opening between the wispy ends symbolizes our direct experience. And, if we choose it, [**My Self-Confession of Not-Knowing**](functions/foundational/capabilities/becoming/definitions/defining_my_self_confession_of_not_knowing.md), through which we can acknowledge the limits of our own understanding and remain receptive to what is. The whitespace within and without the circle both symbolize [**The Mystery**](functions/foundational/capabilities/projecting/definitions/defining_the_mystery.md)—what remains unknown or incompletely understood within us and beyond us.
 
 Openness aspires to [**Nonimposition**](functions/foundational/capabilities/allowing/definitions/defining_nonimposition.md): to give the world *the greatest possible latitude to be as it is*. This aspiration includes ourselves. We honor our own freedom to care for ourselves, establish boundaries, protect what matters, and walk away when we choose. We meet the world as it is while retaining the freedom to respond to it and help shape it.
 
