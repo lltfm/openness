@@ -1,3 +1,6 @@
+> **Editorial note · 16 December 2026**  
+> The earlier “Anchored Ambiguity” terminology is now treated under [Generative Ambiguity](../../generative/capabilities/imagining/definitions/defining_precise_ambiguity.md#generative-ambiguity). A generative pattern guides which possibilities we contemplate. The older combined label “Fiat Anchored Ambiguity” does not by itself warrant classification as a Fiat Anchor. The original text below is unchanged.
+
 # The Truth of Lies — Exploring New Concepts for Openness
 
 I think these works contain the beginnings of an important philosophical development, especially for P — Philosophical Openness.

@@ -17,7 +17,7 @@ Status: needs review
 
 ## Purpose and Status
 
-**The Ethics of Perspectivity** gathers **Openness's chosen ethical commitments and available practices** concerning the offering, evoking, inhabiting, affirming, questioning, and declining of perspectives. It examines how [**Imaginality**](../definitions/defining_imaginality.md), [**Real and Reality**](../definitions/defining_real_and_reality.md), [**Intersubjectivity**](../definitions/defining_intersubjectivity.md), and [**Perspectivity**](../definitions/defining_perspectivity.md), including its analytical sub-concept **Perspectival Dimensionalization**, can participate in understanding, persuasion, social cooperation, and possible manipulation.
+**The Ethics of Perspectivity** gathers **Openness's chosen ethical commitments and available practices** concerning the offering, evoking, inhabiting, affirming, questioning, and declining of perspectives. It examines how [**Imaginality**](../capabilities/stepping_back/definitions/defining_imaginality.md), [**Real and Reality**](../capabilities/stepping_back/definitions/defining_real_and_reality.md), [**Intersubjectivity**](../capabilities/stepping_back/definitions/defining_intersubjectivity.md), and [**Perspectivity**](../capabilities/stepping_back/definitions/defining_perspectivity.md), including its analytical sub-concept **Perspectival Dimensionalization**, can participate in understanding, persuasion, social cooperation, and possible manipulation.
 
 This is an **ethics document**, not a new [**Fiat Anchor**](../../generative/capabilities/creating/definitions/defining_fiat_anchor.md), a revised Foundational Definition, a newly reified [**Generative Method**](../../generative/capabilities/creating/definitions/defining_generative_methods.md), or an authority empowered to certify which accounts count as propaganda. Its aspirations are offered for independent examination. Understanding the underlying definitions does not require adopting this ethic.
 
@@ -49,23 +49,23 @@ A reader may notice that an essay has offered a seemingly omniscient standpoint,
 
 **Stepping back** does not require denying what was encountered, proving the speaker wrong, or refusing the perspective forever. A person may return to the account with clearer awareness of what it offers. They may also disengage, temporarily suspend assent, compare sources, or accept the account after examination.
 
-Openness treats this possibility as a meaningful aspect of interpretive agency. It does not promise that everyone can always step back easily, that a spontaneous thought can be prevented at will, or that all circumstances afford an unrestricted choice. [**The Unchosen**](../definitions/defining_the_unchosen.md) helps distinguish what first arises without deliberate selection from what responses may later become possible.
+Openness treats this possibility as a meaningful aspect of interpretive agency. It does not promise that everyone can always step back easily, that a spontaneous thought can be prevented at will, or that all circumstances afford an unrestricted choice. [**The Unchosen**](../capabilities/discerning/definitions/defining_the_unchosen.md) helps distinguish what first arises without deliberate selection from what responses may later become possible.
 
 ### Interpretive Sovereignty and Nonimposition
 
 **Interpretive sovereignty** here names Openness's chosen commitment to people's latitude to decide what interpretations they will provisionally inhabit, prefer, affirm, dispute, or set aside. Another person's expertise, a group's consensus, an institution's power, or the elegance of a representation does not by itself become ownership of someone's inward assent.
 
-The freedom is reciprocal. A writer may advocate; a reader may disagree; a friend may challenge the reader's reasons; a reader may reconsider. Openness aspires to leave all of those possibilities available. A refusal to adopt a perspective does not by itself establish [**Closedness**](../core/definitions/defining_closedness.md), [**Blind Certainty**](../core/definitions/defining_blind_certainty.md), ignorance, or moral deficiency. Nor does the refusal automatically become evidence of wisdom.
+The freedom is reciprocal. A writer may advocate; a reader may disagree; a friend may challenge the reader's reasons; a reader may reconsider. Openness aspires to leave all of those possibilities available. A refusal to adopt a perspective does not by itself establish [**Closedness**](../capabilities/recognizing/definitions/defining_closedness.md), [**Blind Certainty**](../capabilities/recognizing/definitions/defining_blind_certainty.md), ignorance, or moral deficiency. Nor does the refusal automatically become evidence of wisdom.
 
 Sovereignty over interpretation does not imply sovereignty over others' bodies, property, safety, or decisions. Ethical questions about resulting action remain distinct, and persons may set boundaries, withdraw, or seek protection. This ethic does not require anyone to become an unwilling audience.
 
 ## The Ethics of Disclosure
 
-[**Perspectival Dimensionalization**](../definitions/defining_perspectivity.md#perspectival-dimensionalization) can show where a description moves from a first-person encounter to an [**imaginal perspective**](../definitions/defining_imaginality.md). Openness values the possibility that such movements become recognizable, especially when a hidden attribution could materially change how an account is understood.
+[**Perspectival Dimensionalization**](../capabilities/stepping_back/definitions/defining_perspectivity.md#perspectival-dimensionalization) can show where a description moves from a first-person encounter to an [**imaginal perspective**](../capabilities/stepping_back/definitions/defining_imaginality.md). Openness values the possibility that such movements become recognizable, especially when a hidden attribution could materially change how an account is understood.
 
 The appropriate degree of disclosure varies. A novel may openly invite readers into a fictional omniscient narration. A museum placard may economically summarize strong historical evidence. A scientific paper may state a supported conclusion without repeatedly narrating every researcher's standpoint. A contested claim about a neighbor's private motive may benefit from explicit attribution. **No universal quota of disclaimers follows from this ethic.**
 
-Openness **does** adopt a specific *editorial convention* for its formal definitions: first consequential perspective shifts are to be made recognizable, and the preferred high-precision *imaginal-intersubjective-reality* (i.e., [**Reality**](../definitions/defining_real_and_reality.md)) is normally introduced before the compressed capitalized term. This is a rule for the accuracy of Openness's own technical writing, not a demand that all speech everywhere follow the same convention. Its operative home is the [**Openness Definition Guidelines**](../../../guidelines/guidelines_definitions.md); [**Real and Reality**](../definitions/defining_real_and_reality.md#naming-and-usage) owns the terminology itself.
+Openness **does** adopt a specific *editorial convention* for its formal definitions: first consequential perspective shifts are to be made recognizable, and the preferred high-precision *imaginal-intersubjective-reality* (i.e., [**Reality**](../capabilities/stepping_back/definitions/defining_real_and_reality.md)) is normally introduced before the compressed capitalized term. This is a rule for the accuracy of Openness's own technical writing, not a demand that all speech everywhere follow the same convention. Its operative home is the [**Openness Definition Guidelines**](../../../guidelines/guidelines_definitions.md); [**Real and Reality**](../capabilities/stepping_back/definitions/defining_real_and_reality.md#naming-and-usage) owns the terminology itself.
 
 The virtue of disclosure is contextual: **make an important inference inspectable without making the text unusable**. Longer phrases may be appropriate where a short form creates false certainty; a brief initial dimensionalization may permit concise ordinary language thereafter. This is [**Semantic Compression**](../../generative/capabilities/writing/definitions/defining_semantic_compression.md) joined with [**Brevity Without Loss of Essential Meaning**](../../generative/capabilities/writing/definitions/defining_brevity_without_loss_of_essential_meaning.md).
 
@@ -87,7 +87,7 @@ Several different phenomena can produce similar effects:
 
 **Unnoticed perspective shift.** A reader moves into a narrated or attributed vantage without explicitly recognizing the move. This may be a routine feature of language and does not establish the author's intention.
 
-**Implied consensus.** Words such as *we*, *everyone*, *scientists*, *the people*, or *the community* may accurately describe a specified group, summarize a qualified majority, or disguise significant heterogeneity. [**Intersubjectivity**](../definitions/defining_intersubjectivity.md#imaginal-group-attribution-and-heterogeneity) defines the underlying distinctions.
+**Implied consensus.** Words such as *we*, *everyone*, *scientists*, *the people*, or *the community* may accurately describe a specified group, summarize a qualified majority, or disguise significant heterogeneity. [**Intersubjectivity**](../capabilities/stepping_back/definitions/defining_intersubjectivity.md#imaginal-group-attribution-and-heterogeneity) defines the underlying distinctions.
 
 **Omniscient narration.** An author describes motives, fears, intentions, or events as though they were directly available from an unlocated viewpoint. This may be an overt fictional convention, a helpful summary of strong evidence, an unexamined habit, or a misleading attribution.
 
@@ -111,7 +111,7 @@ Nor can the recognition that labels are contestable be used to make evidence per
 
 A group can be named, can act through recognized practices, can develop consensus, and can remain internally divided. An institution's official statement is not automatically a report of every member's private experience. A survey result, majority vote, unanimous recorded resolution, and claim about *what everyone knows* are not interchangeable.
 
-This matters especially when a public-world account is represented from an apparently collective vantage. A reader may understand the offered account while distinguishing the actual constituency, its authorized speakers, the evidence for consensus, and any voices that are absent or dissenting. A group may be modeled functionally through [**The Mind**](../definitions/defining_the_mind.md) without requiring a conclusion that it possesses one [**Awareness**](../../foundational/capabilities/projecting/definitions/defining_awareness.md).
+This matters especially when a public-world account is represented from an apparently collective vantage. A reader may understand the offered account while distinguishing the actual constituency, its authorized speakers, the evidence for consensus, and any voices that are absent or dissenting. A group may be modeled functionally through [**The Mind**](../capabilities/projecting/definitions/defining_the_mind.md) without requiring a conclusion that it possesses one [**Awareness**](../../foundational/capabilities/projecting/definitions/defining_awareness.md).
 
 Openness values careful representation of others, particularly when a summary may affect their standing, opportunities, or safety. This aspiration is not a rule that every group statement must enumerate every member or that dissent always invalidates institutional decisions. Specific contexts differ. Readers retain their freedom to investigate and assess those choices rather than inherit a predetermined verdict from this ethics.
 
@@ -123,7 +123,7 @@ A person may nevertheless choose not to affirm an offered account. Openness does
 
 The ethic distinguishes inward assent, publicly stated judgment, voluntary association, and outward action. A person's freedom to consider an interpretation does not settle obligations to others when acting on it. Questions of consent, confidentiality, reliance, shared resources, institutional authority, and harm may require additional ethical and practical evaluation.
 
-Openness welcomes [**Discernment**](../definitions/defining_discernment.md), [**Epistemic Groundedness**](../../generative/capabilities/grounding/definitions/defining_epistemic_groundedness.md), and [**Epistemic Hospitality**](../../foundational/capabilities/cultivating/definitions/defining_epistemic_hospitality.md) without requiring readers to manufacture doubt about strong evidence or resolve every question before acting.
+Openness welcomes [**Discernment**](../capabilities/discerning/definitions/defining_discernment.md), [**Epistemic Groundedness**](../../generative/capabilities/grounding/definitions/defining_epistemic_groundedness.md), and [**Epistemic Hospitality**](../../foundational/capabilities/allowing/definitions/defining_epistemic_hospitality.md) without requiring readers to manufacture doubt about strong evidence or resolve every question before acting.
 
 ## A Noncompulsory Toolkit for Reader Agency
 
@@ -216,19 +216,19 @@ If its author calls a critic *closed* or *captured* simply for disagreeing, the 
 
 **Caring versus compelled agreement.** A recipient may share an aspiration or concern without accepting the particular policy, explanation, or donation demanded by a message.
 
-**Withdrawal versus suppression.** An individual may step back, establish boundaries, or refuse an encounter. Questions concerning organized coercion, censorship, and sanctions connect to [**The Ethics of Closedness**](ethics_of_closedness.md) and warrant separate analysis.
+**Withdrawal versus suppression.** An individual may step back, establish boundaries, or refuse an encounter. Questions concerning organized coercion, censorship, and sanctions connect to [**The Ethics of Closedness**](the_ethics_of_closedness.md) and warrant separate analysis.
 
-**Epistemic humility versus indiscriminate doubt.** Considering a perspective as represented does not require treating all claims as equally credible; [**Discernment**](../definitions/defining_discernment.md) and continuing inquiry remain available.
+**Epistemic humility versus indiscriminate doubt.** Considering a perspective as represented does not require treating all claims as equally credible; [**Discernment**](../capabilities/discerning/definitions/defining_discernment.md) and continuing inquiry remain available.
 
 ## Relationship to Openness
 
 **G — Generative Openness.** Art, narratives, images, and [**Resonant Questions**](../../generative/capabilities/writing/definitions/defining_resonant_questions.md) can offer unfamiliar viewpoints with great imaginative power. **Nonimposition** supports the aspiration to make participation and assent free rather than covertly manufactured.
 
-**P — Philosophical Openness.** The ethics is a companion to the five conceptual definitions in this family. [**The Ethics of Closedness**](ethics_of_closedness.md), [**Epistemic Groundedness**](../../generative/capabilities/grounding/definitions/defining_epistemic_groundedness.md), [**Blind Certainty**](../core/definitions/defining_blind_certainty.md), and [**Suspending Judgment**](../core/definitions/defining_suspending_judgment.md) provide related but independently stewarded considerations.
+**P — Philosophical Openness.** The ethics is a companion to the five conceptual definitions in this family. [**The Ethics of Closedness**](the_ethics_of_closedness.md), [**Epistemic Groundedness**](../../generative/capabilities/grounding/definitions/defining_epistemic_groundedness.md), [**Blind Certainty**](../capabilities/recognizing/definitions/defining_blind_certainty.md), and [**Suspending Judgment**](../capabilities/becoming/definitions/defining_suspending_judgment.md) provide related but independently stewarded considerations.
 
 **S — Spiritual Openness.** Listening, care, spiritual testimony, vulnerability, and choosing can involve strong invitations to inhabit another person's interpretation. No one individual's first-person encounter becomes another person's obligatory belief merely by being deeply meaningful.
 
-**T — Transcendent Openness.** [**That Which Is Larger**](../../transcendent/core/defining_that_which_is_larger.md) and [**The Faithful Rendering**](../../transcendent/core/defining_that_which_is_larger.md#the-faithful-rendering) invite fidelity to encounters, epistemic status, and further possibilities while leaving readers free to examine offered interpretations.
+**T — Transcendent Openness.** [**That Which Is Larger**](../../transcendent/capabilities/relating/definitions/defining_that_which_is_larger.md) and [**The Faithful Rendering**](../../transcendent/capabilities/relating/definitions/defining_that_which_is_larger.md#the-faithful-rendering) invite fidelity to encounters, epistemic status, and further possibilities while leaving readers free to examine offered interpretations.
 
 ## Boundary and Ongoing Inquiry
 

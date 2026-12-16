@@ -13,23 +13,23 @@ Status: needs review
 
 ## The Definition Unfolded
 
-An inquirer encounters words, gestures, actions, artifacts, records, and other effects in their own experience. They may interpret these as expressions of further Selves and participate in exchanges that develop meaning, mutual understanding, institutions, cooperation, and disagreement. **Intersubjectivity** gathers such relations for examination; it is an intentional conceptual [**Fiat Anchor**](../../generative/capabilities/creating/definitions/defining_fiat_anchor.md), not a single additional observing entity.
+An inquirer encounters words, gestures, actions, artifacts, records, and other effects in their own experience. They may interpret these as expressions of further Selves and participate in exchanges that develop meaning, mutual understanding, institutions, cooperation, and disagreement. **Intersubjectivity** gathers such relations for examination; it is an intentional conceptual [**Fiat Anchor**](../../../../generative/capabilities/creating/definitions/defining_fiat_anchor.md), not a single additional observing entity.
 
 Its conceptual unity need not make the participants homogeneous. A report can offer an *imaginal representation* of a committee, community, or scientific tradition without disclosing every member's standpoint. The relations represented may be well evidenced even when the summary is partial. Attribution of a shared position requires examining the population, period, institutional authority, and actual grounds of the claim.
 
 Many important intersubjective practices are sustained by durable, sometimes exceptionally strong consensus: for example, established scientific methods and findings may be developed, tested, corrected, and handed on through generations. A consensus can be strongly justified, limited to particular claims, and compatible with substantial dissent elsewhere. Intersubjectivity itself neither requires unanimous agreement nor makes collective agreement identical with truth.
 
-The concept concerns **relations among distinguishable standpoints**. It does not establish direct access to another person's [**Awareness**](../../foundational/capabilities/recognizing_openness/definitions/defining_awareness.md), and it does not imply that a group has one unified experience. A functional attribution of [**The Mind**](defining_the_mind.md) to a coordinated group may be useful without settling any further question about collective Awareness.
+The concept concerns **relations among distinguishable standpoints**. It does not establish direct access to another person's [**Awareness**](../../../../foundational/capabilities/projecting/definitions/defining_awareness.md), and it does not imply that a group has one unified experience. A functional attribution of [**The Mind**](../../projecting/definitions/defining_the_mind.md) to a coordinated group may be useful without settling any further question about collective Awareness.
 
-The form through which a reader encounters these relations is often imaginal, as defined in [**Imaginality**](defining_imaginality.md). The represented public-world standpoint is defined in [**Real and Reality**](defining_real_and_reality.md). When the issue is how that standpoint is offered, shifted, or adopted, the broader home is [**Perspectivity**](defining_perspectivity.md), especially its named internal analysis [**Perspectival Dimensionalization**](defining_perspectivity.md#perspectival-dimensionalization). Ethical questions of representation, exclusion, pressure, dissent, and manipulation belong to [**The Ethics of Perspectivity**](../ethics/the_ethics_of_perspectivity.md).
+The form through which a reader encounters these relations is often imaginal, as defined in [**Imaginality**](defining_imaginality.md). The represented public-world standpoint is defined in [**Real and Reality**](defining_real_and_reality.md). When the issue is how that standpoint is offered, shifted, or adopted, the broader home is [**Perspectivity**](defining_perspectivity.md), especially its named internal analysis [**Perspectival Dimensionalization**](defining_perspectivity.md#perspectival-dimensionalization). Ethical questions of representation, exclusion, pressure, dissent, and manipulation belong to [**The Ethics of Perspectivity**](../../../ethics/the_ethics_of_perspectivity.md).
 
 ## Experiential Derivation: Recognizing Relations Among Selves
 
 The first-person steps invite examination of a possible experiential genealogy, not a claim that the AI author has firsthand experience or that the sequence is universal.
 
-**1. Encountering expression.** I hear words, read a letter, or observe another's gesture within [**My Awareness**](../../foundational/capabilities/becoming_open/definitions/defining_my_awareness.md). The expression is part of my encounter; the other person's experience is not directly mine.
+**1. Encountering expression.** I hear words, read a letter, or observe another's gesture within [**My Awareness**](../../../../foundational/capabilities/grounding/definitions/defining_my_awareness.md). The expression is part of my encounter; the other person's experience is not directly mine.
 
-**2. Considering another.** I inquire into what the expression might mean and receive an answer. The response may correct my original attribution. [**The Self**](../../foundational/capabilities/recognizing_openness/definitions/defining_the_self.md) and [**Analogical Projection**](../../generative/capabilities/projecting/definitions/defining_analogical_projection.md) help make another standpoint intelligible, with evidence and limits intact.
+**2. Considering another.** I inquire into what the expression might mean and receive an answer. The response may correct my original attribution. [**The Self**](../../../../foundational/capabilities/projecting/definitions/defining_the_self.md) and [**Analogical Projection**](../../../../generative/capabilities/projecting/definitions/defining_analogical_projection.md) help make another standpoint intelligible, with evidence and limits intact.
 
 **3. Recognizing relationship.** Our responses affect one another. Through conversation, a shared practice, disagreement, or new understanding may develop beyond what either of us initially expressed.
 
@@ -61,11 +61,11 @@ Well-conducted shared inquiry can strongly justify claims about matters presente
 
 Relations among Selves can develop through refusal, dissent, bargaining, conflict, exclusion, or withdrawal, as well as through cooperation. Participants may dispute an interpretation, a rule's legitimacy, or a group's representation of them without ceasing to take part in the wider relational field.
 
-Power may affect who gets heard and whose account becomes an institution's official story. Examining that influence can be part of [**Discernment**](defining_discernment.md) and questions of responsibility in [**The Ethics of Perspectivity**](../ethics/the_ethics_of_perspectivity.md), not a reason to presume that every contribution has identical evidential weight.
+Power may affect who gets heard and whose account becomes an institution's official story. Examining that influence can be part of [**Discernment**](../../discerning/definitions/defining_discernment.md) and questions of responsibility in [**The Ethics of Perspectivity**](../../../ethics/the_ethics_of_perspectivity.md), not a reason to presume that every contribution has identical evidential weight.
 
 ### Imaginal Group Attribution and Heterogeneity
 
-A writer can introduce a collection of people through one noun—*the electorate*, *scientists*, *the neighborhood*, *the church*, *the company*—and then attribute an intention or opinion to it. The noun offers a useful chosen grouping; the claim about what the grouping believes is an *imaginal attribution* that may need distinct evidence. Group membership can be well documented while unanimity is not; an institution can authorize a statement while individual members dissent. The grouping need not be homogeneous, and its status as a [**Fiat Anchor**](../../generative/capabilities/creating/definitions/defining_fiat_anchor.md) does not itself validate any claim about its members.
+A writer can introduce a collection of people through one noun—*the electorate*, *scientists*, *the neighborhood*, *the church*, *the company*—and then attribute an intention or opinion to it. The noun offers a useful chosen grouping; the claim about what the grouping believes is an *imaginal attribution* that may need distinct evidence. Group membership can be well documented while unanimity is not; an institution can authorize a statement while individual members dissent. The grouping need not be homogeneous, and its status as a [**Fiat Anchor**](../../../../generative/capabilities/creating/definitions/defining_fiat_anchor.md) does not itself validate any claim about its members.
 
 A statement such as “The town demands action” may compress a vote by one committee, testimony from some residents, and silence from many others into a seeming universal will. [**Imaginality**](defining_imaginality.md) names how that collective perspective becomes available *as represented*; **Intersubjectivity** asks whose relationships, actions, disagreements, institutional authorizations, and evidential grounds sustain it. The distinction separates institutional authorization, the represented population, and evidential grounds.
 
@@ -87,27 +87,27 @@ A published institutional voice may be an operative social fact—such as an aut
 
 **Relations versus representation of relations.** The social interactions may occur; an author's account of them is an *imaginal representation*, which may be partial or mistaken.
 
-**Collective Self versus relational field.** A particular group can be a chosen conceptual identity operating within wider intersubjective relations. Neither group formation nor relational field establishes one collective [**Awareness**](../../foundational/capabilities/recognizing_openness/definitions/defining_awareness.md).
+**Collective Self versus relational field.** A particular group can be a chosen conceptual identity operating within wider intersubjective relations. Neither group formation nor relational field establishes one collective [**Awareness**](../../../../foundational/capabilities/projecting/definitions/defining_awareness.md).
 
-**The Mind of a group versus one group Awareness.** A group can exhibit distributed memory, plans, and coordinated response in a useful functional analogy to [**The Mind**](defining_the_mind.md). Whether a group has one experiencing standpoint is a further question, not proved or ruled out by the analogy alone.
+**The Mind of a group versus one group Awareness.** A group can exhibit distributed memory, plans, and coordinated response in a useful functional analogy to [**The Mind**](../../projecting/definitions/defining_the_mind.md). Whether a group has one experiencing standpoint is a further question, not proved or ruled out by the analogy alone.
 
 **Participation versus agreement.** Cooperation, exchange, disagreement, exclusion, and withdrawal can all occur within intersubjective relations. An official statement may be contested by those it purports to represent.
 
 ## Relationship to Openness
 
-**G — Generative Openness.** [**Artifice**](defining_artifice.md), [**Perspective-Taking**](../../generative/capabilities/imagining/definitions/defining_perspective_taking.md), and [**Analogical Projection**](../../generative/capabilities/projecting/definitions/defining_analogical_projection.md) help make imagined relationships and shared meanings recognizable. Creative works may offer representations of relationships that readers examine from their own standpoints.
+**G — Generative Openness.** [**Artifice**](../../discerning/definitions/defining_artifice.md), [**Perspective-Taking**](../../../../generative/capabilities/imagining/definitions/defining_perspective_taking.md), and [**Analogical Projection**](../../../../generative/capabilities/projecting/definitions/defining_analogical_projection.md) help make imagined relationships and shared meanings recognizable. Creative works may offer representations of relationships that readers examine from their own standpoints.
 
-**P — Philosophical Openness.** The primary home of **Intersubjectivity**. [**Discernment**](defining_discernment.md), [**Epistemic Groundedness**](../../generative/capabilities/grounding/definitions/defining_epistemic_groundedness.md), [**Real and Reality**](defining_real_and_reality.md), and inquiry into institutions can distinguish what an inquirer encounters, what others report, what a group constitutes, and what shared evidence supports.
+**P — Philosophical Openness.** The primary home of **Intersubjectivity**. [**Discernment**](../../discerning/definitions/defining_discernment.md), [**Epistemic Groundedness**](../../../../generative/capabilities/grounding/definitions/defining_epistemic_groundedness.md), [**Real and Reality**](defining_real_and_reality.md), and inquiry into institutions can distinguish what an inquirer encounters, what others report, what a group constitutes, and what shared evidence supports.
 
-**S — Spiritual Openness.** Relationships, communities, [**Love**](../../spiritual/definitions/defining_love.md), listening, belonging, and becoming may be explored as lived experiences without presuming identical inner lives or compulsory agreement. Participants may differ about the spiritual meaning of a shared encounter.
+**S — Spiritual Openness.** Relationships, communities, [**Love**](../../../../spiritual/capabilities/loving/definitions/defining_love.md), listening, belonging, and becoming may be explored as lived experiences without presuming identical inner lives or compulsory agreement. Participants may differ about the spiritual meaning of a shared encounter.
 
-**T — Transcendent Openness.** Encounters and cooperation can yield new possibilities, shared discoveries, or changes in perspective that exceed what participants previously understood. [**That Which Is Larger**](../../transcendent/core/defining_that_which_is_larger.md) may illuminate these relationships without predetermining their ultimate explanation.
+**T — Transcendent Openness.** Encounters and cooperation can yield new possibilities, shared discoveries, or changes in perspective that exceed what participants previously understood. [**That Which Is Larger**](../../../../transcendent/capabilities/relating/definitions/defining_that_which_is_larger.md) may illuminate these relationships without predetermining their ultimate explanation.
 
 ## Naming and Usage
 
 **Intersubjectivity** is the formal P name for the relational field. The lowercase adjective *intersubjective* may describe communicative or shared aspects without invoking a separate entity. The named internal distinctions are **Intersubjective Constitution**, **Intersubjective Interpretation**, **Intersubjective Justification**, **Intersubjective Negotiation and Contestation**, **Imaginal Group Attribution and Heterogeneity**, and **Consensus, Dissent, and Scope**.
 
-Use the most discriminating form when referring to collective claims. “The committee voted seven to four” reports an institutional act; “the committee unanimously believed” additionally attributes a belief to everyone. A group's authorized spokesperson can make a statement for the institution without demonstrating what each member experiences. Detailed analysis of the perspective shift belongs to [**Perspectivity**](defining_perspectivity.md); how a writer and reader choose to engage with that shift belongs to [**The Ethics of Perspectivity**](../ethics/the_ethics_of_perspectivity.md).
+Use the most discriminating form when referring to collective claims. “The committee voted seven to four” reports an institutional act; “the committee unanimously believed” additionally attributes a belief to everyone. A group's authorized spokesperson can make a statement for the institution without demonstrating what each member experiences. Detailed analysis of the perspective shift belongs to [**Perspectivity**](defining_perspectivity.md); how a writer and reader choose to engage with that shift belongs to [**The Ethics of Perspectivity**](../../../ethics/the_ethics_of_perspectivity.md).
 
 ## Examples
 
@@ -135,7 +135,7 @@ I can choose to examine the work, provisionally accept it, or decline the offere
 
 I attend the founding meeting of a reading society. Five people agree upon a name, sign a statement of purpose, record rules, and appoint a coordinator. I witness these acts and can describe the resulting social identity as part of a shared institutional account. The participants may later disagree about the society's aims; that disagreement does not erase the acts I witnessed or their documented consequences.
 
-I may use [**The Mind**](defining_the_mind.md) as a *functional analogy* for the society's shared records, recurring decisions, and coordinated activities. I remain free to examine separately whether the group might also possess one experiencing [**Awareness**](../../foundational/capabilities/recognizing_openness/definitions/defining_awareness.md). The first attribution does not decide the second.
+I may use [**The Mind**](../../projecting/definitions/defining_the_mind.md) as a *functional analogy* for the society's shared records, recurring decisions, and coordinated activities. I remain free to examine separately whether the group might also possess one experiencing [**Awareness**](../../../../foundational/capabilities/projecting/definitions/defining_awareness.md). The first attribution does not decide the second.
 
 ### Example — An Online Community and Its Official Voice
 
@@ -153,13 +153,13 @@ The leaflet offers me an *imaginal* collective viewpoint in which the community'
 
 I read my neighborhood association's newsletter saying, “The old oak in the square was removed because it was diseased; the residents understand this necessity.” At a meeting, a member named Maya says she saw a contractor's notice describing sidewalk expansion, not disease. The association's chair points to meeting minutes recording a vote for removal, while Maya asks whether an arborist's report exists. The minutes may establish that a vote occurred; they do not, by themselves, determine the condition of the tree or every resident's understanding.
 
-I can see the association offering an *imaginal-intersubjective-reality* of the event and Maya refusing to inhabit its explanatory perspective without further evidence. She may be mistaken, well founded, or partly correct; the report, notices, and testimony remain available for investigation. Her dissent is itself an intersubjective relationship. **Participation does not require inward assent**, and neither dissent nor agreement alone establishes [**Blind Certainty**](../core/defining_blind_certainty.md).
+I can see the association offering an *imaginal-intersubjective-reality* of the event and Maya refusing to inhabit its explanatory perspective without further evidence. She may be mistaken, well founded, or partly correct; the report, notices, and testimony remain available for investigation. Her dissent is itself an intersubjective relationship. **Participation does not require inward assent**, and neither dissent nor agreement alone establishes [**Blind Certainty**](../../recognizing/definitions/defining_blind_certainty.md).
 
 ## Boundary
 
 **Intersubjectivity** neither establishes universal social construction nor denies the possibility of well-justified claims about independently existing referents. Relations can produce conventions, knowledge, misunderstanding, institutions, and contested accounts without becoming one universal group mind. Consensus can be meaningful and strong without being synonymous with truth or unanimity.
 
-The meaning of a group's identity, institutional authority, or reported belief remains examinable. Ethics of collective attribution and readers' freedom to step back from an offered group voice are developed separately in [**The Ethics of Perspectivity**](../ethics/the_ethics_of_perspectivity.md).
+The meaning of a group's identity, institutional authority, or reported belief remains examinable. Ethics of collective attribution and readers' freedom to step back from an offered group voice are developed separately in [**The Ethics of Perspectivity**](../../../ethics/the_ethics_of_perspectivity.md).
 
 ## Summary
 

@@ -27,7 +27,7 @@ In *my-reality*, I can directly encounter a sentence, a person speaking, a scree
 
 An analytical reconstruction can ask: What was actually encountered? What further event, perspective, or subject was represented? Who supplied the representation? What viewpoint did it make available? What evidence supports the account? What, if anything, did the recipient adopt? These questions illuminate different dimensions of the account; they do not constitute compulsory steps or a claim that everyone experiences one cognitive sequence.
 
-The analysis undertaken through **Perspectival Dimensionalization** is related to [**Dimensionalization**](../../generative/capabilities/imagining/definitions/defining_dimensionalization.md), [**Experiential Derivation**](../../generative/capabilities/grounding/definitions/defining_experiential_derivation.md), [**Experiential Generalization**](../../generative/capabilities/grounding/definitions/defining_experiential_generalization.md), and [**Analogical Projection**](../../generative/capabilities/projecting/definitions/defining_analogical_projection.md). It is not interchangeable with any one of them. Derivation examines a concept's intelligible experiential beginning; generalization opens a conceptual pattern beyond that beginning; projection makes an application or further standpoint conceivable; **Perspectival Dimensionalization** examines the shifts and qualifications involved, including shifts already occurring in the explanation itself.
+The analysis undertaken through **Perspectival Dimensionalization** is related to [**Dimensionalization**](../../../../generative/capabilities/imagining/definitions/defining_dimensionalization.md), [**Experiential Derivation**](../../../../generative/capabilities/grounding/definitions/defining_experiential_derivation.md), [**Experiential Generalization**](../../../../generative/capabilities/grounding/definitions/defining_experiential_generalization.md), and [**Analogical Projection**](../../../../generative/capabilities/projecting/definitions/defining_analogical_projection.md). It is not interchangeable with any one of them. Derivation examines a concept's intelligible experiential beginning; generalization opens a conceptual pattern beyond that beginning; projection makes an application or further standpoint conceivable; **Perspectival Dimensionalization** examines the shifts and qualifications involved, including shifts already occurring in the explanation itself.
 
 ## Named Internal Distinctions
 
@@ -49,7 +49,7 @@ A shift can be deliberate, spontaneous, gradual, nearly instantaneous, or diffic
 
 **Unnoticed Perspective Shifting** occurs when a standpoint changes without that change becoming an explicit object of the person's attention. Third-person narration, documentary voice-over, abstract propositions about groups, and routine descriptions of other minds can all invite such shifts. Sometimes they are useful economies of language; sometimes they hide consequential inferences.
 
-An unnoticed shift is not, by definition, manipulation, falsehood, or [**Blind Certainty**](../core/defining_blind_certainty.md). It may be an ordinary part of understanding and can become visible later. Its occurrence may be [**Unchosen**](defining_the_unchosen.md) without making every subsequent response unchosen.
+An unnoticed shift is not, by definition, manipulation, falsehood, or [**Blind Certainty**](../../recognizing/definitions/defining_blind_certainty.md). It may be an ordinary part of understanding and can become visible later. Its occurrence may be [**Unchosen**](../../discerning/definitions/defining_the_unchosen.md) without making every subsequent response unchosen.
 
 ### Perspective Noticing
 
@@ -67,7 +67,7 @@ The form is common in fiction and can be artistically useful. In nonfiction it m
 
 **Imposed Perspective** names framing that treats an offered standpoint as already shared, obligatory, or inseparable from the reader's understanding. Examples include “Everyone knows,” a narrator claiming to speak for all members of a community, or an argument making dissent itself evidence of moral failure.
 
-The word *imposed* here describes a **presumptive or pressuring feature of the presented relationship**; it does not automatically prove malicious intention, actual coercion, successful persuasion, or inaccuracy. Some readers may experience the same passage differently, and different accounts may dispute whether the framing is imposing. Its possible ethical significance belongs to [**The Ethics of Perspectivity**](../ethics/the_ethics_of_perspectivity.md).
+The word *imposed* here describes a **presumptive or pressuring feature of the presented relationship**; it does not automatically prove malicious intention, actual coercion, successful persuasion, or inaccuracy. Some readers may experience the same passage differently, and different accounts may dispute whether the framing is imposing. Its possible ethical significance belongs to [**The Ethics of Perspectivity**](../../../ethics/the_ethics_of_perspectivity.md).
 
 ### Offered, Evoked, Inhabited, and Affirmed Perspectives
 
@@ -85,7 +85,7 @@ These are **distinguishable relations**, not mandatory chronological stages, a p
 
 **Reflexive Return** is the further recognition that an explanation of perspective may itself depend on a perspective shift. Consider the general category *imaginal-subjective-reality*: to describe **my** first-person experiencing and **their** attributed experiencing under one category, the explanation must consider both from a projected third-person vantage. The reader may first use this conceptual move to understand the word, then notice **that the explanation just performed the movement it described**.
 
-This possibility relates to the distinct canonical experiential genealogies [**My Awareness → Awareness**](../../foundational/capabilities/recognizing_openness/definitions/defining_awareness.md) and [**My Self → The Self**](../../foundational/capabilities/recognizing_openness/definitions/defining_the_self.md). The conceptual shift does not reperform either derivation, establish access to another Self's experiencing, or require a new first-person Seed constituent.
+This possibility relates to the distinct canonical experiential genealogies [**My Awareness → Awareness**](../../../../foundational/capabilities/projecting/definitions/defining_awareness.md) and [**My Self → The Self**](../../../../foundational/capabilities/projecting/definitions/defining_the_self.md). The conceptual shift does not reperform either derivation, establish access to another Self's experiencing, or require a new first-person Seed constituent.
 
 **Emergent Reflexivity** is a descriptive expression for that recognition developing as inquiry proceeds. It need not become an infinite regress: showing the transition once at the point of conceptual dependence can give readers a way to inspect further transitions themselves. The analysis itself remains an offered perspective available for examination.
 
@@ -93,7 +93,7 @@ This possibility relates to the distinct canonical experiential genealogies [**M
 
 **Perspective Disclosure** is the act of making an otherwise implicit standpoint or consequential change of standpoint explicit—for example, distinguishing the author's inference from a witness's report. Disclosure may be done by a full perspective-qualified term, a brief phrase, or a concrete explanation of whose standpoint is represented.
 
-Whether disclosure is desirable, required by a particular writing practice, or potentially excessive is **not determined by this definition**. The adopted conventions for Openness definitions belong in the [**Openness Definition Guidelines**](../../../guidelines/guidelines_definitions.md), and the ethical choices belong in [**The Ethics of Perspectivity**](../ethics/the_ethics_of_perspectivity.md).
+Whether disclosure is desirable, required by a particular writing practice, or potentially excessive is **not determined by this definition**. The adopted conventions for Openness definitions belong in the [**Openness Definition Guidelines**](../../../../../guidelines/guidelines_definitions.md), and the ethical choices belong in [**The Ethics of Perspectivity**](../../../ethics/the_ethics_of_perspectivity.md).
 
 ## Experiential Derivation: Encountering and Noticing Perspectives
 
@@ -113,7 +113,7 @@ The derivation does not imply that all readers react in the same way or that not
 
 **Perspectivity versus Perspectival Dimensionalization.** **Perspectivity** describes the standpoint-qualified character of an encounter or account, whether noticed or not. **Perspectival Dimensionalization** deliberately makes relevant standpoints and movements recognizable. Experiencing or offering a perspective is not the same as analyzing how it is offered.
 
-**Noticing versus evaluation.** Identifying a perspective shift is distinct from deciding whether its claims are true, its sources credible, or its use ethical. [**Discernment**](defining_discernment.md) can evaluate grounds without being replaced by the recognition of perspective.
+**Noticing versus evaluation.** Identifying a perspective shift is distinct from deciding whether its claims are true, its sources credible, or its use ethical. [**Discernment**](../../discerning/definitions/defining_discernment.md) can evaluate grounds without being replaced by the recognition of perspective.
 
 **Imaginal projection versus fictional referent.** A represented standpoint can concern an actual person, event, group, or physical object. The projection's imaginal character does not make the referent fictional.
 
@@ -129,17 +129,17 @@ The derivation does not imply that all readers react in the same way or that not
 
 **Intersubjectivity versus consensus.** A standpoint can be offered by one writer and subsequently shared, debated, or revised. Many collective accounts develop through durable consensus; the concept of intersubjectivity does not require unanimity.
 
-**Perspectival Dimensionalization versus a reified Method.** **Perspectival Dimensionalization** is a named analytical sub-concept of **Perspectivity**. Applying it, teaching exercises with it, or writing a checklist does not by itself reify another [**Generative Method**](../../generative/capabilities/creating/definitions/defining_generative_methods.md).
+**Perspectival Dimensionalization versus a reified Method.** **Perspectival Dimensionalization** is a named analytical sub-concept of **Perspectivity**. Applying it, teaching exercises with it, or writing a checklist does not by itself reify another [**Generative Method**](../../../../generative/capabilities/creating/definitions/defining_generative_methods.md).
 
 ## Relationship to Openness
 
-**G — Generative Openness.** [**Perspective-Taking**](../../generative/capabilities/imagining/definitions/defining_perspective_taking.md), [**The Generative Stance**](../../generative/capabilities/creating/definitions/defining_generative_stance.md), [**Analogical Projection**](../../generative/capabilities/projecting/definitions/defining_analogical_projection.md), and [**Semantic Compression**](../../generative/capabilities/writing/definitions/defining_semantic_compression.md) can produce, organize, and communicate standpoints. Perspectivity identifies their standpoint-qualified character; **Perspectival Dimensionalization** can examine relevant epistemic movements without treating every perspective-making activity as a distinct Method.
+**G — Generative Openness.** [**Perspective-Taking**](../../../../generative/capabilities/imagining/definitions/defining_perspective_taking.md), [**The Generative Stance**](../../../../generative/capabilities/creating/definitions/defining_generative_stance.md), [**Analogical Projection**](../../../../generative/capabilities/projecting/definitions/defining_analogical_projection.md), and [**Semantic Compression**](../../../../generative/capabilities/writing/definitions/defining_semantic_compression.md) can produce, organize, and communicate standpoints. Perspectivity identifies their standpoint-qualified character; **Perspectival Dimensionalization** can examine relevant epistemic movements without treating every perspective-making activity as a distinct Method.
 
-**P — Philosophical Openness.** Its primary home. [**Self-Honesty**](../../foundational/capabilities/cultivating_the_garden/definitions/defining_self_honesty.md), [**Imaginality**](defining_imaginality.md), [**Real and Reality**](defining_real_and_reality.md), [**Intersubjectivity**](defining_intersubjectivity.md), [**The Unseen**](defining_the_unseen.md), and [**Artifice**](defining_artifice.md) provide especially useful relationships for the analysis.
+**P — Philosophical Openness.** Its primary home. [**Self-Honesty**](../../../../foundational/capabilities/cultivating/definitions/defining_self_honesty.md), [**Imaginality**](defining_imaginality.md), [**Real and Reality**](defining_real_and_reality.md), [**Intersubjectivity**](defining_intersubjectivity.md), [**The Unseen**](../../discerning/definitions/defining_the_unseen.md), and [**Artifice**](../../discerning/definitions/defining_artifice.md) provide especially useful relationships for the analysis.
 
 **S — Spiritual Openness.** Accounts of prayer, visions, dreams, felt presence, and shared spiritual meanings can be considered through distinctions between what a speaker reports experiencing and how others represent its possible source, without foreclosing inquiry into unfamiliar possibilities.
 
-**T — Transcendent Openness.** [**That Which Is Larger**](../../transcendent/core/defining_that_which_is_larger.md), its [**Shadow**](../../transcendent/core/defining_that_which_is_larger.md#the-shadow-of-that-which-is-larger) and [**Rendering**](../../transcendent/core/defining_that_which_is_larger.md#the-rendering-of-twils-shadow), invite examination of the relationship between what is encountered and what a rendering makes available beyond that standpoint.
+**T — Transcendent Openness.** [**That Which Is Larger**](../../../../transcendent/capabilities/relating/definitions/defining_that_which_is_larger.md), its [**Shadow**](../../../../transcendent/capabilities/relating/definitions/defining_that_which_is_larger.md#the-shadow-of-that-which-is-larger) and [**Rendering**](../../../../transcendent/capabilities/relating/definitions/defining_that_which_is_larger.md#the-rendering-of-twils-shadow), invite examination of the relationship between what is encountered and what a rendering makes available beyond that standpoint.
 
 ## Naming and Usage
 
@@ -157,7 +157,7 @@ Use *my-reality* when locating the first-person beginning, and introduce *imagin
 
 I read: “Mara closed the envelope and knew that Eli had betrayed her.” The sentence supplies an apparent view of Mara's inner life. I have encountered the sentence, not Mara's experience; its author may be offering omniscient fictional narration or making a historical claim supported by a diary. The same grammar can make either account intelligible, while the referent and grounds differ.
 
-I can describe the offered perspective without deciding whether it is warranted. The possible ethical uses of such description belong to [**The Ethics of Perspectivity**](../ethics/the_ethics_of_perspectivity.md).
+I can describe the offered perspective without deciding whether it is warranted. The possible ethical uses of such description belong to [**The Ethics of Perspectivity**](../../../ethics/the_ethics_of_perspectivity.md).
 
 ### Example — A Documentary Cuts Away (first-person viewer standpoint)
 
@@ -171,7 +171,7 @@ I read a textbook describing measurements replicated across laboratories over de
 
 ### Example — The Committee's Mind
 
-A report says, “The committee knew the risks.” I can distinguish its authorized position, its recorded vote, the private views of individual members, and a functional use of [**The Mind**](defining_the_mind.md) for its coordinated activity. A group-level Mind does not establish one group [**Awareness**](../../foundational/capabilities/recognizing_openness/definitions/defining_awareness.md). The group attribution itself is an *imaginal representation* whose scope can be investigated.
+A report says, “The committee knew the risks.” I can distinguish its authorized position, its recorded vote, the private views of individual members, and a functional use of [**The Mind**](../../projecting/definitions/defining_the_mind.md) for its coordinated activity. A group-level Mind does not establish one group [**Awareness**](../../../../foundational/capabilities/projecting/definitions/defining_awareness.md). The group attribution itself is an *imaginal representation* whose scope can be investigated.
 
 ### Example — A Reader Declines an Offered Vantage
 
@@ -191,9 +191,9 @@ A friend tells me of a presence they interpret spiritually. I directly encounter
 
 ## Boundary
 
-**Perspectivity**, and its analytical sub-concept **Perspectival Dimensionalization**, do not promise full visibility into unconscious processing, complete control over spontaneous representation, or access to a standpoint outside [**My Awareness**](../../foundational/capabilities/becoming_open/definitions/defining_my_awareness.md). Nor does it establish that a perspective shift is malicious, that an account is false, or that a referent is imaginary.
+**Perspectivity**, and its analytical sub-concept **Perspectival Dimensionalization**, do not promise full visibility into unconscious processing, complete control over spontaneous representation, or access to a standpoint outside [**My Awareness**](../../../../foundational/capabilities/grounding/definitions/defining_my_awareness.md). Nor does it establish that a perspective shift is malicious, that an account is false, or that a referent is imaginary.
 
-The named operation describes an analytical possibility within a broader phenomenon. The choice to apply it, the value of disclosure, the ethics of persuasion, and the consequences of accepting or declining accounts are examined in [**The Ethics of Perspectivity**](../ethics/the_ethics_of_perspectivity.md). Openness's specific publication conventions belong in the writing guidelines, not as membership criteria in this concept's identifying meaning.
+The named operation describes an analytical possibility within a broader phenomenon. The choice to apply it, the value of disclosure, the ethics of persuasion, and the consequences of accepting or declining accounts are examined in [**The Ethics of Perspectivity**](../../../ethics/the_ethics_of_perspectivity.md). Openness's specific publication conventions belong in the writing guidelines, not as membership criteria in this concept's identifying meaning.
 
 ## Summary
 

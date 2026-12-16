@@ -1,3 +1,6 @@
+> **Editorial note · 16 December 2026**  
+> The earlier “Anchored Ambiguity” terminology is now treated under [Generative Ambiguity](../../generative/capabilities/imagining/definitions/defining_precise_ambiguity.md#generative-ambiguity). A generative pattern guides which possibilities we contemplate. The older combined label “Fiat Anchored Ambiguity” does not by itself warrant classification as a Fiat Anchor. [That Which Is Larger](../capabilities/relating/definitions/defining_that_which_is_larger.md) is now expressly a Fiat Form, Mental Model, and Conceptual Lens. Its applications remain open while its identifying relationship is definite. The original text below is unchanged.
+
 # Transcendent Openness (T)
 ## Conceptual Inventory and Recommended Extensions
 

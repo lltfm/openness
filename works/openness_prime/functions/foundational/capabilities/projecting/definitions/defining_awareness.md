@@ -79,7 +79,7 @@ The movements distinguish experience, conceptual organization, generalization, a
 
 ## Relationship to Openness
 
-**G:** **Awareness** is a generalized **Core** concept, not one of the three first-person constituents of **The Seed** and not an automatic new **Generative Engine** concept. **Experiential Fiat Anchor**, **Experiential Generalization**, **Fiat Form**, **Logonesis**, and **Analogical Projection** can participate in its development.
+**G:** **Awareness** is a generalized **Core** concept, not one of the three first-person constituents of **The Seed** and not an automatic new **Generative Engine** concept. **Fiat Anchor**, **Experiential Generalization**, **Fiat Form**, **Logonesis**, and **Analogical Projection** can participate in its development.
 
 **P:** Provides a recognizable beginning for investigating consciousness, embodiment, other minds, cognition, and justification. **Discernment** and **Epistemic Groundedness** can distinguish direct experience from warranted inference.
 

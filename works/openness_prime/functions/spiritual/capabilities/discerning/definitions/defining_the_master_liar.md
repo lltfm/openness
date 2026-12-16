@@ -173,7 +173,7 @@ The figure may be recognized through the encounter of a person who claims superi
 
 ## Ethical Relationships
 
-The archetype illuminates how manipulation can conceal constraints, seize another's agency, and transfer the appearance of blame to a person subjected to control. The ethical response to these patterns—rather than their defining membership—is developed in [**The Ethics of Choosing**](../../../../philosophical/ethics/the_ethics_of_choosing.md) and [**The Ethics of Allowing**](../../../../philosophical/ethics/the_ethics_of_allowing.md).
+The archetype illuminates how manipulation can conceal constraints, seize another's agency, and transfer the appearance of blame to a person subjected to control. The ethical response to these patterns—rather than their defining membership—is developed in [**The Ethics of Choosing**](../../../ethics/the_ethics_of_choosing.md) and [**The Ethics of Allowing**](../../../ethics/the_ethics_of_allowing.md).
 
 ## Naming and Usage
 

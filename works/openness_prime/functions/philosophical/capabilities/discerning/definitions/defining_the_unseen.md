@@ -24,13 +24,13 @@ What is **The Unseen**?
 
 ## The Definition Unfolded
 
-**The Unseen** is a deliberately established [**Fiat Anchor**](../../generative/capabilities/creating/definitions/defining_fiat_anchor.md) employing [**Generative Ambiguity**](../../../../generative/capabilities/imagining/definitions/defining_precise_ambiguity.md#generative-ambiguity). It identifies **a relation to outward perceptual access**, not a metaphysically separate domain whose contents are all known to exist. Its beginning is contextual: unseen to whom, in which encounter, and through which means of outward perception?
+**The Unseen** is a deliberately established [**Fiat Anchor**](../../../../generative/capabilities/creating/definitions/defining_fiat_anchor.md) employing [**Generative Ambiguity**](../../../../generative/capabilities/imagining/definitions/defining_precise_ambiguity.md#generative-ambiguity). It identifies **a relation to outward perceptual access**, not a metaphysically separate domain whose contents are all known to exist. Its beginning is contextual: unseen to whom, in which encounter, and through which means of outward perception?
 
 The relevant contrast is with what is **outwardly perceptible from that standpoint**, not only with what cannot literally be seen by an eye. Hearing a voice is outward perception even without visually seeing the speaker. Encountering grief as a felt experience, by contrast, differs from another person's outward observation of a face or report. This is why **The Unseen** can include directly experienced inward life, reliably inferred processes, and hypotheses that await justification, without treating these as the same epistemic kind.
 
 **The Unseen** can also shift with standpoint and time. A hidden inscription is unseen to a visitor standing outside a room but visible to someone inside it; a star too faint for unaided sight may become accessible through a telescope. An emotion may be *subjectively-real* to a person experiencing it and **Unseen** to an observer, who may nevertheless have strong reasons to attribute that emotion. Describing those other experiences calls for a represented standpoint, not silent entry into another's first-person life.
 
-The contrast is developed through [**Real and Reality**](defining_real_and_reality.md). In *my-reality*, I encounter a friend's words and my own concern. When I attribute grief to my friend, I offer an *imaginal-other-reality* informed by their testimony and circumstances. When a public report states that grief was present, it may participate in an *imaginal-intersubjective-objective-reality*. Its apparent objectivity is a way of framing and testing the claim, not a viewpoint someone literally inhabits outside all experiencing.
+The contrast is developed through [**Real and Reality**](../../stepping_back/definitions/defining_real_and_reality.md). In *my-reality*, I encounter a friend's words and my own concern. When I attribute grief to my friend, I offer an *imaginal-other-reality* informed by their testimony and circumstances. When a public report states that grief was present, it may participate in an *imaginal-intersubjective-objective-reality*. Its apparent objectivity is a way of framing and testing the claim, not a viewpoint someone literally inhabits outside all experiencing.
 
 **The imaginal status of the represented perspective does not reduce its possible referent to fiction.** A friend may have grief; an unseen electric current may physically flow; an imagined guardian spirit may remain speculative. The definition offers hospitality to inquiry into each while distinguishing the available grounds. Likewise, inwardly experiencing an apparent presence can be entirely genuine as an experience without determining whether a distinct outward source exists.
 
@@ -44,7 +44,7 @@ This passage invites examination from a first-person standpoint; it is not autob
 
 **1. An encounter with a limit.** I hear my friend say that they are grieving. I see their expression and notice my own response. Yet I do not outwardly perceive their grief as they experience it.
 
-**2. Recognition of different access.** My concern and thoughts are present within [**My Awareness**](../../foundational/capabilities/becoming_open/definitions/defining_my_awareness.md). My friend's testimony is something I hear; the grief I attribute to them is not thereby the grief I experience. I have reasons for believing them without becoming the subject of their experience.
+**2. Recognition of different access.** My concern and thoughts are present within [**My Awareness**](../../../../foundational/capabilities/grounding/definitions/defining_my_awareness.md). My friend's testimony is something I hear; the grief I attribute to them is not thereby the grief I experience. I have reasons for believing them without becoming the subject of their experience.
 
 **3. Choosing a relation.** I use **The Unseen** to gather what remains inaccessible to my outward perception in this encounter. I can also use the name for an unobserved process inferred through evidence, or for a possibility I contemplate without sufficient evidence, while remembering that these are different grounds.
 
@@ -64,7 +64,7 @@ The derivation makes the relation between perception, testimony, inference, and 
 
 ### Speculative Unseen
 
-**Speculative Unseen** concerns possibilities entertained without grounds sufficient to establish their claimed existence or properties. An unseen intelligence, spiritual relationship, undiscovered process, or unfamiliar form of [**Awareness**](../../foundational/capabilities/recognizing_openness/definitions/defining_awareness.md) may be considered. A conjecture that preserves the generative pattern remains available for **Epistemic Hospitality**, while its warrant remains open to examination.
+**Speculative Unseen** concerns possibilities entertained without grounds sufficient to establish their claimed existence or properties. An unseen intelligence, spiritual relationship, undiscovered process, or unfamiliar form of [**Awareness**](../../../../foundational/capabilities/projecting/definitions/defining_awareness.md) may be considered. A conjecture that preserves the generative pattern remains available for **Epistemic Hospitality**, while its warrant remains open to examination.
 
 ### Representationally Unseen
 
@@ -92,7 +92,7 @@ The four terms distinguish modes of access and inquiry; they are not independent
 
 **The Unseen versus the unknown.** Something may remain unseen yet be well established through reliable measurements, while something readily visible may remain unexplained. The two limitations are distinct.
 
-**The Unseen versus [The Mystery](../../foundational/capabilities/recognizing_openness/definitions/defining_the_mystery.md).** **The Mystery** concerns what remains unknown or incompletely understood, including questions not yet conceivable. **The Unseen** begins with outward perceptual limits: some unseen things are well known, while something plainly seen may remain deeply mysterious.
+**The Unseen versus [The Mystery](../../../../foundational/capabilities/projecting/definitions/defining_the_mystery.md).** **The Mystery** concerns what remains unknown or incompletely understood, including questions not yet conceivable. **The Unseen** begins with outward perceptual limits: some unseen things are well known, while something plainly seen may remain deeply mysterious.
 
 **Unobserved versus concealed.** Distance, scale, attention, embodiment, instrument limits, and deliberate concealment can all affect access. Calling something **Unseen** does not automatically attribute deceptive intent.
 
@@ -100,13 +100,13 @@ The four terms distinguish modes of access and inquiry; they are not independent
 
 ## Relationship to Openness
 
-**G — Generative Openness.** **Fiat Anchor** and [**Fiat Form**](../../generative/capabilities/creating/definitions/defining_fiat_form.md) make the relation to perception explicit. [**Experiential Derivation**](../../generative/capabilities/grounding/definitions/defining_experiential_derivation.md) may reconstruct a first-person beginning, and [**Epistemic Groundedness**](../../generative/capabilities/grounding/definitions/defining_epistemic_groundedness.md) helps distinguish encountered effects from explanations inferred through them.
+**G — Generative Openness.** **Fiat Anchor** and [**Fiat Form**](../../../../generative/capabilities/creating/definitions/defining_fiat_form.md) make the relation to perception explicit. [**Experiential Derivation**](../../../../generative/capabilities/grounding/definitions/defining_experiential_derivation.md) may reconstruct a first-person beginning, and [**Epistemic Groundedness**](../../../../generative/capabilities/grounding/definitions/defining_epistemic_groundedness.md) helps distinguish encountered effects from explanations inferred through them.
 
-**P — Philosophical Openness.** **The Unseen** belongs primarily to P. It informs **Discernment**, [**The Mind**](defining_the_mind.md), [**Intersubjectivity**](defining_intersubjectivity.md), perspective attribution, representation, and inquiry into appearances and evidence. Work associated with **River-Truth** and **The Undercurrents** may also use the distinction between encountered appearances and what remains outwardly unavailable.
+**P — Philosophical Openness.** **The Unseen** belongs primarily to P. It informs **Discernment**, [**The Mind**](../../projecting/definitions/defining_the_mind.md), [**Intersubjectivity**](../../stepping_back/definitions/defining_intersubjectivity.md), perspective attribution, representation, and inquiry into appearances and evidence. Work associated with **River-Truth** and **The Undercurrents** may also use the distinction between encountered appearances and what remains outwardly unavailable.
 
 **S — Spiritual Openness.** Contemplation of unseen possible relationships or forms of experiencing remains available without requiring a spiritual conclusion. Attention to inward experiences can coexist with disciplined examination of their interpretations.
 
-**T — Transcendent Openness.** [**That Which Is Larger**](../../transcendent/core/defining_that_which_is_larger.md) may invite inquiry into what exceeds present perceptual or conceptual reach. A meaningful encounter may disclose further questions without proving a particular unseen source.
+**T — Transcendent Openness.** [**That Which Is Larger**](../../../../transcendent/capabilities/relating/definitions/defining_that_which_is_larger.md) may invite inquiry into what exceeds present perceptual or conceptual reach. A meaningful encounter may disclose further questions without proving a particular unseen source.
 
 ## Naming and Usage
 

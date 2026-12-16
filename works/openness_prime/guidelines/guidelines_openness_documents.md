@@ -34,9 +34,9 @@ Within Openness Prime, G, P, S, and T have their own `functions/generative/`, `f
 For illustration, from `works/openness_prime/README.md`:
 
 ```markdown
-[**My Awareness**](functions/generative/core/the_seed/definitions/defining_my_awareness.md)
-[**The Mind**](functions/philosophical/definitions/defining_the_mind.md)
-[**That Which Is Larger**](functions/transcendent/core/defining_that_which_is_larger.md)
+[**My Awareness**](functions/foundational/capabilities/grounding/definitions/defining_my_awareness.md)
+[**The Mind**](functions/philosophical/capabilities/projecting/definitions/defining_the_mind.md)
+[**That Which Is Larger**](functions/transcendent/capabilities/relating/definitions/defining_that_which_is_larger.md)
 ![The open circle](../../images/openness-enso.jpg)
 [CC0 1.0 License](../../LICENSE.txt)
 ```
@@ -59,7 +59,7 @@ Prefer descriptive, stable, lowercase `snake_case` names with `.md` extensions. 
 
 The reader-facing document title should normally be `# <Concept Name>`, `# <Document Title>`, or its established equivalent—not automatically `# Defining <Concept Name>` merely because the filename begins `defining_`. Preserve accepted filenames and existing links until a rename is explicitly approved; update inbound links together with an approved rename.
 
-The three Seed definitions belong under `functions/generative/core/the_seed/definitions/`. [**Awareness**](../functions/foundational/capabilities/projecting/definitions/defining_awareness.md) belongs under `functions/generative/core/definitions/`. [**Mental Models**](../functions/philosophical/definitions/defining_mental_models.md) and [**The Mind**](../functions/philosophical/definitions/defining_the_mind.md) belong under `functions/philosophical/definitions/`. [**That Which Is Larger**](../functions/transcendent/core/defining_that_which_is_larger.md) belongs under `functions/transcendent/core/`. When a file moves, its new position supersedes obsolete path assumptions.
+Within `functions/foundational/capabilities/`, **My Self** and **My Awareness** belong under `grounding/definitions/`. **My Self-Confession of Not-Knowing** and **The Seed of Openness** belong under `becoming/definitions/`. [**Awareness**](../functions/foundational/capabilities/projecting/definitions/defining_awareness.md) belongs under `functions/foundational/capabilities/projecting/definitions/`. [**Mental Models**](../functions/philosophical/capabilities/projecting/definitions/defining_mental_models.md) and [**The Mind**](../functions/philosophical/capabilities/projecting/definitions/defining_the_mind.md) belong under `functions/philosophical/capabilities/projecting/definitions/`. [**That Which Is Larger**](../functions/transcendent/capabilities/relating/definitions/defining_that_which_is_larger.md) belongs under `functions/transcendent/capabilities/relating/definitions/`. When a file moves, its new position supersedes obsolete path assumptions.
 
 ## II. Metadata, Provenance, and Stewardship
 
@@ -74,6 +74,8 @@ An AI-generated or edited file is **a proposed revision until reviewed and accep
 ### 2. Preserve Approved Text and Document Status
 
 Distinguish approved canonical files, proposed revisions, illustrative works, notes, and `historica` material. A file's directory, capitalization, or resemblance to a definition does not automatically confer canonical status. Historic drafts may preserve retired ideas; do not silently import them into current definitions.
+
+After a consequential refactor, add a dated note at the top of each affected `historica` record, following any metadata. Identify the earlier usage, explain what changed, and point to the current definition where available. Preserve the original discussion and its links. Keep later inventory updates distinct from the historical text.
 
 Update only the material authorized by the task. For substantive changes, identify what was retained, relocated, condensed, or revised. Where names, identifying meanings, dependencies, classifications, or Method statuses change, document the implications for linked files. Do not assume that the latest conversational draft supersedes a separately approved file unless the originator says so.
 
@@ -90,11 +92,11 @@ Hyperlinks help readers move from a concept's use to its maintained definition. 
 ### 1. What to Link
 
 - **Hyperlink capitalized uses of established Openness concept names** in ordinary explanatory prose when a verified canonical destination is available. Accepted formal synonyms or abbreviations may link to the same home once their use is established.
-- **Include direct grammatical variants of a canonical name**, especially singular and plural forms, when the capitalized expression clearly names the same established concept. Preserve the form actually used in the sentence and link it to the same canonical definition. For example, [**Mental Model**](../functions/philosophical/definitions/defining_mental_models.md) (singular) links to the definition of **Mental Models** (plural). This is grammatical variation, not a new concept or a requirement to rewrite the text.
+- **Include direct grammatical variants of a canonical name**, especially singular and plural forms, when the capitalized expression clearly names the same established concept. Preserve the form actually used in the sentence and link it to the same canonical definition. For example, [**Mental Model**](../functions/philosophical/capabilities/projecting/definitions/defining_mental_models.md) (singular) links to the definition of **Mental Models** (plural). This is grammatical variation, not a new concept or a requirement to rewrite the text.
 - **Do not hyperlink lowercase or ordinary-language phrases** solely because they resemble a technical concept. The lowercase words *awareness*, *mind*, *listening*, *closedness*, or *love* are not automatically canonical references.
 - **Do not hyperlink a capitalized expression that is merely related to a concept rather than naming it, even as a grammatical variant.** For instance, *For I Know I Do Not Know* is a confession associated with [**My Self-Confession of Not-Knowing**](../functions/foundational/capabilities/becoming/definitions/defining_my_self_confession_of_not_knowing.md), not a grammatical variant or substitute name that should receive an automatic concept link. Changing a determiner or first-person qualifier (as in **My Awareness** versus **Awareness**) is not automatically a grammatical variant: these may be separate canonical concepts.
 - Link named internal terms to a **verified heading within their parent definition**, when available, rather than creating or assuming a separate file. The link should use the actual, stable heading slug; do not guess an unverified fragment identifier.
-- Preserve existing bold or italic emphasis as appropriate: `[**My Awareness**](../functions/generative/core/the_seed/definitions/defining_my_awareness.md)` from a document in Openness Prime's `guidelines/` directory.
+- Preserve existing bold or italic emphasis as appropriate: `[**My Awareness**](../functions/foundational/capabilities/grounding/definitions/defining_my_awareness.md)` from a document in Openness Prime's `guidelines/` directory.
 
 ### 2. Where *Not* to Add Links
 
@@ -127,7 +129,7 @@ After link insertion, inspect the Markdown: quoted passages, tables, prelude/cod
 
 **Definitions containing formally named internal subterms must give those subterms discoverable sections.** Provide a stable, descriptive heading for each significant internal distinction, or a clearly labeled **Internal Terms and Subterms** section pointing to the substantive headings and documenting accepted short forms. Do not duplicate full definitions merely to provide anchors.
 
-For [**That Which Is Larger**](../functions/transcendent/core/defining_that_which_is_larger.md), terms such as [**The Shadow of That Which Is Larger**](../functions/transcendent/core/defining_that_which_is_larger.md#the-shadow-of-that-which-is-larger), [**The Rendering of TWIL's Shadow**](../functions/transcendent/core/defining_that_which_is_larger.md#the-rendering-of-twils-shadow), [**The Faithful Rendering**](../functions/transcendent/core/defining_that_which_is_larger.md#the-faithful-rendering), and [**What Arises Between**](../functions/transcendent/core/defining_that_which_is_larger.md#relationship-proximity-and-what-arises-between) belong to the parent definition. [**The Between**](../functions/transcendent/core/defining_that_which_is_larger.md#relationship-proximity-and-what-arises-between) is an accepted shorter form after the full name **What Arises Between** has been introduced. Use the verified actual heading for each link; if a named term lacks a stable section, propose adding one as an editorial change before assigning a fragment.
+For [**That Which Is Larger**](../functions/transcendent/capabilities/relating/definitions/defining_that_which_is_larger.md), terms such as [**The Shadow of That Which Is Larger**](../functions/transcendent/capabilities/relating/definitions/defining_that_which_is_larger.md#the-shadow-of-that-which-is-larger), [**The Rendering of TWIL's Shadow**](../functions/transcendent/capabilities/relating/definitions/defining_that_which_is_larger.md#the-rendering-of-twils-shadow), [**The Faithful Rendering**](../functions/transcendent/capabilities/relating/definitions/defining_that_which_is_larger.md#the-faithful-rendering), and [**What Arises Between**](../functions/transcendent/capabilities/relating/definitions/defining_that_which_is_larger.md#relationship-proximity-and-what-arises-between) belong to the parent definition. [**The Between**](../functions/transcendent/capabilities/relating/definitions/defining_that_which_is_larger.md#relationship-proximity-and-what-arises-between) is an accepted shorter form after the full name **What Arises Between** has been introduced. Use the verified actual heading for each link; if a named term lacks a stable section, propose adding one as an editorial change before assigning a fragment.
 
 An internal term's section makes it linkable and independently locatable **without turning it into another Core concept, [Fiat Anchor](../functions/generative/capabilities/creating/definitions/defining_fiat_anchor.md), or separately maintained canonical file**. Its epistemic and architectural status remains whatever the parent definition establishes.
 
@@ -149,7 +151,7 @@ Distinguish **not required**, **not established**, and **excluded**. A proposed 
 
 - **Definitions** establish the conceptual meaning for a maintained version, including essential distinctions and boundaries. Follow the **Openness Definition Guidelines**.
 - **Didactic documents** introduce, teach, orient, or curate for readers; they use positive beginnings and progressively unfold complexity while preserving canonical meaning. Follow the **Openness Didactic Document Guidelines**.
-- **Contemplations, Epitomes, [Saltem Hoc](../functions/generative/capabilities/writing/definitions/defining_saltem_hoc.md) works, and other art** may use poetry, speculative voice, and nonliteral forms. Clearly separate an expressive invitation from a new binding Foundational Definition.
+- **Contemplations, Epitomes, [Saltem Hoc](../functions/generative/capabilities/expressing/definitions/defining_saltem_hoc.md) works, and other art** may use poetry, speculative voice, and nonliteral forms. Clearly separate an expressive invitation from a new binding Foundational Definition.
 - **Methods and roles** require their own approved status and practice guidance. A Method candidate is not reified merely because a file sits under `methods/` or its name is capitalized.
 - **Historica** preserves discussion, prior drafts, and genealogy without silently determining today's canonical definitions.
 

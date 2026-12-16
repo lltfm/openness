@@ -1,3 +1,6 @@
+> **Editorial note · 16 December 2026**  
+> “Experiential Fiat Anchor” and “Experiential Anchor” are retired. [Experiential Derivation](../functions/generative/capabilities/grounding/definitions/defining_experiential_derivation.md) traces meaning to experience. [Fiat Form](../functions/generative/capabilities/creating/definitions/defining_fiat_form.md) concerns deliberate formation, and [Fiat Anchor](../functions/generative/capabilities/creating/definitions/defining_fiat_anchor.md) invites reconsideration of how a conceptual unity is drawn. “The Experiential Root” gave way to [The Seed of Openness](../functions/foundational/capabilities/becoming/definitions/defining_the_seed_of_openness.md), the relationship among My Self (The Subjective Self), My Awareness, and My Self-Confession of Not-Knowing. The original text below is unchanged.
+
 # Openness as a different way of knowing
 
 I think you are approaching one of the most important philosophical questions in Openness:

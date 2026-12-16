@@ -97,7 +97,7 @@ A conceptual instrument may enable unfamiliar applications and interpretations w
 | **The Mind** | Further matching possibilities about mental life and its nature | Contemplate what constitutes the unity and belongs to it | Fiat Form, Fiat Anchor; uses Generative Ambiguity |
 | **Love** | Further possibilities matching *attention given freely* | Not deliberately introduced into the identifying pattern | Fiat Form; uses Generative Ambiguity; preferentially inhabited |
 | **The Future Self** | Further possibilities matching the experiential pattern of past, present, and possible future selves | Not deliberately introduced into the identifying relationship | Fiat Form; uses Generative Ambiguity |
-| **TWIL** | Open applications through the model; no formal invitation to further identifying meanings of the model itself | Not deliberately introduced | Fiat Form, Mental Model |
+| **TWIL** | Open applications through the model; no formal invitation to further identifying meanings of the model itself | Not deliberately introduced | Fiat Form, Mental Model, Conceptual Lens |
 
 All four are subject to Minimized Ambiguity, criticism, Questioning, and possible Conceptual Revision. This table illustrates distinctions in the patterns and invitations, not a replacement for their maintained definitions. The examples in these guidelines may refer to established Openness concepts for editorial comparison; do not reproduce such forward references inside a definition of their prerequisites (Section II.A.6). A new question about a concept does not by itself change its generative intention or classification.
 
@@ -139,7 +139,7 @@ Direct negation remains appropriate to protect a defining boundary, expose a fal
 
 [**Fiat Form**](../functions/generative/capabilities/creating/definitions/defining_fiat_form.md) names chosen formation and may yield material or immaterial forms. [**Fiat Anchor**](../functions/generative/capabilities/creating/definitions/defining_fiat_anchor.md) is more specific: a deliberately established, named, immaterial conceptual unity whose chosen identifying boundaries or membership are not uniquely determined by one separately distinguishable material whole. Not every name, concept, or Mental Model is therefore a **Fiat Anchor**.
 
-[**Mental Models**](../functions/philosophical/capabilities/projecting/definitions/defining_mental_models.md) identifies possible patterns of expectation, interpretation, and response. A particular model may be implicit, learned, habitual, or consciously formulated; it need not be deliberately chosen or separately named. By contrast, [**TWIL**](../functions/transcendent/capabilities/relating/definitions/defining_that_which_is_larger.md) is *deliberately chosen* as a **Mental Model** and [**Fiat Form**](../functions/generative/capabilities/creating/definitions/defining_fiat_form.md). Its identifying relationship is directly specified even though its applications and possible referents remain open. A Mental Model can have definite identifying meaning without inheriting every ambiguity associated with the broader category of **Mental Models**. TWIL models **a relationship between a standpoint's present grasp and what might exceed it**, not all the content of what exceeds it.
+[**Mental Models**](../functions/philosophical/capabilities/projecting/definitions/defining_mental_models.md) identifies possible patterns of expectation, interpretation, and response. A particular model may be implicit, learned, habitual, or consciously formulated; it need not be deliberately chosen or separately named. By contrast, [**TWIL**](../functions/transcendent/capabilities/relating/definitions/defining_that_which_is_larger.md) is *deliberately chosen* as a [**Fiat Form**](../functions/generative/capabilities/creating/definitions/defining_fiat_form.md), **Mental Model**, and [**Conceptual Lens**](../functions/generative/capabilities/imagining/definitions/defining_the_lens_of_openness.md#conceptual-lens). **Fiat Form** describes how TWIL was established. **Mental Model** describes how it can organize interpretation and response. **Conceptual Lens** describes its intended use in inquiry, even before a reader employs it. Its identifying relationship is directly specified even though its applications and possible referents remain open. A Mental Model can have definite identifying meaning without inheriting every ambiguity associated with the broader category of **Mental Models**. TWIL models **a relationship between a standpoint's present grasp and what might exceed it**, not all the content of what exceeds it.
 
 [**Analogical Projection**](../functions/generative/capabilities/projecting/definitions/defining_analogical_projection.md) considers applying a conceptual form to a possible referent through an imaginal representation. The **projection is imaginal; the referent is not therefore imaginary**. A representation may concern an actual person, a hypothetical being, or a fictional character. **Analogical Discernment** evaluates its fit and evidential grounds. A representation's conceptual or immaterial status does not settle whether its referent is physical, spiritual, social, real, hypothetical, or fictional; nor does it specify the representation's ultimate physical location.
 
@@ -226,7 +226,7 @@ Use current approved canonical names and formal relationships:
 - [**My Self-Confession of Not-Knowing**](../functions/foundational/capabilities/becoming/definitions/defining_my_self_confession_of_not_knowing.md) is the Seed's confession, *For I Know I Do Not Know*. [**Not-Knowing**](../functions/foundational/capabilities/projecting/definitions/defining_not_knowing.md) names the generalized acknowledgement of incomplete understanding; [**The Mystery**](../functions/foundational/capabilities/projecting/definitions/defining_the_mystery.md) concerns what remains unknown or incompletely understood. They are related but not synonyms.
 - [**The Mind**](../functions/philosophical/capabilities/projecting/definitions/defining_the_mind.md) is the canonical generalized concept. *My Mind* is **only** the local contextual expression developed within its own definition, not an independently reified entity to import elsewhere. **My Awareness** is the first-person Seed concept, with [**Subjective Awareness**](../functions/foundational/capabilities/grounding/definitions/defining_my_awareness.md) its formal third-person synonym; **Awareness** is separately generalized and has the canonical **My Awareness → Awareness** derivation.
 - [**Mental Models**](../functions/philosophical/capabilities/projecting/definitions/defining_mental_models.md) is a broader P concept for possible patterns of expectation, interpretation, and response; specific models can be extended across contexts, metaphors, referents, and standpoints, while attributions to other minds require separate justification.
-- **[That Which Is Larger](../functions/transcendent/capabilities/relating/definitions/defining_that_which_is_larger.md) ([TWIL](../functions/transcendent/capabilities/relating/definitions/defining_that_which_is_larger.md))** is a deliberately chosen **Mental Model** and [**Fiat Form**](../functions/generative/capabilities/creating/definitions/defining_fiat_form.md), with its primary home in T. Its definite identifying relationship neither establishes an independent thing named TWIL nor requires use of **Generative Ambiguity** or classification as **Fiat Anchor** merely because its applications remain open.
+- **[That Which Is Larger](../functions/transcendent/capabilities/relating/definitions/defining_that_which_is_larger.md) ([TWIL](../functions/transcendent/capabilities/relating/definitions/defining_that_which_is_larger.md))** is a deliberately chosen [**Fiat Form**](../functions/generative/capabilities/creating/definitions/defining_fiat_form.md), **Mental Model**, and [**Conceptual Lens**](../functions/generative/capabilities/imagining/definitions/defining_the_lens_of_openness.md#conceptual-lens), with its primary home in T. Its definite identifying relationship neither establishes an independent thing named TWIL nor requires use of **Generative Ambiguity** or classification as **Fiat Anchor** merely because its applications remain open.
 - [**What Arises Between**](../functions/transcendent/capabilities/relating/definitions/defining_that_which_is_larger.md#relationship-proximity-and-what-arises-between) is the full self-documenting expression within TWIL for possibilities emerging through relationship. [**The Between**](../functions/transcendent/capabilities/relating/definitions/defining_that_which_is_larger.md#relationship-proximity-and-what-arises-between) is an optional shorthand *after* the full expression is introduced; do not reverse their canonical order.
 - [**The Shadow of TWIL**](../functions/transcendent/capabilities/relating/definitions/defining_that_which_is_larger.md#the-shadow-of-that-which-is-larger), [**The Rendering of TWIL's Shadow**](../functions/transcendent/capabilities/relating/definitions/defining_that_which_is_larger.md#the-rendering-of-twils-shadow), and [**The Faithful Rendering**](../functions/transcendent/capabilities/relating/definitions/defining_that_which_is_larger.md#the-faithful-rendering) are distinctions **within TWIL's single canonical definition**, not automatically three new independently stewarded concepts.
 
@@ -403,7 +403,7 @@ The official identifying meaning may use several sentences when necessary, but s
 
 After the official definition, a brief explanatory paragraph may identify what the concept helps readers notice or investigate. **It must satisfy all three ceilings: one paragraph; no more than five sentences; no more than 750 visible-text characters.** This applies whether the concept is familiar, coined, first-order, or a conceptual instrument. Prefer fewer sentences and substantially fewer characters when sufficient.
 
-The paragraph **orients but does not bind**. It may identify [TWIL](../functions/transcendent/capabilities/relating/definitions/defining_that_which_is_larger.md) as a deliberately chosen **Mental Model** and **Fiat Form**, for instance; the mechanisms and defenses of those classifications belong under **The Definition Unfolded**. If a draft contains several explanatory paragraphs after the identifying meaning, relocate their essential contents to the unfolded explanation and consolidate overlapping claims instead of moving duplicate text unchanged. The literary Prelude is not a loophole for oversized exposition. The separate reciprocal Questioning link immediately follows this orientation, is not part of its ceiling, and must not become another extended introduction.
+The paragraph **orients but does not bind**. It may identify [TWIL](../functions/transcendent/capabilities/relating/definitions/defining_that_which_is_larger.md) as a deliberately chosen **Fiat Form**, **Mental Model**, and **Conceptual Lens**, for instance; the mechanisms and defenses of those classifications belong under **The Definition Unfolded**. If a draft contains several explanatory paragraphs after the identifying meaning, relocate their essential contents to the unfolded explanation and consolidate overlapping claims instead of moving duplicate text unchanged. The literary Prelude is not a loophole for oversized exposition. The separate reciprocal Questioning link immediately follows this orientation, is not part of its ceiling, and must not become another extended introduction.
 
 The identifying meaning itself, a separately headed **Example Speculations** section, and a compact illustrative table are distinct from the post-definition explanatory paragraph. They may follow in their appropriate places, but must not be used to smuggle an unbounded introduction into the definition.
 
@@ -485,7 +485,7 @@ Dependencies are directional: [**Fiat Anchor**](../functions/generative/capabili
 
 ### 7. Relationship to Openness — Architectural Placement
 
-Explain the primary home in F, G, P, S, T, or an Openness-wide context, and any important cross-functional relationships. In substantial definitions, a compact paragraph per function may be helpful, but four paragraphs are not a quota. A concept's **kind** does not automatically dictate its **functional home**: [TWIL](../functions/transcendent/capabilities/relating/definitions/defining_that_which_is_larger.md) may be a Mental Model while belonging primarily to T rather than moving to P.
+Explain the primary home in F, G, P, S, T, or an Openness-wide context, and any important cross-functional relationships. In substantial definitions, a compact paragraph per function may be helpful, but four paragraphs are not a quota. A concept's **kind** does not automatically dictate its **functional home**: [TWIL](../functions/transcendent/capabilities/relating/definitions/defining_that_which_is_larger.md) is both a Mental Model and a Conceptual Lens and belongs primarily to T.
 
 Use the full formal concept name on first meaningful mention and then an established shortening. Explain Engine subdivision only when the concept actually belongs to the maintained Engine; a writing convention outside it should not invent such membership. Reference the Seed where it illuminates the concept, not reflexively.
 
@@ -560,7 +560,7 @@ A practical starting pattern is:
 |---|---|---|
 | **Experientially derived first-order concept**, such as **The Mind** | Question-led definition using **Generative Ambiguity**, meaningful experiential genealogy, analogical applications | Encounter, inferred organization, chosen unity, generalization, projection, and justification remain distinct |
 | **Possible mental organization**, such as **Mental Models** | An inferential derivation from expectation, surprise, action, or reflection; examples of transfer | The concept is not identical to a discrete proven inner mechanism; generalized concept, reused model, and attributed model differ |
-| **Deliberately chosen Mental Model**, such as **TWIL** | Direct definition and **Fiat Form**; parent definition may contain named distinctions such as Shadow and Rendering | Definite model identity versus open applications and referents; no automatic **Fiat Anchor** classification or use of **Generative Ambiguity** |
+| **Deliberately chosen Mental Model**, such as **TWIL** (also expressly a **Conceptual Lens**) | Direct definition and **Fiat Form**; parent definition may contain named distinctions such as Shadow and Rendering | Definite model identity versus open applications and referents; no automatic **Fiat Anchor** classification or use of **Generative Ambiguity** |
 | **Openness-created conceptual instrument**, such as **Fiat Form** or **Fiat Anchor** | Direct definition, short orienting paragraph, optional synopsis table | Chosen meaning is stable within the version, not automatically open to any speculative rewrite |
 | **Constitutional principle**, such as **Epistemic Hospitality** | Direct paragraph definition, functional placement, boundary cases | Obligation, limits, implementation, and relationship to Discernment |
 | **Generative Method**, such as **Saltem Hoc** | Explicit generative movement, flexible practice, examples, counterexamples | Reified status, teachable operation, noncompulsory application, epistemic safeguards |
@@ -746,7 +746,7 @@ Conceptual Dependencies only when indispensable.]
 
 ### C. A Deliberately Chosen Mental Model with a Direct Definition
 
-This variant follows the current [**TWIL**](../functions/transcendent/capabilities/relating/definitions/defining_that_which_is_larger.md): a **Mental Model** deliberately established through **Fiat Form**, with a definite identifying relationship and open-ended applications. It does **not** assume Fiat Anchor classification or the deliberate use of Generative Ambiguity merely because the possible referents remain uncertain.
+This variant follows the current [**TWIL**](../functions/transcendent/capabilities/relating/definitions/defining_that_which_is_larger.md): a **Mental Model** deliberately established through **Fiat Form** to serve as a **Conceptual Lens**, with a definite identifying relationship and open-ended applications. It does **not** assume Fiat Anchor classification or the deliberate use of Generative Ambiguity merely because the possible referents remain uncertain.
 
 ```markdown
 # That Which Is Larger
@@ -761,12 +761,12 @@ for considering the relationship between my present grasp and that
 which exceeds it, or might exceed it, then generalized for possible
 application beyond my first-person standpoint.
 
-**That Which Is Larger** (**TWIL**) is a deliberately chosen **Mental Model**
-and **Fiat Form**, belonging primarily to **T — Transcendent Openness**.
+**That Which Is Larger** (**TWIL**) is a deliberately chosen **Fiat Form**,
+**Mental Model**, and **Conceptual Lens**, belonging primarily to **T — Transcendent Openness**.
 Its identifying relationship is definite even while its applications,
 possible referents, and further encounters remain open.
 
-In the spirit of **For I Know I Do Not Know**, this definition gives form to **That Which Is Larger** (TWIL) as a deliberately chosen **Mental Model**. Its companion, [**Questioning That Which Is Larger**](questioning_that_which_is_larger.md), invites exploration of its possibilities, applications, limits, and the foundations of the model itself.
+In the spirit of **For I Know I Do Not Know**, this definition gives form to **That Which Is Larger** (TWIL) as a deliberately chosen **Mental Model** and **Conceptual Lens**. Its companion, [**Questioning That Which Is Larger**](questioning_that_which_is_larger.md), invites exploration of its possibilities, applications, limits, and the foundations of the model itself.
 
 ### Illustrative Applications
 
@@ -778,7 +778,8 @@ These illustrate applications, not alternative definitions of the model.
 
 ## The Definition Unfolded
 
-[Distinguish the chosen model, its applications, proposed referents,
+[Explain what TWIL invites us to notice as a Conceptual Lens.
+Distinguish the chosen model, its applications, proposed referents,
 experience, inference, and evidence.]
 
 [Other sections, distinctions, examples, and boundaries as warranted.]
@@ -841,7 +842,7 @@ In the spirit of **For I Know I Do Not Know**, this document explores questions 
 **Questioning That Which Is Larger**
 
 ```markdown
-In the spirit of **For I Know I Do Not Know**, this document explores questions arising from and reaching beyond the chosen Mental Model and present understanding expressed in [**Defining That Which Is Larger**](defining_that_which_is_larger.md). The questions we recognize can never exhaust the questions that might be asked, including those we have yet to imagine.
+In the spirit of **For I Know I Do Not Know**, this document explores questions arising from and reaching beyond the chosen Mental Model, its purpose as a Conceptual Lens, and the present understanding expressed in [**Defining That Which Is Larger**](defining_that_which_is_larger.md). The questions we recognize can never exhaust the questions that might be asked, including those we have yet to imagine.
 ```
 
 ## VI. Guiding Standard

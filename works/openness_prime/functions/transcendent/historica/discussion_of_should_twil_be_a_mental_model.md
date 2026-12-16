@@ -1,3 +1,6 @@
+> **Editorial note · 16 December 2026**  
+> “Anchored Ambiguity” is now discussed as [Generative Ambiguity](../../generative/capabilities/imagining/definitions/defining_precise_ambiguity.md#generative-ambiguity). A generative pattern guides which possibilities we contemplate. [That Which Is Larger](../capabilities/relating/definitions/defining_that_which_is_larger.md) is now expressly a Fiat Form, Mental Model, and Conceptual Lens. Its applications remain open while its identifying relationship is definite. The original text below is unchanged.
+
 # **Is TWIL really a Mental Model? And aren't all Concepts Mental Models?**
 
 **My recommendation is to retain TWIL's classification as a deliberately chosen Mental Model, but clarify what that classification means.**

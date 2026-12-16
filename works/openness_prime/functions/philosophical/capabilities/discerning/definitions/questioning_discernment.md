@@ -111,7 +111,7 @@ Someone ends a threatening encounter. Can their Discernment continue later, or n
 
 ## Ethical Questions Held Separately
 
-Discernment can reveal options, effects, grounds, and uncertainty. Whether and how a person acts, accepts responsibility, declines an encounter, protects a boundary, or permits another's agency belongs to Openness's chosen commitments in [**The Ethics of Choosing**](../../../ethics/the_ethics_of_choosing.md) and [**The Ethics of Allowing**](../../../ethics/the_ethics_of_allowing.md). The question *what do I understand?* is distinguishable from *what will I undertake?*
+Discernment can reveal options, effects, grounds, and uncertainty. Whether and how a person acts, accepts responsibility, declines an encounter, protects a boundary, or permits another's agency belongs to Openness's chosen commitments in [**The Ethics of Choosing**](../../../../spiritual/ethics/the_ethics_of_choosing.md) and [**The Ethics of Allowing**](../../../../spiritual/ethics/the_ethics_of_allowing.md). The question *what do I understand?* is distinguishable from *what will I undertake?*
 
 ## Returning to Experience
 

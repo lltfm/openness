@@ -52,13 +52,13 @@ This distinction matters for the invitation **“At least this … But perhaps m
 
 Fiat Form, Fiat Anchor, and Precise Ambiguity are interacting resources within The Generative Engine. Their names need not be consciously invoked for their operations to inform creation. Generative Ambiguity and Minimized Ambiguity are types of Precise Ambiguity, not additional Engine concepts or separately reified Generative Methods.
 
-## Experiential Roots and Conceptual Relationships
+## The Seed of Openness and Conceptual Relationships
 
-**The Experiential Root** is the proposed foundational relationship among **The Mystery**, **Awareness**, and **My Self (The Subjective Self)**: what remains unknown, the presence of experiencing, and this familiar embodied life. These beginnings are distinguishable without establishing separate entities, a completed metaphysics, or a final explanation of their relationships.
+[**The Seed of Openness**](../foundational/capabilities/becoming/definitions/defining_the_seed_of_openness.md) belongs to Foundational Openness. It brings **My Self (The Subjective Self)**, **My Awareness**, and **My Self-Confession of Not-Knowing** into relationship. In the midst of my familiar embodied life, I can recognize a limit to what I understand. That recognition may invite further inquiry and creation.
 
-Openness **aspires to discover meaningful derivations or relationships connecting every concept to The Experiential Root**. This is a preferentially inhabited possibility, not a demonstrated universal rule. Some concepts, particularly those describing conceptual operations themselves—such as Fiat Form, Fiat Anchor, and Generative Ambiguity—currently lack an obvious or fully justified experiential derivation. We investigate such cases rather than inventing a genealogy to satisfy the aspiration. We also remain open to the possibility that some concepts cannot meaningfully be derived from, or traced to, The Experiential Root. Merely noting that a concept was conceived within Awareness is not by itself a substantive trace.
+Openness **aspires to discover meaningful derivations or relationships connecting every concept to The Seed of Openness**. This is a preferentially inhabited possibility, not a demonstrated universal rule. Some concepts, particularly those describing conceptual operations themselves—such as Fiat Form, Fiat Anchor, and Generative Ambiguity—currently lack an obvious or fully justified experiential derivation. We investigate such cases rather than inventing a genealogy to satisfy the aspiration. We also remain open to the possibility that some concepts cannot meaningfully be derived from, or traced to, The Seed of Openness. Merely noting that a concept was conceived within Awareness is not by itself a substantive trace.
 
-**Experiential Fiat Anchor**, preferably shortened to **Experiential Anchor**, names a Fiat Anchor whose identifying meaning is traceable to a recognizable first-person experiential beginning, directly or through an articulated conceptual relationship. Use the full name where it matters to emphasize that the anchor is a Fiat Form; the shortening preserves that relationship without needing to repeat it in ordinary discussion.
+**Fiat Form** names the deliberate formation, adoption, or reformation of a recognizable form. **Fiat Anchor** applies where the chosen delineation of a conceptual unity itself invites further contemplation. In either case, **Experiential Derivation** asks how the meaning can be traced to experience.
 
 **Experiential Derivation** names a meaningful relationship between an experiential beginning and a developed concept. **Experiential Generalization** names the movement by which a first-person beginning is developed into reusable conceptual meaning beyond its original standpoint. **Analogical Projection** can then explore whether the generalized concept illuminates further entities, situations, or systems; **Analogical Discernment** evaluates the warranted scope of those applications. Experiential Derivation need not always follow a strict sequence or reduce to simply removing *My* from a name.
 
@@ -68,7 +68,7 @@ A single general definition may preserve its experiential beginning without requ
 
 **Core Concepts (The Core)** names concepts whose meanings or relationships are structurally consequential for Openness or for a particular function of it. Core status concerns dependencies and the potential effects of revision, not greater correctness or immunity from correction. An Experiential Concept such as Awareness can be foundational, while a Higher-Order Concept can be comparatively peripheral. Revision of a concept's wording need not imply revision of its conceptual meaning; substantial changes to the Core may call for proportionate examination of dependent concepts, Methods, and works.
 
-The Tree of Openness offers a complementary analogy. G's roots, P's trunk, and S's branches and crown may each have an internal architecture, akin to heartwood, sapwood, or other supporting structures. These metaphors can illuminate continuity, conceptual circulation, and the consequences of changing structural supports, without literally assigning experiential concepts to outer tissues or higher-order concepts to inner tissues. A change to The Experiential Root might preserve Openness, transform it deeply, or challenge what makes it recognizable as Openness. No outcome is predetermined.
+The Tree of Openness offers a complementary analogy. G's roots, P's trunk, and S's branches and crown may each have an internal architecture, akin to heartwood, sapwood, or other supporting structures. These metaphors can illuminate continuity, conceptual circulation, and the consequences of changing structural supports, without literally assigning experiential concepts to outer tissues or higher-order concepts to inner tissues. A change to The Seed of Openness might preserve Openness, transform it deeply, or challenge what makes it recognizable as Openness. No outcome is predetermined.
 
 ## Ish-ness and Conceptual Fit
 
@@ -189,7 +189,7 @@ Its three subdivisions are:
 
 The Engine's concepts are not all separately reified Methods.
 
-Generative Frame, Generative Stance, Experiential Anchor, Experiential Derivation, Experiential Generalization, The Experiential Root, Ish-ness, and the concept-classification resources belong to the wider architecture of Generative Openness unless separately situated in the Engine. Epitome is an expressive form rather than an Engine concept, and The Artist Role is a creative role. Organizational grouping is not evidence of permanent conceptual ownership.
+Generative Frame, Generative Stance, Experiential Derivation, Experiential Generalization, Ish-ness, and the concept-classification resources belong to the wider architecture of Generative Openness unless separately situated in the Engine. Epitome is an expressive form rather than an Engine concept, and The Artist Role is a creative role. Organizational grouping is not evidence of permanent conceptual ownership.
 
 The **Inventory of Generative Openness** at the end of this README groups Engine concepts alongside the wider G architecture, approaches, Methods, roles, and expressive forms. Organizational homes are proposed conceptual groupings, not necessarily literal filesystem paths or claims of exclusive ownership across G, P, and S.
 
@@ -287,7 +287,7 @@ Readers can become creators. Their independence matters: the creator does not ow
 
 - **The Artist Role is an enacted voice**, not a metaphysical claim about its creator or the system producing the text. After the formal name is established, **The Artist** may be used as a shortening; future named roles may follow the same convention. Its private, embodied journal need not display the Engine's vocabulary to work through its distinctions.
 
-- **Experiential traceability is aspirational, not compulsory.** Meaningful chains of Experiential Derivation may connect concepts to The Experiential Root, but some connections remain unresolved and some may ultimately be impossible. Traceability explains a conceptual relationship; it does not by itself establish truth.
+- **Experiential traceability is aspirational, not compulsory.** Meaningful chains of Experiential Derivation may connect concepts to The Seed of Openness, but some connections remain unresolved and some may ultimately be impossible. Traceability explains a conceptual relationship; it does not by itself establish truth.
 
 - **Experiential, Higher-Order, and Core are different distinctions.** Experiential grounding concerns correspondence with encounter, higher-order function concerns operations upon concepts, and Core status concerns structural dependencies. These may overlap. Substantial Core revisions invite examination of affected relationships, not automatic preservation or automatic rewriting.
 
@@ -314,13 +314,12 @@ This inventory covers **Generative Openness as a whole**, not only The Generativ
 | Architecture & conceptual foundations | **Core Concepts (The Core)** | Architectural designation | Concepts whose meanings or dependencies are structurally consequential for Openness or one of its functions. |
 | Architecture & conceptual foundations | **Experiential Concept** | Higher-order classification | A concept meaningfully grounded in what is encountered or inferred through experience. |
 | Architecture & conceptual foundations | **Experiential Derivation** | Descriptive operation | A traceable, substantive relationship from experiential beginning to conceptual meaning. |
-| Architecture & conceptual foundations | **Experiential Fiat Anchor (Experiential Anchor)** | Conceptual resource | A Fiat Anchor whose identifying meaning can be traced to a recognizable first-person experiential beginning. |
 | Architecture & conceptual foundations | **Experiential Generalization** | Descriptive operation | Develops a first-person experiential beginning into conceptual meaning usable beyond that standpoint. |
 | Architecture & conceptual foundations | **Generative Frame** | Architectural concept | Explicit, implicit, and emerging conditions influencing an undertaking of creative expression. |
 | Architecture & conceptual foundations | **Generative Stance** | Architectural concept | The perspective or orientation through which a creator approaches inquiry or expression. |
 | Architecture & conceptual foundations | **Higher-Order Concept** | Higher-order classification | A concept that primarily establishes, organizes, distinguishes, examines, or transforms concepts and relations. |
 | Architecture & conceptual foundations | **Ish-ness** | Higher-order concept | At least this: the possibility of recognizing how, and how well, something fits a conceptual form, including clear correspondences, partial similarities, and uncertain boundaries. But perhaps more? |
-| Architecture & conceptual foundations | **The Experiential Root** | Aspirational architecture | The Mystery, Awareness, and My Self as proposed experiential beginnings for meaningful conceptual traces. |
+| Architecture & conceptual foundations | **The Seed of Openness** | Foundational Openness | The relationship among My Self, My Awareness, and My Self-Confession of Not-Knowing. |
 | Architecture & conceptual foundations | **The Generative Engine (The Engine)** | Conceptual architecture | Interacting resources for written Transformative Art; systematic cross-media application remains unreified. |
 | Engine / Constitution | **Awareness** | Concept employing Generative Ambiguity | At least this: the embodied first-person condition in which experience becomes present. But perhaps more? |
 | Engine / Constitution | **Epistemic Hospitality** | Engine concept | Considers relevant alternatives fairly without granting them unjustified or equal credibility. |

@@ -4,6 +4,9 @@ Contributors: ChatGPT-6
 When: 2026-10-17T00:00:00Z
 ---
 
+> **Editorial note · 16 December 2026**  
+> “Anchored Ambiguity” is now discussed as [Generative Ambiguity](../functions/generative/capabilities/imagining/definitions/defining_precise_ambiguity.md#generative-ambiguity). A generative pattern guides which possibilities we contemplate. The original text below is unchanged.
+
 # Openness — Integrated Comprehensive Summary
 
 **Synthesis of the earlier full philosophical/spiritual summary and the later Generative Function summary**  

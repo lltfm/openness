@@ -161,7 +161,7 @@ The exercise need not produce a verdict. It can reveal a choice, a constraint, a
 
 ## Ethical Commitments for Separate Examination
 
-The choices and responses explored here need not be settled by the Concept's defining identifying meaning. [**The Ethics of Choosing**](../../../../philosophical/ethics/the_ethics_of_choosing.md) and [**The Ethics of Allowing**](../../../../philosophical/ethics/the_ethics_of_allowing.md) articulate Openness's separately adopted preferences, including responsible boundaries, coercion, available agency, and Nonimposition. Readers remain free to examine or reject those commitments.
+The choices and responses explored here need not be settled by the Concept's defining identifying meaning. [**The Ethics of Choosing**](../../../ethics/the_ethics_of_choosing.md) and [**The Ethics of Allowing**](../../../ethics/the_ethics_of_allowing.md) articulate Openness's separately adopted preferences, including responsible boundaries, coercion, available agency, and Nonimposition. Readers remain free to examine or reject those commitments.
 
 ## Continuing Question
 

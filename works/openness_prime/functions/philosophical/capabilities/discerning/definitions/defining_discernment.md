@@ -165,7 +165,7 @@ No independently established Openness Concept is required to recognize the basic
 
 ## Ethical Relationships
 
-**Discernment** can make options, consequences, meanings, boundaries, and uncertainty recognizable without deciding by definition what anyone must do. How a Self undertakes its available choices is explored in [**The Ethics of Choosing**](../../../ethics/the_ethics_of_choosing.md); how it relates to the freedom of others is explored in [**The Ethics of Allowing**](../../../ethics/the_ethics_of_allowing.md). [**Questioning Discernment**](questioning_discernment.md) curates the limits of the Concept and further possibilities.
+**Discernment** can make options, consequences, meanings, boundaries, and uncertainty recognizable without deciding by definition what anyone must do. How a Self undertakes its available choices is explored in [**The Ethics of Choosing**](../../../../spiritual/ethics/the_ethics_of_choosing.md); how it relates to the freedom of others is explored in [**The Ethics of Allowing**](../../../../spiritual/ethics/the_ethics_of_allowing.md). [**Questioning Discernment**](questioning_discernment.md) curates the limits of the Concept and further possibilities.
 
 ## Naming and Usage
 

@@ -1,3 +1,6 @@
+> **Editorial note · 16 December 2026**  
+> “Anchored Ambiguity” is now discussed as [Generative Ambiguity](../capabilities/imagining/definitions/defining_precise_ambiguity.md#generative-ambiguity). A generative pattern guides which possibilities we contemplate. “Experiential Fiat Anchor” and “Experiential Anchor” are retired. [Experiential Derivation](../capabilities/grounding/definitions/defining_experiential_derivation.md) traces meaning to experience. [Fiat Form](../capabilities/creating/definitions/defining_fiat_form.md) concerns deliberate formation, and [Fiat Anchor](../capabilities/creating/definitions/defining_fiat_anchor.md) invites reconsideration of how a conceptual unity is drawn. The original text below is unchanged.
+
 # Rethinking Experiential Derivation, Fiat Forms, and the Ways We Come to Know
 
 I think this exploration exposes an important missing dimension in Generative Openness.

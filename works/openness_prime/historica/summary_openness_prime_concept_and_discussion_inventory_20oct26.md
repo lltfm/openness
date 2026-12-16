@@ -1,3 +1,6 @@
+> **Editorial note · 16 December 2026**  
+> “Anchored Ambiguity” is now discussed as [Generative Ambiguity](../functions/generative/capabilities/imagining/definitions/defining_precise_ambiguity.md#generative-ambiguity). A generative pattern guides which possibilities we contemplate. The original text below is unchanged.
+
 # Openness — Consolidated Concept and Discussion Inventory
 
 **Compiled:** 20 October 2026  

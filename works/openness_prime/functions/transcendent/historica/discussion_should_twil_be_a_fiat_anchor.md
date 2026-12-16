@@ -1,3 +1,6 @@
+> **Editorial note · 16 December 2026**  
+> “Anchored Ambiguity” is now discussed as [Generative Ambiguity](../../generative/capabilities/imagining/definitions/defining_precise_ambiguity.md#generative-ambiguity). A generative pattern guides which possibilities we contemplate. [That Which Is Larger](../capabilities/relating/definitions/defining_that_which_is_larger.md) is now expressly a Fiat Form, Mental Model, and Conceptual Lens. Its applications remain open while its identifying relationship is definite. The original text below is unchanged.
+
 Should TWIL remain a Fiat Anchor?
 
 ---

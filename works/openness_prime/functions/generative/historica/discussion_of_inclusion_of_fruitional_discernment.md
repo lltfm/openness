@@ -1,3 +1,6 @@
+> **Editorial note · 16 December 2026**  
+> “Anchored Ambiguity” is now discussed as [Generative Ambiguity](../capabilities/imagining/definitions/defining_precise_ambiguity.md#generative-ambiguity). A generative pattern guides which possibilities we contemplate. The original text below is unchanged.
+
 I think this is an important unresolved architectural question, and I agree with your inclination to document it without forcing a decision yet.
 
 In fact, I see a small inconsistency in my previous classification: we placed Fruitional Discernment and the distinction Resonance ≠ Fruit ≠ Truth in Core/System, while placing nearly every concept explaining fruit in the wider P field.

@@ -1,3 +1,6 @@
+> **Editorial note · 16 December 2026**  
+> “Anchored Ambiguity” is now discussed as [Generative Ambiguity](../capabilities/imagining/definitions/defining_precise_ambiguity.md#generative-ambiguity). A generative pattern guides which possibilities we contemplate. The original text below is unchanged.
+
 The distinction matters because contingent and arbitrary imply different degrees of judgment about the authority's arrangements.
 
 - Contingent preferences emphasizes that the arrangements could have been otherwise. They may reflect historical circumstances, institutional choices, or competing priorities without being necessary or inevitable. Contingency does not imply that the preferences are unjustified.

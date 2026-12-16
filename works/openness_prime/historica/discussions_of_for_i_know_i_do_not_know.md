@@ -4,6 +4,9 @@ Contributors: ChatGPT-6
 When: 2026-10-19T00:00:00Z
 ---
 
+> **Editorial note · 16 December 2026**  
+> “Anchored Ambiguity” is now discussed as [Generative Ambiguity](../functions/generative/capabilities/imagining/definitions/defining_precise_ambiguity.md#generative-ambiguity). A generative pattern guides which possibilities we contemplate. The original text below is unchanged.
+
 # Should "For I Know I Do Not Know" be more accurately stated as "For I Know I Do Not Ultimately Know"?
 
 "It is loses a lot of its poetic resonances but I think it includes a perhaps important distinction"

@@ -168,7 +168,7 @@ What I encountered, what I felt, what I inferred, what I chose, and what happene
 
 ## Ethical Relationships
 
-**Personal Responsibility** makes available agency recognizable without establishing that a person chose their unchosen conditions or is answerable for another person's coercion. Openness's adopted commitments concerning this agency are developed in [**The Ethics of Choosing**](../../../../philosophical/ethics/the_ethics_of_choosing.md) and its reciprocal relation to others in [**The Ethics of Allowing**](../../../../philosophical/ethics/the_ethics_of_allowing.md).
+**Personal Responsibility** makes available agency recognizable without establishing that a person chose their unchosen conditions or is answerable for another person's coercion. Openness's adopted commitments concerning this agency are developed in [**The Ethics of Choosing**](../../../ethics/the_ethics_of_choosing.md) and its reciprocal relation to others in [**The Ethics of Allowing**](../../../ethics/the_ethics_of_allowing.md).
 
 ## Naming and Usage
 

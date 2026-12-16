@@ -36,7 +36,7 @@ Openness places particular value on cultivating intuition, aesthetic sensitivity
 
 *Resonance* provisionally means a felt recognition of meaningful correspondence. It may arise through intuition, imagination, feeling, perceptual familiarity, or appreciation of beauty. It can be welcome or unwelcome, faint or compelling. It need not be accurate. Generalized descriptions of a melody resonating with a progression or a computationally generated form resonating with a pattern may concern recognizable structural correspondence rather than an established experiencing subject.
 
-Resonance helps direct finite attention. A reader may initially find an article coherent or fitting before articulating its reasons; a later reading may discover a consequence or an error. Not noticing an error is distinguishable from having good reasons for a claim. A possibility may be intuitively recognized as compatible with a root and subsequently found incompatible; [*Resonant Speculation*](../../../../generative/capabilities/imagining/definitions/defining_precise_ambiguity.md#resonant-speculation) names that generative recognition.
+Resonance helps direct finite attention. A reader may initially find an article coherent or fitting before articulating its reasons; a later reading may discover a consequence or an error. Not noticing an error is distinguishable from having good reasons for a claim. A possibility may initially seem to match a generative pattern. [Discernment of possibilities](../../imagining/definitions/defining_precise_ambiguity.md#discernment-of-possibilities) may later reveal where the fit breaks down.
 
 ### Resonance, Fruit, and Truth
 
@@ -84,7 +84,7 @@ These movements describe a possible conceptual genealogy, not a compulsory learn
 
 **F — Foundational Openness.** [**My Self**](../../../../foundational/capabilities/grounding/definitions/defining_my_self.md) and **For I Know I Do Not Know** make the ongoing cultivation of one's recognitional capacities possible without claiming completion.
 
-**G — Generative Openness.** [**Rooted Ambiguity**](../../../../generative/capabilities/imagining/definitions/defining_rooted_ambiguity.md), [**Precise Ambiguity**](../../../../generative/capabilities/imagining/definitions/defining_precise_ambiguity.md), and [**Resonant Questions**](../../../../generative/capabilities/writing/definitions/defining_resonant_questions.md) can invite possibilities whose initial recognition precedes fuller examination.
+**G — Generative Openness.** [**Generative Ambiguity**](../../imagining/definitions/defining_precise_ambiguity.md#generative-ambiguity), [**Precise Ambiguity**](../../../../generative/capabilities/imagining/definitions/defining_precise_ambiguity.md), and [**Resonant Questions**](../../../../generative/capabilities/writing/definitions/defining_resonant_questions.md) can invite possibilities whose initial recognition precedes fuller examination.
 
 **P — Philosophical Openness.** Discernment can become intuitively recognizable as well as consciously examined; its grounds remain available for renewed inquiry. [**Mental Models**](../../../../philosophical/capabilities/projecting/definitions/defining_mental_models.md) may shape both helpful recognition and misleading expectations.
 

@@ -1,3 +1,6 @@
+> **Editorial note · 16 December 2026**  
+> The earlier “Anchored Ambiguity” terminology is now treated under [Generative Ambiguity](../capabilities/imagining/definitions/defining_precise_ambiguity.md#generative-ambiguity). A generative pattern guides which possibilities we contemplate. The older combined label “Fiat Anchored Ambiguity” does not by itself warrant classification as a Fiat Anchor. The original text below is unchanged.
+
 # Q: Should we name current "Own Self", "My Self" or "The Subjective Self" while retaining all of them as optional synonyms?
 
 I increasingly favor My Self as the primary name in Generative Openness, while retaining Own Self and The Subjective Self as alternative expressions.

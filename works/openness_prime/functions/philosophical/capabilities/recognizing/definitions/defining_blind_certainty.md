@@ -75,7 +75,7 @@ How far can **Blind Certainty** extend beyond its minimal generative pattern? Ho
 
 ## Ethical Relationships
 
-Recognizing **Blind Certainty** does not itself determine blame, required agreement, or a person's duty to continue an encounter. The relationship among noticing, choosing a response, and allowing others their freedom is developed in [**The Ethics of Choosing**](../../../ethics/the_ethics_of_choosing.md), [**The Ethics of Allowing**](../../../ethics/the_ethics_of_allowing.md), and [**The Ethics of Closedness**](../../../ethics/the_ethics_of_closedness.md).
+Recognizing **Blind Certainty** does not itself determine blame, required agreement, or a person's duty to continue an encounter. The relationship among noticing, choosing a response, and allowing others their freedom is developed in [**The Ethics of Choosing**](../../../../spiritual/ethics/the_ethics_of_choosing.md), [**The Ethics of Allowing**](../../../../spiritual/ethics/the_ethics_of_allowing.md), and [**The Ethics of Closedness**](../../../ethics/the_ethics_of_closedness.md).
 
 ## Experiential Derivation
 

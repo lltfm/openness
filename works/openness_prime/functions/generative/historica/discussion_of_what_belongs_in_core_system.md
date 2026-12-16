@@ -4,6 +4,10 @@ Contributors: ChatGPT-6
 When: 2026-10-15T10:47:30Z
 Status: tentatively accepted
 ---
+
+> **Editorial note · 16 December 2026**  
+> “Anchored Ambiguity” is now discussed as [Generative Ambiguity](../capabilities/imagining/definitions/defining_precise_ambiguity.md#generative-ambiguity). A generative pattern guides which possibilities we contemplate. The original text below is unchanged.
+
 # Reorganizing Philosophical Openness: The Generative Core and the Wider Field
 
 I agree with the distinction you're proposing. It corrects an important architectural problem in the previous inventory.

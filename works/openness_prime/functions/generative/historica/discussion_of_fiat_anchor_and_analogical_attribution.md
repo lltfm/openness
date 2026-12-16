@@ -1,3 +1,6 @@
+> **Editorial note · 16 December 2026**  
+> “Anchored Ambiguity” is now discussed as [Generative Ambiguity](../capabilities/imagining/definitions/defining_precise_ambiguity.md#generative-ambiguity). A generative pattern guides which possibilities we contemplate. The original text below is unchanged.
+
 # Two promising concepts for Philosophical Openness
 
 I think you've identified an important opportunity to strengthen P Openness: to distinguish the usefulness of a conceptual form from the reality of the separateness it describes, and then to investigate when that form may legitimately be attributed to other beings or systems.

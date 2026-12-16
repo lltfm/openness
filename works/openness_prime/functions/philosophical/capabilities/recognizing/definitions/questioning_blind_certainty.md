@@ -143,7 +143,7 @@ These are questions about the figure and its possible dimensions, not added requ
 
 ## Ethical Questions for Separate Examination
 
-How should a person respond when a refusal is suspected, recognized, or repeated? When is disengagement preferable to renewed discussion? Can an attempt to reveal another's blindness become coercion? The adopted commitments relevant to these questions are set out in [**The Ethics of Choosing**](../../../ethics/the_ethics_of_choosing.md), [**The Ethics of Allowing**](../../../ethics/the_ethics_of_allowing.md), and [**The Ethics of Closedness**](../../../ethics/the_ethics_of_closedness.md).
+How should a person respond when a refusal is suspected, recognized, or repeated? When is disengagement preferable to renewed discussion? Can an attempt to reveal another's blindness become coercion? The adopted commitments relevant to these questions are set out in [**The Ethics of Choosing**](../../../../spiritual/ethics/the_ethics_of_choosing.md), [**The Ethics of Allowing**](../../../../spiritual/ethics/the_ethics_of_allowing.md), and [**The Ethics of Closedness**](../../../ethics/the_ethics_of_closedness.md).
 
 ## Open Horizon
 
