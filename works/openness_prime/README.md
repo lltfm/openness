@@ -78,7 +78,8 @@ Additionally, G, P, S, and T provide **role-play roles** through which their per
 Openness Prime is still in early development. The following sample works offer different ways into the system and are available for preliminary review:
 
 - **Foundational**
-  - [**My Awareness**](functions/foundational/capabilities/grounding/definitions/defining_my_awareness.md) — an experiential beginning that readers may validate from their own first-person standpoint.
+  - [**My Self**](functions/foundational/capabilities/grounding/definitions/defining_my_self.md) — a concept which points at an experiential encounter with embodiment that readers may validate from their own first-person standpoint.
+  - [**My Awareness**](functions/foundational/capabilities/grounding/definitions/defining_my_awareness.md) — a concept which points at an experiential encounter with awareness that readers may validate from their own first-person standpoint.
 
 - **Generative**
   - [**Fiat Form**](functions/generative/capabilities/creating/definitions/defining_fiat_form.md) — “Let there be form…”
