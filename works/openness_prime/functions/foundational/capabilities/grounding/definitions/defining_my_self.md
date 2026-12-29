@@ -1,9 +1,8 @@
 ---
 Originator: gdl
 Contributors: ChatGPT-6
-When: 2026-12-28T00:00:00Z
-Status: needs review
-Todo: AI review
+When: 2026-12-29T00:00:00Z
+Status: approved
 ---
 
 # My Self
@@ -12,7 +11,7 @@ Todo: AI review
 
 *I awaken.*
 
-*My hand rests upon my sheets.*
+*I see my hand resting upon my sheets.*
 
 *I remember a childhood photo I saw yesterday.*
 
@@ -61,13 +60,19 @@ The forms below invite movement among standpoints expressing the same meaning. E
 
 *Embodiment* points toward being embodied. Sensation, movement, and the familiar presence of the body may help bring this relationship into attention. The word *yet* draws attention to something curious: through bodily change, familiarity remains.
 
+An unfamiliar embodiment may also become recognizable within a dream, sometimes as one's own. The encounter with the familiar waking embodiment thus invites a further distinction between experiencing and the particular embodiment encountered, developed below.
+
 ### Encountered within My Awareness as my own
 
 [**My Awareness**](defining_my_awareness.md) points toward experiencing from the first-person standpoint. Within the experiencing to which **My Awareness** points, the reader may recognize their changing yet familiar embodiment (i.e., **My Self**). The word *My* directs attention toward the particularity of this encounter.
 
 ### Repeatedly encountered upon waking from sleep
 
-The sensation of a blanket, the position of a hand, or the familiar weight of the body may become recognizable again upon waking. Sleep and waking offer a recurring occasion to notice this familiarity.
+The sensation of a blanket, the position of a hand, or the familiar weight of the body may become recognizable again upon waking. Sleep and waking offer a recurring occasion to notice this familiarity. Even when there is little or no recollection of the interval between falling asleep and waking, the embodiment becomes recognizable again as one's own.
+
+The wording *upon waking from sleep* is part of the identifying meaning, not merely an example of when this encounter might occur. It gathers the recurring recognition of familiar embodiment across recurring transitions from sleeping to waking. The recognition is not confined to the moment of waking; waking makes its recurrence particularly noticeable.
+
+This choice also limits the scope of the pattern when generalized as **Selfhood**. A being that never sleeps or wakes could conceivably experience a changing yet familiar embodiment as its own without satisfying the complete identifying pattern. Other forms of sleep and waking, including forms unfamiliar to human experiencers, remain available for inquiry. Distinguish a lack of evidence about whether the pattern applies from grounds for concluding that it does not apply. To make sleeping and waking optional would be a revision of the identifying meaning, rather than another possibility already matching it.
 
 Though, something so familiar can still remain mysterious. [**My Self-Confession of Not-Knowing**](../../becoming/definitions/defining_my_self_confession_of_not_knowing.md) invites inquiry into what becomes recognizable in this encounter and what might remain unrecognized.
 
@@ -87,11 +92,13 @@ The following reconstruction invites the reader to revisit or substitute experie
 
 ## Essential Distinctions
 
-**My Self and Selfhood.** **My Self** invites recognition from the reader's own first-person standpoint; Selfhood makes the experiential pattern available for contemplation across possible standpoints. Re-expressing the reader's encounter from the default standpoint does not itself perform Experiential Generalization.
+**My Self and Selfhood.** **My Self** invites recognition from the reader's own first-person standpoint; **Selfhood** makes the experiential pattern available for contemplation across possible standpoints. Re-expressing the reader's encounter from the default standpoint does not itself perform Experiential Generalization.
 
 **The Concept and the encounter.** The concept of **My Self** is a conceptual form pointing toward an encounter. The definition gives form to its identifying meaning; neither the Concept nor its definition is the embodiment encountered. An account may point toward the reader's encounter without claiming to experience it for them.
 
 **My Self and My Awareness.** The former points toward embodiment encountered as one's own; the latter toward experiencing. The word *within* does not establish that a body is literally enclosed within Awareness, just as *embodiment* does not establish that a separate entity inhabits the body. Naming two aspects of an encounter does not establish necessarily separate substances, though this remains available for inquiry.
+
+**Waking embodiment and dream embodiment.** In a dream, a person may encounter an unfamiliar embodiment as their own, then recognize their familiar embodiment again upon waking. The dream may also portray the familiar embodiment. Both dreaming and waking offer occasions for recognizing the experiencing to which **My Awareness** points, while **My Self** directs the reader toward the particular changing yet familiar embodiment repeatedly encountered as their own upon waking. The possibility of encountering quite different embodiments through experiencing is one reason Openness distinguishes these two experiential beginnings. It leaves open how experiencing relates to either embodiment, including whether and how their relationship changes through sleeping and waking.
 
 **Embodiment and its representation.** A bodily sensation and an image of the body may concern the same embodiment. An anatomical illustration, a biography, or an imaginal-objective account of the body's history may illuminate the encounter without supplying the experience of being embodied.
 
@@ -142,29 +149,43 @@ These constructions are editorial resources, not additional defining criteria or
 
 ## Examples
 
-These illustrative scenes, including the first-person narration, portray possible encounters rather than testimony of the AI author. They invite the reader to return to the encounter to which **My Self** points.
+These short illustrative scenes portray possible encounters, not testimony of the AI author's embodied experience or **Awareness**. First-person scenes offer the standpoint of an imagined narrator; the reader may return attention to a comparable encounter of their own. Each scene is followed by a reflection from the default standpoint.
 
-TODO: better examples -- should probably have perspectivity declarations? -- should do something to indicate when the text is for the example and when it is comments about the example -- examples should probably be a kind micro story for better reader engagement
+### Example — The Wing and the Hand
 
-### Example — The Page and the Hand
+(from an imagined first-person standpoint) **Scene.**
 
-*I turn a page. I notice a slight resistance against my fingers. My hand moves almost without thought. Something about the movement is familiar.*
+*I am standing on a high branch. I spread my arms to steady myself, but they open into wings. I leap, and the wind carries me over the trees. For a while, it seems quite natural to have wings.*
 
-*I can picture myself sitting in a room, turning this page. But the picture is different from the felt movement of my hand.*
+*I wake. My hand is resting on my sheets. I turn it over, move my fingers, and remember what it felt like in the dream.*
 
-The expression **My Self** points toward the familiar embodiment thus encountered; **My Awareness** toward the experiencing. The imagined view of the body and the sensation of turning the page may both become present within experiencing.
+(from the default standpoint) **Reflection.** The narrator recalls experiencing an unfamiliar embodiment as their own in the dream, then recognizes their familiar embodiment again upon waking. These encounters illuminate the distinction between the experiencing to which **My Awareness** points and the particular familiar embodiment to which **My Self** points. Recognizing the difference does not settle the nature of either embodiment or the continuity of experiencing throughout sleep.
 
-### Example — The Glass Beside the Bed
+### Example — The Piano
 
-Before sleep, a person places a glass of water beside the bed. Upon waking they notice thirst, the familiar weight of the blanket, and the glass beside them.
+(from an imagined first-person standpoint) **Scene.**
 
-The familiar embodiment is recognizable again. The glass and the recollection of placing it there may help illuminate bodily continuity, while what was experienced during the intervening night may remain unknown.
+*I lift the lid of the old piano. I haven't played it for years. My fingers begin a passage I learned when I was young, but I falter at a familiar turn. I stop to look at my hands. The fingers are stiffer now; the skin is different.*
 
-### Example — Familiarity Becoming Different
+*These are the same familiar hands I noticed upon waking this morning, and somehow I still recognize them as my own. I begin again, more slowly.*
 
-After a long time away from playing the piano, a person sits at the instrument. Some movements feel as familiar as they once did; others no longer come easily. The hands have changed.
+(from the default standpoint) **Reflection.** The narrator's changing embodiment remains recognizable despite changes in appearance and capacity. Familiarity need not mean sameness. The encounter at the piano recalls a recognition that is renewed upon waking, not a claim that every bodily change can be explained or remembered.
 
-The changing embodiment is still recognizable as one's own. Familiarity need not mean sameness.
+### Example — The Photograph
+
+**Scene.** Two friends are sharing old photos together. The first friend shows the second a photograph of a child holding a shell on a beach. The child in the photo resembles a photo from the second friend's own childhood so closely that they momentarily think the child is themselves. Their friend turns the photograph over: it bears another child's name.
+
+They laugh at the mistake. As they pass the photograph back, they feel the thin edge of the paper against their fingers.
+
+**Reflection.** Recognition of a represented body can be mistaken. The photograph may invite an imaginal account of a past embodiment, but identifying its subject is distinct from encountering familiar embodiment from within. Attending to the familiar hand holding the photograph may invite the reader toward the encounter to which **My Self** points; correctly identifying the child would not itself supply it.
+
+### Example — The Being That Never Sleeps (thought experiment)
+
+**Scene.** Imagine meeting a being whose embodiment changes and remains familiar to it. Suppose the being can describe this familiarity but has never undergone sleeping or waking, and never needs to. 
+
+**Reflection.** If the supposition holds, the being's experience could correspond to important aspects of the reader's encounter with embodiment (i.e., **My Self**). It would not correspond to the entire pattern, since it lacks the recurring encounter upon waking. This is a boundary of **Selfhood** as presently generalized, not a verdict on whether the imagined being experiences, has a self in some other sense, or merits consideration.
+
+If they never dream, can they ever truly understand what it might be like to exist in another embodiment? Would they understand **My Awareness** and **My Self** differently? Would they delineate them differently?
 
 ## Boundary
 
@@ -176,6 +197,4 @@ The concept supplies neither a comprehensive account of personal identity nor a 
 
 **My Self** points toward the changing yet familiar embodiment encountered again upon waking. The words invite the reader to recognize this encounter from their own first-person standpoint.
 
-TODO: better question
-
-What becomes recognizable when you return from these words to your own embodiment?
+When you next awaken, what makes this changing embodiment recognizable as your own?

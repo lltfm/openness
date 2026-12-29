@@ -1,7 +1,7 @@
 ---
 Originator: gdl
 Contributors: ChatGPT-6
-When: 2026-12-28T00:00:00Z
+When: 2026-12-29T00:00:00Z
 Status: needs review
 ---
 
@@ -39,6 +39,25 @@ Sleeping and waking provide an entry into inquiry, but perhaps a peculiar one. A
 - How might **My Self** be understood if the ordinary contrast of sleeping and waking takes a very different form? Is the encounter upon waking sufficiently illuminating to retain in the identifying meaning, or might another beginning preserve the recognition?
 
 The last question concerns possible reconsideration of the definition, rather than simply an interpretation that already matches it.
+
+### Waking and dream embodiments
+
+A dream can portray embodiment quite different from that which is recognizable upon waking. An embodiment unfamiliar from the waking standpoint may feel entirely natural while the dream unfolds.
+
+- What, if anything, distinguishes encountering a dream embodiment as one's own from imagining a body while awake?
+- Can a dream in which an unfamiliar embodiment is encountered illuminate how **My Awareness** relates to the embodiment pointed at by **My Self**?
+- What becomes recognizable upon waking from such a dream, and what does recollection leave unresolved about experiencing during it?
+- If the familiar waking embodiment is encountered in a dream, what might this disclose about the relationship between embodiment, memory, and experiencing?
+
+### Must familiar embodiment be encountered again upon waking?
+
+The identifying meaning presently preserves the encounter upon waking from sleep. It does not extend automatically to every possible kind of embodied experiencing.
+
+- If a being never slept or woke, yet encountered a changing and familiar embodiment as its own, what would this suggest about the experiential pattern presently generalized as **Selfhood**?
+- What grounds might distinguish unfamiliar forms of sleep and waking from a different kind of interruption and resumption?
+- What might be gained or lost by establishing a broader pattern of embodied familiarity without the recurring encounter upon waking? Would the broader meaning be better developed as a distinct concept or through an explicit revision of the present one?
+
+The questions about a wider pattern invite examination of the identifying meaning itself, without treating the possibilities as already qualifying applications.
 
 ## What changes when the definition is re-expressed?
 
