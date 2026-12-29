@@ -1,114 +1,181 @@
 ---
 Originator: gdl
 Contributors: ChatGPT-6
-When: 2026-11-05T00:00:00Z
+When: 2026-12-28T00:00:00Z
 Status: needs review
+Todo: AI review
 ---
 
-# My Self (The Subjective Self)
+# My Self
+
+## Prelude
+
+*I awaken.*
+
+*My hand rests upon my sheets.*
+
+*I remember a childhood photo I saw yesterday.*
+
+*My hand has changed so much since childhood.*
+
+*Yet somehow it is familiar to me still?*
+
+## Perspectivity Disclosure
+
+The *imaginal-objective unbound standpoint* is the default standpoint in this document. Parenthesized standpoint declarations, e.g. *(from your first-person standpoint)*, are used to apply a different standpoint for the text it precedes through the remaining text of the section, until another declaration or a new heading. The declaration *(from the default standpoint)* restores the default within the same section.
 
 ## Foundational Definition
 
 What is **My Self**?
 
-**At least this**: the embodied life repeatedly encountered within **My Awareness** as one's own, apparently continuing through sleep and waking.
+**At least this**: (from your first-person standpoint) the changing yet familiar embodiment I repeatedly encounter within **My Awareness** as my own upon waking from sleep.
 
 *But also perhaps more?*
 
+(from the default standpoint) **My Self** names a first-person experiential beginning of **Foundational Openness**. Its words invite readers to recognize this familiar embodiment within their own experiencing.
+
+In the spirit of **For I Know I Do Not Know**, this definition gives form to a beginning Openness recognizes in embodied experience. Its companion, [**Questioning My Self**](questioning_my_self.md), invites inquiry into what this recognition may disclose and what it may leave unrecognized.
+
+### Perspectival Re-Expressions
+
+The forms below invite movement among standpoints expressing the same meaning. Each is a different arrangement of words pointing toward the same encounter; noticing their differences may help the reader look beyond the words to what they evoke.
+
+**Invitational Form**
+
+(from your invited first-person standpoint) The changing yet familiar embodiment you repeatedly encounter within your **Awareness** as your own upon waking from sleep.
+
+**Unbound Reader Form**
+
+(from the default standpoint) The changing yet familiar embodiment the reader repeatedly encounters within their **Awareness** as their own upon waking from sleep.
+
 ### Example Speculations
 
-- Perhaps **My Self** is a changing living continuity whose identity may be illuminated through embodiment, memory, relationships, and ongoing biological processes?
-- Or perhaps **My Self** involves a kind of first-person identity whose relationship to the physical body's continuity is not yet fully understood?
-- Or perhaps **My Self** is connected to a spiritual dimension of selfhood that extends beyond the presently encountered body or its lifetime?
+- Perhaps the body has its own ways of remembering?
+- Perhaps "embodiment" reaches beyond the skin?
+- Perhaps something of **My Self** continues after the body dies?
+- *But also perhaps more?*
 
 ## The Definition Unfolded
 
-**My Self**, formally also **The Subjective Self**, names the familiar embodied life recognized from a first-person standpoint. Sensation, movement, feeling, memory, repeated waking, and encounters with a recognizable body and life provide this beginning. The body's material reality is not itself established through conceptual decree. The chosen **Fiat Anchor** concerns the *first-person unity of this embodied life as one's own*—a grouping and meaning not uniquely fixed by a separately distinguishable material object as a conceptual identity.
+### The changing yet familiar embodiment
 
-The body appears to continue through intervals not directly recalled. Waking in familiar hands, with familiar circumstances and traces of yesterday, supports recognition of a continuing living body. It does not prove that **My Awareness** remained present throughout the interval, that exactly the same material persisted, or that a metaphysically separate owner of experience exists.
+*Embodiment* points toward being embodied. Sensation, movement, and the familiar presence of the body may help bring this relationship into attention. The word *yet* draws attention to something curious: through bodily change, familiarity remains.
 
-The term *My* invites recognition of the standpoint without establishing literal ownership of a life, body, or **Awareness**. **My Self** and **My Awareness** are distinguishable Seed beginnings, not necessarily separate realities. Felt inhabitation, identification, and bodily familiarity are not explanations of why experience is associated with this life rather than another.
+### Encountered within My Awareness as my own
 
-**The Self** is the broader concept developed through **Experiential Generalization** and **Fiat Form** as a conceptual form for investigating selfhood beyond the immediate first-person beginning. **Analogical Projection** may represent another person's life, a possible future self, or a fictional individual. The imaginal representation does not make a real individual imaginary or establish a fictional referent as independently real.
+[**My Awareness**](defining_my_awareness.md) points toward experiencing from the first-person standpoint. Within the experiencing to which **My Awareness** points, the reader may recognize their changing yet familiar embodiment (i.e., **My Self**). The word *My* directs attention toward the particularity of this encounter.
 
-## Experiential Derivation: My Self → The Self
+### Repeatedly encountered upon waking from sleep
 
-The following first-person passage invites reconstruction of a possible recognizable standpoint, not testimony by the AI author or a required history of concept acquisition.
+The sensation of a blanket, the position of a hand, or the familiar weight of the body may become recognizable again upon waking. Sleep and waking offer a recurring occasion to notice this familiarity.
 
-**1. Embodied recognition.** I wake, recognize familiar hands and the unfinished work beside them, and encounter this continuing living body as **My Self**.
+Though, something so familiar can still remain mysterious. [**My Self-Confession of Not-Knowing**](../../becoming/definitions/defining_my_self_confession_of_not_knowing.md) invites inquiry into what becomes recognizable in this encounter and what might remain unrecognized.
 
-**2. Distinguishing experiencing.** Within **My Awareness**, feelings, perceptions, and memories become present. I can distinguish that experiencing from the embodied life I recognize without concluding that the two exist independently.
+## Experiential Derivation: Recognizing My Self
 
-**3. Incomplete explanation.** I can acknowledge **My Self-Confession of Not-Knowing**: I do not fully know how embodied continuity, identity, and experiencing are related.
+The following reconstruction invites the reader to revisit or substitute experiences of their own. It is not testimony or proof of the AI author's embodied experience or Awareness. The reader is invited to imagine the "I" and "my" of the described encounter as themselves, but this is not required.
 
-**4. Generalization and projection.** Through **Experiential Generalization**, I can develop **The Self** for thinking about selfhood beyond this particular life. **Analogical Projection** helps me represent another person's possible Self or a fictional character, while **Analogical Discernment** examines what is justified.
+(from your first-person standpoint) **1. Encounter.** I am sitting in a chair. I notice the contact of my body with a chair. I move a hand and notice a change in sensation. I hear breathing and feel movement in my chest. I do not automatically know the full causes of these sensations as they become present within **My Awareness**.
 
-The sequence is conceptual and examinable. It need not reproduce the historical order in which language, bodily familiarity, and self-understanding developed.
+**2. Familiarity.** Something about my embodiment is familiar to me. My hand, my movements, and my surroundings recall past encounters. My body has changed over time, but yet I still recognize this embodiment as my own. I notice this recognition before I can explain it. I'm not sure if my explanation is completely correct.
+
+**3. Waking.** I recall having prepared for sleep. I wake with a remembered dream, a stiffness and the sensation of my sheets. Again I encounter this changing yet familiar embodiment as my own. Apart from my dreams, I do not remember experiencing anything while I was asleep, and I do not know what happened.
+
+**4. Distinguishing and naming.** I notice my unfolding experience aligns with the definition of **My Awareness**. I notice my changing yet familiar embodiment aligns with the definition of **My Self**. The words distinguish two possible beginnings for inquiry without telling me all that they are or how they relate. Perhaps they are the same or separate, or perhaps a combination of both? For I Know I Do Not Know.
+
+(from the default standpoint) These movements reconstruct a possible recognition. They are not a required history of concept acquisition, a proof of personal identity, or an account of the ultimate nature of experiencing. Experiential generalization of **My Self** belongs to the separate definition of [**Selfhood**](../../projecting/definitions/defining_selfhood.md).
 
 ## Essential Distinctions
 
-**Material embodied life versus Fiat Anchor.** The encountered body is a material referent. **My Self** as a first-person conceptual unity is a chosen way of identifying that continuing life; the physical body is not a **Fiat Anchor** merely because it can be named. The concept does not establish a second object or owner.
+**My Self and Selfhood.** **My Self** invites recognition from the reader's own first-person standpoint; Selfhood makes the experiential pattern available for contemplation across possible standpoints. Re-expressing the reader's encounter from the default standpoint does not itself perform Experiential Generalization.
 
-**My Self versus My Awareness.** The former names the familiar embodied life; the latter names experiencing becoming present from this standpoint. Their distinction does not prove metaphysical separateness.
+**The Concept and the encounter.** The concept of **My Self** is a conceptual form pointing toward an encounter. The definition gives form to its identifying meaning; neither the Concept nor its definition is the embodiment encountered. An account may point toward the reader's encounter without claiming to experience it for them.
 
-**Present encounter versus continuity.** Recognition now and evidence of bodily continuity across sleep do not establish continuous experiencing or absolute sameness of matter.
+**My Self and My Awareness.** The former points toward embodiment encountered as one's own; the latter toward experiencing. The word *within* does not establish that a body is literally enclosed within Awareness, just as *embodiment* does not establish that a separate entity inhabits the body. Naming two aspects of an encounter does not establish necessarily separate substances, though this remains available for inquiry.
 
-**Felt inhabitation versus its explanation.** Experiencing a body as one's own does not explain why it is *this* body, whether that association is ultimately exclusive, or what makes it possible.
+**Embodiment and its representation.** A bodily sensation and an image of the body may concern the same embodiment. An anatomical illustration, a biography, or an imaginal-objective account of the body's history may illuminate the encounter without supplying the experience of being embodied.
 
-**First-person recognition versus biography.** Familiar embodiment may be recognizable without a fully formed autobiographical account, stable memory, or explicit verbal *I*.
+**Familiarity and identity.** A familiar embodiment need not feel entirely at ease, remain unchanged, or be accompanied by complete recollection or a settled description of identity. The expression *one's own* points toward a recognizable relationship, without establishing literal ownership or an unchanging possessor.
 
-**My Self versus The Self.** **The Self** is the generalized imaginal conceptual form for selfhood and possible particular selves; **My Self** is the first-person embodied beginning. Their concepts are immaterial as representations while their possible referents have different statuses.
+**Recognition upon waking and continuity during sleep.** Recognizing embodiment again upon waking does not establish whether Awareness continued, changed, or was absent during sleep. Incomplete recollection does not establish an absence of experiencing, nor does it undermine the experiencing recognizable now. Bodily continuity may be strongly supported by observation, recollection, or testimony.
 
-**My Self versus identification.** **Perspective-Taking** and **Preferential Inhabitation** concern relationships to perspectives. Identifying with a self-story is not synonymous with the experienced bodily beginning of **My Self**.
-
-**Real person versus imagined representation.** An imaginal conception of another person's *Self* is not their actual life or direct first-person experiencing, even if based on strong evidence.
-
-**Bodily change versus loss of selfhood.** Injury, aging, changing memory, and evolving roles do not automatically erase the recognizable embodied starting point; particular questions of identity require further inquiry.
-
-**The Subjective Self versus The Self.** These formal names preserve their distinct conceptual roles and must not be interchanged merely because both contain the word *Self*.
-
-**Familiarity versus final metaphysical knowledge.** The first-person beginning may reflect something fundamental about reality or remain an incomplete conceptual approach; the identifying meaning decides neither.
+**Grammatical person and standpoint.** First-person words can invite, report, or portray experiencing. An imaginal-objective account may concern a particular first-person standpoint without supplying its experiencing. The account's representational character is distinguishable from the grounds for what it portrays.
 
 ## Relationship to Openness
 
-**G:** **My Self** is a constituent of **The Experiential Triad** within **The Seed of Openness**, not an additional **Generative Engine** concept. It provides a beginning for **Experiential Derivation**, **Experiential Generalization**, **Fiat Form**, and **Analogical Projection**.
+**F — Foundational Openness (the Seed).** **My Self**, **My Awareness**, and **My Self-Confession of Not-Knowing** constitute [**The Seed of Openness**](../../becoming/definitions/defining_the_seed_of_openness.md). Their relationships offer an experiential beginning for inquiry, not an exhaustive account of what may be encountered.
 
-**P:** **The Self** and **The Mind** support further inquiry into identity, memory, embodiment, mental life, and justified attributions to others. **Discernment** tests inferences without demanding a completed explanation of selfhood.
+**G — Generative Openness (the Roots).** This recognition can be revisited through [**Experiential Derivation**](../../../../generative/capabilities/grounding/definitions/defining_experiential_derivation.md). Its generalization is developed in **Selfhood**. Naming the experiential beginning need not establish a distinct conceptual unity of all that counts as a self.
 
-**S:** **My Self** offers a beginning for contemplation of embodied finite life, inward and outward **Listening**, vulnerability, changing self-understanding, and **Love**.
+**P — Philosophical Openness (the Trunk).** The shifts between experiential, invitational, and imaginal-objective expressions offer a beginning for inquiry into [**Perspectivity**](../../../../philosophical/capabilities/stepping_back/definitions/defining_perspectivity.md), continuity, and the relationship between encountering and explaining.
 
-**T:** Relationships with **That Which Is Larger** may reveal possibilities of selfhood and becoming that exceed a current self-description, without guaranteeing transformation or a spiritual conclusion.
+**S — Spiritual Openness (the Branches, Leaves, and Crown).** Attending to familiar embodiment may deepen recognition of vulnerability, care, unchosen experience, and possibilities of becoming.
+
+**T — Transcendent Openness (the Flower, Fruit, and Propagated Seed).** Encounters and relationships may disclose dimensions of embodiment that presently familiar descriptions could not anticipate.
 
 ## Naming and Usage
 
-**My Self** is the primary first-person Seed name; **The Subjective Self** is its stable formal or third-person alternate. **The Self** is the distinct generalized concept, not an automatic shortening of **My Self**. In art, diaries, and natural speech, *Self* may appear as a contextual expression, while *myself*, *my own life*, or *this body* often reads more naturally than technical vocabulary. Quotation marks indicate discussion of an expression itself, not its application.
+**My Self** is the canonical first-person Seed name. In a situated first-person expression, *My* directs attention toward the particular embodiment encountered as one's own. In neutral exposition, *My* is part of the Concept's name, rather than the author's possessive pronoun. **Selfhood** names its distinct experiential generalization.
+
+**Mention the words, the Concept, the definition, or the encounter according to what is meant.** “My Self” mentions the words; *the concept of* **My Self** refers to the conceptual form; *the definition of* **My Self** refers to its maintained identifying meaning; *Defining My Self* names this document. The phrase *the encounter to which* **My Self** *points* refers instead to what the reader is invited to recognize.
+
+When the canonical name fits the sentence naturally, retain it. Where ordinary language is needed to avoid awkward phrasing, make the standpoint concerned recognizable and retain the technical reference where it matters: *the reader's own changing yet familiar embodiment* (i.e., **My Self**). Here *i.e.* identifies the intended Openness Concept as a pointer to that described encounter, not the conceptual form as the encountered embodiment. For greater explicitness, use *the reader's encounter with embodiment* (as pointed at by **My Self**) or *the encounter to which* **My Self** *points, to be recognized by the reader from within their own experiencing*. Within an already clear context, *the encounter to which* **My Self** *points* may suffice.
+
+*Oneself*, *one's body*, *one's embodiment*, and *being embodied* remain useful ordinary expressions when they convey the intended meaning. The concept is not synonymous with every grammatical use of *self* or *myself*. An unqualified *one's own embodiment* need not retain the binding to the reader: when the pattern is considered beyond the originating standpoint, use **Selfhood** rather than attaching **My Self** to a different subject. A third-person description expressly concerning the reader can still serve as an unbound expression pointing toward that reader's own recognition.
+
+The expressions *your* **Awareness** and *their* **Awareness** refer contextually to experiencing from the standpoint concerned; they do not establish additional named Concepts. In an invitational expression directed toward the reader's own experiencing, *your experiencing* (i.e., **My Awareness**) can preserve the reference to the originating Concept.
+
+### Usage Examples
+
+The following alternatives demonstrate ways of retaining the Concept's reference without forcing the reader into a different standpoint. First-person sentences in the table are quoted examples of usage.
+
+| When discussing… | More useful wording |
+|---|---|
+| The conceptual form | The concept of **My Self** points toward an encounter that the conceptual form cannot supply. |
+| The maintained meaning | The definition of **My Self** gives words to an experiential beginning. |
+| The reader's recognition | Each reader is invited to recognize their own changing yet familiar embodiment (i.e., **My Self**). |
+| The experiential encounter itself | The reader may return attention to the encounter to which **My Self** points. |
+| Another person's experiencing | “I can contemplate another person's **Selfhood**, but I cannot directly experience their embodiment from their standpoint.” |
+| Generalization | Through Experiential Generalization, the pattern recognizable in the reader's encounter with embodiment (i.e., **My Self**) becomes available as **Selfhood**. |
+
+These constructions are editorial resources, not additional defining criteria or new Concept names. They may be refined as further usage makes their strengths and limitations recognizable.
 
 ## Examples
 
-### Example — Waking in Familiar Hands
+These illustrative scenes, including the first-person narration, portray possible encounters rather than testimony of the AI author. They invite the reader to return to the encounter to which **My Self** points.
 
-A painter awakens and recognizes familiar hands, an aching shoulder, and yesterday's unfinished canvas. The body appears to continue across a night not fully remembered. This is an embodied starting point, not evidence of uninterrupted experiencing.
+TODO: better examples -- should probably have perspectivity declarations? -- should do something to indicate when the text is for the example and when it is comments about the example -- examples should probably be a kind micro story for better reader engagement
 
-### Example — The Artist's Diary (first-person standpoint)
+### Example — The Page and the Hand
 
-“I woke with the same stiffness in my hand. Myself, apparently, still here. I do not know why experiencing seems associated with this life rather than another. The brush is ready.”
+*I turn a page. I notice a slight resistance against my fingers. My hand moves almost without thought. Something about the movement is familiar.*
 
-The passage invites first-person recognition without formally invoking the concept.
+*I can picture myself sitting in a room, turning this page. But the picture is different from the felt movement of my hand.*
 
-### Example — A Different Dream Body
+The expression **My Self** points toward the familiar embodiment thus encountered; **My Awareness** toward the experiencing. The imagined view of the body and the sensation of turning the page may both become present within experiencing.
 
-A dream appears to place the dreamer in an unfamiliar body. The dream's occurrence is recognizable without establishing literal relocation of **My Awareness**.
+### Example — The Glass Beside the Bed
 
-### Example — Another Painter
+Before sleep, a person places a glass of water beside the bed. Upon waking they notice thirst, the familiar weight of the blanket, and the glass beside them.
 
-Observing another person's body and actions can support an **imaginal projection** of their *Self*, but does not make that life the observer's own embodied first-person beginning.
+The familiar embodiment is recognizable again. The glass and the recollection of placing it there may help illuminate bodily continuity, while what was experienced during the intervening night may remain unknown.
 
-### Example — A Changing Body
+### Example — Familiarity Becoming Different
 
-An aging person recognizes the same living history across substantial physical change. Such recognition permits inquiry into continuity without requiring an immutable material or spiritual essence.
+After a long time away from playing the piano, a person sits at the instrument. Some movements feel as familiar as they once did; others no longer come easily. The hands have changed.
+
+The changing embodiment is still recognizable as one's own. Familiarity need not mean sameness.
 
 ## Boundary
 
-**My Self** is not defined as a soul, permanent personality, independent controller, continuously awake witness, or merely a grammatical pronoun. Its concrete embodied referent is not rendered fictional by the conceptual status of its name. Nor does the identifying meaning rule out compatible spiritual or metaphysical interpretations; these remain separate questions of fit and warrant.
+**My Self** invites the reader to recognize their changing yet familiar embodiment again upon waking. It leaves open further understanding of the physical, psychological, relational, and spiritual dimensions of embodiment and its continuity.
 
-**My Self** names a familiar embodied beginning without pretending that familiarity explains its ultimate nature.
+The concept supplies neither a comprehensive account of personal identity nor a criterion for deciding the existence, dignity, or moral standing of other experiencers. The expression *embodiment* does not settle whether what is encountered is exhausted by a physical body, involves a soul, or has a nature yet to be understood.
+
+## Summary
+
+**My Self** points toward the changing yet familiar embodiment encountered again upon waking. The words invite the reader to recognize this encounter from their own first-person standpoint.
+
+TODO: better question
+
+What becomes recognizable when you return from these words to your own embodiment?
