@@ -1,7 +1,7 @@
 ---
 Originator: gdl
 Contributors: ChatGPT-6
-When: 2026-12-29T00:00:00Z
+When: 2026-12-31T00:00:00Z
 Status: approved
 ---
 
@@ -122,30 +122,46 @@ The following reconstruction invites the reader to revisit or substitute experie
 
 ## Naming and Usage
 
-**My Self** is the canonical first-person Seed name. In a situated first-person expression, *My* directs attention toward the particular embodiment encountered as one's own. In neutral exposition, *My* is part of the Concept's name, rather than the author's possessive pronoun. **Selfhood** names its distinct experiential generalization.
+**My Self** is the canonical first-person Seed name. In a situated first-person expression, *My* directs attention toward the particular changing yet familiar embodiment encountered as one's own. In neutral exposition, *My* is part of the Concept's name rather than the author's possessive pronoun.
 
-**Mention the words, the Concept, the definition, or the encounter according to what is meant.** “My Self” mentions the words; *the concept of* **My Self** refers to the conceptual form; *the definition of* **My Self** refers to its maintained identifying meaning; *Defining My Self* names this document. The phrase *the encounter to which* **My Self** *points* refers instead to what the reader is invited to recognize.
+[**Selfhood**](../../projecting/definitions/defining_selfhood.md) names its distinct experiential generalization. *Oneself*, *one's body*, *one's embodiment*, and *being embodied* remain useful ordinary expressions when they convey the intended meaning. The Concept is not synonymous with every grammatical use of *self* or *myself*.
 
-When the canonical name fits the sentence naturally, retain it. Where ordinary language is needed to avoid awkward phrasing, make the standpoint concerned recognizable and retain the technical reference where it matters: *the reader's own changing yet familiar embodiment* (i.e., **My Self**). Here *i.e.* identifies the intended Openness Concept as a pointer to that described encounter, not the conceptual form as the encountered embodiment. For greater explicitness, use *the reader's encounter with embodiment* (as pointed at by **My Self**) or *the encounter to which* **My Self** *points, to be recognized by the reader from within their own experiencing*. Within an already clear context, *the encounter to which* **My Self** *points* may suffice.
+**The words, the Concept, the definition, and the document.** “My Self” mentions the words themselves. The *concept of* **My Self** refers to the conceptual form; the *definition of* **My Self** refers to its maintained identifying meaning; *Defining My Self* names this document. The phrase *the encounter to which* **My Self** *points* refers instead to what the reader is invited to recognize.
 
-*Oneself*, *one's body*, *one's embodiment*, and *being embodied* remain useful ordinary expressions when they convey the intended meaning. The concept is not synonymous with every grammatical use of *self* or *myself*. An unqualified *one's own embodiment* need not retain the binding to the reader: when the pattern is considered beyond the originating standpoint, use **Selfhood** rather than attaching **My Self** to a different subject. A third-person description expressly concerning the reader can still serve as an unbound expression pointing toward that reader's own recognition.
+**Retain the canonical name when it fits naturally.** There is no need to re-express **My Self** merely because its name contains a first-person possessive. For example, “**My Self** points toward an encounter with familiar embodiment” is a natural use of the canonical name in neutral exposition.
 
-The expressions *your* **Awareness** and *their* **Awareness** refer contextually to experiencing from the standpoint concerned; they do not establish additional named Concepts. In an invitational expression directed toward the reader's own experiencing, *your experiencing* (i.e., **My Awareness**) can preserve the reference to the originating Concept.
+**Ordinary-language re-expression.** Where the canonical name fits awkwardly into a sentence, re-express the intended meaning in ordinary language while retaining the Concept where its reference matters. For example:
+
+- Your changing yet familiar embodiment (i.e., **My Self**).
+- The reader's own changing yet familiar embodiment (i.e., **My Self**).
+
+Here *i.e.* identifies the intended Concept pointing toward the described embodiment. It does not equate the conceptual form with the encountered embodiment. Shortened expressions rely upon the maintained identifying meaning, including the recurring encounter with familiar embodiment upon waking.
+
+**Explicit pointer constructions.** Where greater precision is helpful, use expressions such as *the reader's encounter with embodiment* (as pointed at by **My Self**), *the encounter to which* **My Self** *points*, or *what* **My Self** *invites the reader to recognize*. These constructions retain the technical reference while directing attention beyond the words toward the experiential encounter.
+
+**Preserve the perspectival binding.** An invitation addressed directly to the reader and an imaginal-objective account expressly concerning the reader's embodiment can both point toward the same particular experiential beginning. Changing grammatical person does not itself perform Experiential Generalization.
+
+An unqualified expression such as *one's own embodiment* may leave the standpoint concerned unclear. Where the reader's experiential recognition is intended, restore the reader's standpoint and the Concept reference as needed. Where the experiential pattern is considered for possible application beyond the originating standpoint, use **Selfhood** rather than attaching **My Self** to another subject.
+
+Similarly, *your experiencing* (i.e., **My Awareness**) may preserve the first-person reference to **My Awareness** in an invitation addressed to the reader. Contemplating another person's Selfhood or Awareness remains distinguishable from directly experiencing from their standpoint.
 
 ### Usage Examples
 
-The following alternatives demonstrate ways of retaining the Concept's reference without forcing the reader into a different standpoint. First-person sentences in the table are quoted examples of usage.
+The following examples illustrate how awkward or potentially misleading expressions can be re-expressed while preserving their intended meaning, conceptual reference, and relevant standpoint. First-person sentences are quoted examples of usage rather than declarations of a different standpoint.
 
-| When discussing… | More useful wording |
-|---|---|
-| The conceptual form | The concept of **My Self** points toward an encounter that the conceptual form cannot supply. |
-| The maintained meaning | The definition of **My Self** gives words to an experiential beginning. |
-| The reader's recognition | Each reader is invited to recognize their own changing yet familiar embodiment (i.e., **My Self**). |
-| The experiential encounter itself | The reader may return attention to the encounter to which **My Self** points. |
-| Another person's experiencing | “I can contemplate another person's **Selfhood**, but I cannot directly experience their embodiment from their standpoint.” |
-| Generalization | Through Experiential Generalization, the pattern recognizable in the reader's encounter with embodiment (i.e., **My Self**) becomes available as **Selfhood**. |
+| Awkward or potentially misleading wording | Preferred re-expression | What is preserved or clarified |
+|---|---|---|
+| Every reader must recognize their own **My Self**. | Each reader is invited to recognize their own changing yet familiar embodiment (i.e., **My Self**). | The reader's experiential beginning and the invitation to recognition. |
+| Notice how your **My Self** has changed over the years. | Notice how your familiar embodiment (i.e., **My Self**) has changed over the years. | Direct address without an awkward double possessive. |
+| Every reader must recognize the phenomenon pointed at by **My Self** themselves. | Each reader is invited to recognize for themselves the encounter to which **My Self** points. | An explicit pointer to the encounter and the reader's own recognition. |
+| The reader's hand (i.e., **My Self**) has changed. | The reader may recognize changes in their hand as part of their changing yet familiar embodiment (i.e., **My Self**). | The distinction between a particular part of the body and the embodiment encountered. |
+| **My Self** is a conceptual form. | The concept of **My Self** is a conceptual form that points toward an experiential encounter. | The distinction between the Concept and what it points toward. |
+| I cannot directly experience another person's **My Self**. | “I can contemplate another person's **Selfhood**, but I cannot directly experience their embodiment from their standpoint (i.e., **My Self**).” | The distinction between the first-person beginning and its generalized application. |
+| We generalize everyone's **My Self** to establish **Selfhood**. | Through **Experiential Generalization**, the pattern recognizable in the reader's own encounter with embodiment (i.e., **My Self**) becomes available as **Selfhood** for possible application beyond that standpoint. | The experiential origin of the generalized pattern without presuming access to everyone's experiencing. |
 
-These constructions are editorial resources, not additional defining criteria or new Concept names. They may be refined as further usage makes their strengths and limitations recognizable.
+Prefer the shortest natural expression that preserves the intended meaning, Concept reference, and standpoint. Once these are recognizable within a passage, the canonical name need not be repeated parenthetically in every sentence.
+
+These constructions are editorial resources, not additional defining criteria, alternate definitions, or new Concept names. They may be refined as further usage makes their strengths and limitations recognizable.
 
 ## Examples
 
