@@ -205,12 +205,34 @@ If they never dream, can they ever truly understand what it might be like to exi
 
 ## Boundary
 
-**My Self** invites the reader to recognize their changing yet familiar embodiment again upon waking. It leaves open further understanding of the physical, psychological, relational, and spiritual dimensions of embodiment and its continuity.
+**My Self** gives form to an experiential beginning whose grounding is available for examination by the reader from their own first-person standpoint. Through **Generative Ambiguity**, this beginning invites contemplation of what the changing yet familiar embodiment encountered as one's own might also be, including dimensions of embodiment that presently familiar explanations may not encompass.
 
-The concept supplies neither a comprehensive account of personal identity nor a criterion for deciding the existence, dignity, or moral standing of other experiencers. The expression *embodiment* does not settle whether what is encountered is exhausted by a physical body, involves a soul, or has a nature yet to be understood.
+The concept of **My Self** is a conceptual form whose identifying meaning is expressed through words. It points toward the reader's encounter with their changing yet familiar embodiment but is not itself that embodiment, nor the experience of encountering it. Neither the words nor the definition supply the experiential encounter toward which they direct attention. Contemplating the Concept may invite recognition, but it remains for the reader to examine what the words point toward within their own experiencing.
+
+The familiarity of an embodiment through considerable change offers a beginning for inquiry into continuity, identity, and the relationship between what is experienced now and what is remembered or understood of the past. Bodily change, incomplete recollection, altered capacities, and unfamiliar sensations may coexist with the recognition of one's embodiment as one's own. This familiarity does not establish an unchanging identity, an enduring essence, or a complete understanding of what continues through change.
+
+The distinction between [**My Awareness**](defining_my_awareness.md) and **My Self** makes the relationship between experiencing and the embodiment encountered available for inquiry. Dreams and apparent out-of-body experiences may disclose unfamiliar relationships between experiencing and embodiment. Whether experiencing and embodiment are ultimately inseparable, whether experiencing can occur independently of the familiar body, or whether their relationship is constituted in ways not yet imagined remains open for inquiry. Distinguishing them conceptually neither establishes nor excludes their ultimate separability.
+
+The expression *my own* points toward a recognizable experiential relationship. It leaves open whether this relationship involves a distinct perceiver, an enduring subject, a soul, or a unity whose nature remains incompletely understood. Recognizing an embodiment as one's own does not itself settle what recognizes it, whether anything distinct from the embodiment does so, or how that recognition becomes possible.
+
+The nature and extent of embodiment remain available for physical, biological, psychological, relational, philosophical, and spiritual inquiry. Whether embodiment is exhausted by the familiar physical body, extends through relationships with its surroundings, includes dimensions not presently recognizable, or involves something that might continue beyond bodily death calls for grounds appropriate to each possibility. The experiential beginning neither requires nor excludes these further understandings.
+
+Repeatedly encountering familiar embodiment upon waking is part of the maintained identifying meaning of **My Self**. This recognition does not establish uninterrupted experiencing, unchanged embodiment, or the persistence of a particular subject throughout sleep. An absence of recollection is distinguishable from an absence of experiencing. Observations, testimony, and other evidence may illuminate what occurs during intervals that the reader cannot directly recollect.
+
+The distinct experiential generalization, [**Selfhood**](../../projecting/definitions/defining_selfhood.md), makes the identifying pattern available for possible application beyond the originating standpoint. A being that never sleeps or wakes might experience a changing yet familiar embodiment as its own without matching the complete maintained pattern. Such a possibility may invite reconsideration of the chosen meaning, but it does not silently remove sleeping and waking from it. Nor does a failure to match this pattern establish an absence of experiencing, personal identity, or other meaningful forms of being a self.
+
+Openness maintains the independence of this experiential definition from inherited philosophical, psychological, scientific, religious, and cultural definitions of the self. Their understandings may illuminate the encounter without silently replacing the identifying meaning of **My Self**. The definition supplies neither a comprehensive theory of personal identity nor a criterion for determining dignity, moral standing, intelligence, agency, or spiritual attainment.
+
+Readers remain free to examine, question, or differently delineate this experiential beginning. Neither recognizing the encounter nor adopting the Concept requires accepting a particular account of what the self ultimately is.
 
 ## Summary
 
-**My Self** points toward the changing yet familiar embodiment encountered again upon waking. The words invite the reader to recognize this encounter from their own first-person standpoint.
+**My Self** gives conceptual form to the changing yet familiar embodiment the reader repeatedly encounters within their own experiencing as their own upon waking from sleep. Its words point toward something intimately familiar whose nature may nevertheless remain profoundly mysterious.
 
-When you next awaken, what makes this changing embodiment recognizable as your own?
+Together, **My Self**, **My Awareness**, and **My Self-Confession of Not-Knowing** offer beginnings for inquiry into embodiment, experiencing, and the limits of understanding. From these beginnings may unfold further recognition of continuity and change, vulnerability and agency, identity and relationship, and the possibilities of becoming.
+
+An embodiment changes through childhood, adulthood, illness, healing, aging, and countless encounters. Yet through these changes, it may remain remarkably familiar. What is encountered again upon waking can become a renewed invitation to examine what seemed already understood.
+
+*Who can show us where Awareness goes after the body dies?*
+
+**For I Know I Do Not Know.**
