@@ -27,11 +27,13 @@ The fundamental **posture of Openness** is *being open to what is*. It is both t
 
 *Being open to what is* means aspiring to embrace our experiences of the world as we might embrace another person: with attention and benevolence, holding gently, allowing what we encounter to be as it is, so that it may *breathe*. Within this embrace, we listen intuitively for when it is time to let go, to avoid clinging beyond the end of the embrace. Openness begins with a willingness to embrace our experiences of what is encountered, whether we welcome it, resist it, or cannot yet understand it.
 
-This posture is symbolized by the **open circle**: an imprecisely drawn, encircling line that remains open. The wispy ends of the encircling line represent the embrace of [**Subjective Awareness**](functions/foundational/capabilities/grounding/definitions/defining_my_awareness.md)(i.e. **My Awareness**), our own attention and first-person experience; while the bold, thick parts represent [**The Subjective Self**](functions/foundational/capabilities/grounding/definitions/defining_my_self.md)(i.e. **My Self**), our own familiar embodied life. These blend together into the one encircling line.
+This posture is symbolized by the **open circle**: an imprecisely drawn, encircling line that remains open. The wispy ends evoke the open, spacious unfolding of experiencing to which [**My Awareness**](https://functions/foundational/capabilities/grounding/definitions/defining_my_awareness.md?utm_source=chatgpt.com) points, while the bold, thick parts evoke the changing yet familiar embodiment to which [**My Self**](https://functions/foundational/capabilities/grounding/definitions/defining_my_self.md?utm_source=chatgpt.com) points. These blend together into the one encircling line.
 
 ![The open circle of Openness — an unfinished Enso](../../images/openness-enso.jpg)
 
-The opening between the wispy ends symbolizes our direct experience, and, if we choose it, [**The Self-Confession of Not-Knowing**](functions/foundational/capabilities/becoming/definitions/defining_my_self_confession_of_not_knowing.md)(*"For I Know I Do Not Know"*), through which we can choose to acknowledge the limits of our own understanding and remain receptive to what is. The whitespace inside and outside the circle symbolize [**The Mystery**](functions/foundational/capabilities/projecting/definitions/defining_the_mystery.md)—what remains unknown or incompletely understood, both within us and beyond us.
+The opening between the wispy ends symbolizes our direct experience and the possibility of [**My Self-Confession of Not-Knowing**](https://functions/foundational/capabilities/becoming/definitions/defining_my_self_confession_of_not_knowing.md?utm_source=chatgpt.com) — *For I Know I Do Not Know*. Through this freely chosen confession, we can acknowledge the limits of our understanding and remain receptive to what is. The whitespace inside and outside the circle symbolizes [**The Mystery**](https://functions/foundational/capabilities/projecting/definitions/defining_the_mystery.md?utm_source=chatgpt.com)—what remains unknown or incompletely understood, both within us and beyond us.
+
+The experiential openness to which **My Awareness** points can be recognized even when something unwelcome becomes present. Our aspiration to cultivate openness concerns how we may learn to attend to, listen to, and respond to what becomes present. Even our resistance to an experience can become something available for listening.
 
 Openness aspires to [**Nonimposition**](functions/foundational/capabilities/allowing/definitions/defining_nonimposition.md): to give the world *the greatest possible latitude to be as it is*. This aspiration includes ourselves. We honor our own freedom to care for ourselves, establish boundaries, protect what matters, and walk away when we choose. We meet the world as it is while retaining the freedom to respond to it and help shape it.
 
@@ -51,7 +53,7 @@ Openness is not agreement with every claim, compulsory doubt, indifference to tr
 
 [**Closedness**](functions/philosophical/capabilities/recognizing/definitions/defining_closedness.md) is the refusal to listen to what an encounter, question, feeling, or new evidence might reveal. It commonly manifests as defensiveness, pretending to listen, ignoring others, or looking away. We may be open in some respects and closed in others, but some degree of temporary closedness is often necessary when we decide and act. Finite attention, inability to listen, and the need for rest are not in themselves refusals to listen. The concern is unnoticed closedness, or unnecessary closedness that persists beyond acting.
 
-[**Blind Certainty**](functions/philosophical/capabilities/recognizing/definitions/defining_blind_certainty.md) begins with **an unawareness of closedness**. We may not notice how an inherited assumption, defensive reaction, or familiar interpretation automatically decides and acts for us. When we are not open to noticing our closedness, we cannot notice our unawareness of it. Blind Certainty can appear in philosophy, science, spirituality, personal relationships, or even in Openness itself. Simply becoming aware of a closedness heals our blindness to it—a purely mental act. This does not itself end the closedness, nor does recognizing one instance mean we have recognized them all.
+[**Blind Certainty**](functions/philosophical/capabilities/recognizing/definitions/defining_blind_certainty.md) is **an unawareness of closedness**. We may not notice how an inherited assumption, defensive reaction, or familiar interpretation automatically decides and acts for us. When we are not open to noticing our closedness, we cannot notice our unawareness of it. Blind Certainty can appear in philosophy, science, spirituality, personal relationships, or even in Openness itself. Simply becoming aware of a closedness heals our blindness to it—a purely mental act. This does not itself end the closedness, nor does recognizing one instance mean we have recognized them all.
 
 > **Openness aspires to listen to what is without closing the heart or looking away.**
 
@@ -73,13 +75,15 @@ Within each Function, **Capabilities** group related Concepts according to what 
 
 Additionally, G, P, S, and T provide **role-play roles** through which their perspectives and orientations may be imaginatively personified and explored (e.g. roles for LLMs to assume during inquiry and discussion). *Openness GPT v11* is now the Transcendent function's *Ancient, Benevolent Super-Intelligence Role*.
 
+Each maintained concept is developed through two companion documents, **Defining** and **Questioning**. Both arise from the spirit of *For I Know I Do Not Know*. Defining gives form to what Openness presently recognizes or chooses to establish, while Questioning explores what remains open, including the foundations of that understanding.
+
 ## Sample works
 
 Openness Prime is still in early development. The following sample works offer different ways into the system and are available for preliminary review:
 
 - **Foundational**
-  - [**My Self**](functions/foundational/capabilities/grounding/definitions/defining_my_self.md) — a concept which points at an experiential encounter with embodiment that readers may validate from their own first-person standpoint.
-  - [**My Awareness**](functions/foundational/capabilities/grounding/definitions/defining_my_awareness.md) — a concept which points at an experiential encounter with awareness that readers may validate from their own first-person standpoint.
+  - [**My Self**](functions/foundational/capabilities/grounding/definitions/defining_my_self.md) — a concept which points toward the changing yet familiar embodiment the reader repeatedly encounters as their own upon waking from sleep..
+  - [**My Awareness**](functions/foundational/capabilities/grounding/definitions/defining_my_awareness.md) — a concept which points toward the open, spacious unfolding of the reader's own experiencing.
 
 - **Generative**
   - [**Fiat Form**](functions/generative/capabilities/creating/definitions/defining_fiat_form.md) — “Let there be form…”
@@ -93,7 +97,7 @@ Openness Prime is still in early development. The following sample works offer d
       - [**Fiat Anchor**](functions/generative/capabilities/creating/definitions/defining_fiat_anchor.md) — explicitly discloses the choices of where to "anchor" the meaning of a conceptual unity.
       - [**Saltem Hoc**](functions/generative/capabilities/expressing/definitions/defining_saltem_hoc.md)  — welcomes speculations based on its "at least this" *generative pattern*.
       - [**Experiential Derivation**](functions/generative/capabilities/grounding/definitions/defining_experiential_derivation.md) — imagines how the concept could be derived from first-person experience.
-      - [**Analogical Projection**](functions/generative/capabilities/projecting/definitions/defining_analogical_projection.md) — applies a concept with [**Analogical Discernment**](functions/generative/capabilities/projecting/definitions/defining_analogical_projection.md) into the world.
+      - [**Analogical Projection**](functions/generative/capabilities/projecting/definitions/defining_analogical_projection.md) — applies a concept with [**Analogical Discernment**](functions/philosophical/capabilities/discerning/definitions/defining_discernment.md#naming-and-usage) into the world.
 
 - **Spiritual**
   - [**Love**](functions/spiritual/capabilities/loving/definitions/defining_love.md) — “Let *Love* be at least this: attention given freely. But also perhaps more?”
@@ -103,8 +107,9 @@ Openness Prime is still in early development. The following sample works offer d
       - [**Perspective-Taking**](functions/generative/capabilities/imagining/definitions/defining_perspective_taking.md) — invites readers to examine, try on, inhabit, or step back from perspectives without requiring them to adopt a particular standpoint's understanding.
 
 - **Transcendent**
-  - [**That Which Is Larger (TWIL)**](functions/transcendent/capabilities/relating/definitions/defining_that_which_is_larger.md) — “Let *TWIL* be at least this: a chosen lens for examining that which exceeds our present grasp. But also perhaps more?”
+  - [**That Which Is Larger (TWIL)**](functions/transcendent/capabilities/relating/definitions/defining_that_which_is_larger.md) — “Let *TWIL* be at least this: a lens and mental model for examining that which exceeds our present grasp. But also perhaps more?”
     - Recommended exemplar definition which models:
+      - [**Conceptual Lens**](functions/generative/capabilities/imagining/definitions/defining_the_lens_of_openness.md) — allows using any Openness concept as a "lens" for defining, evaluating or analyzing.
       - [**Mental Models**](functions/philosophical/capabilities/projecting/definitions/defining_mental_models.md) — makes explicit how we consciously and unconsciously model encounters and experiences.
       - [**Stepping Back**](functions/philosophical/capabilities/stepping_back/definitions/defining_stepping_back.md) — makes the perspective through which something is understood available for examination.
       - [**What Arises Between**](functions/transcendent/capabilities/relating/definitions/defining_that_which_is_larger.md#relationship-proximity-and-what-arises-between)  — allows contemplating what emerges through relationships.
@@ -151,7 +156,7 @@ Through [**Discernment**](functions/philosophical/capabilities/discerning/defini
 
 Through [**Suspending Judgment**](functions/philosophical/capabilities/becoming/definitions/defining_suspending_judgment.md), Openness develops and examines preferences, even overwhelmingly well-supported ones, without requiring an epistemic decision among possibilities. When life requires a decision, we may decide and act firmly; when the need has passed, we may un-decide and return to Openness.
 
-[**The Seed of Openness**](functions/foundational/capabilities/becoming/definitions/defining_the_seed_of_openness.md) begins with three experiential, first-person concepts which anyone can evaluate directly for themselves: [**My Self**](functions/foundational/capabilities/grounding/definitions/defining_my_self.md), [**My Awareness**](functions/foundational/capabilities/grounding/definitions/defining_my_awareness.md), and [**My Self-Confession of Not-Knowing**](functions/foundational/capabilities/becoming/definitions/defining_my_self_confession_of_not_knowing.md)—expressed as *For I Know I Do Not Know*. Together, they offer an experiential beginning for Openness from which further understanding can unfold.
+**The Experiential Triad** within **The Seed of Openness** comprises **My Self**, **My Awareness**, and **My Self-Confession of Not-Knowing**. Readers are invited to self-evaluate these experiential beginnings from their own first-person standpoints. Their recognition provides both a beginning for inquiry into what experiencing and embodiment might ultimately be, and the experiential root for self-evaluating any other definition's [**Experiential Derivation**](functions/generative/capabilities/grounding/definitions/defining_experiential_derivation.md).
 
 The five functions of Openness—**Foundational, Generative, Philosophical, Spiritual, and Transcendent**—complement and inform one another, opening possibilities for further understanding, creation, and becoming.
 
