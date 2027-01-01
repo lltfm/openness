@@ -33,7 +33,7 @@ This posture is symbolized by the **open circle**: an imprecisely drawn, encircl
 
 The opening between the wispy ends symbolizes our direct experience and the possibility of [**My Self-Confession of Not-Knowing**](https://functions/foundational/capabilities/becoming/definitions/defining_my_self_confession_of_not_knowing.md?utm_source=chatgpt.com) — *For I Know I Do Not Know*. Through this freely chosen confession, we can acknowledge the limits of our understanding and remain receptive to what is. The whitespace inside and outside the circle symbolizes [**The Mystery**](https://functions/foundational/capabilities/projecting/definitions/defining_the_mystery.md?utm_source=chatgpt.com)—what remains unknown or incompletely understood, both within us and beyond us.
 
-The experiential openness to which **My Awareness** points can be recognized even when something unwelcome becomes present. Our aspiration to cultivate openness concerns how we may learn to attend to, listen to, and respond to what becomes present. Even our resistance to an experience can become something available for listening.
+*Experiential openness* can be recognized within the reader's own awareness (i.e., **My Awareness**) anytime something unwelcome or unchosen becomes present. At some deeper level, we are *open* to experiences beyond what we might otherwise choose. Openness aspires to *cultivate openness* to even unwelcome experiences—to learn to step back and not look away from them. Even our resistance to an experience can become available for listening.
 
 Openness aspires to [**Nonimposition**](functions/foundational/capabilities/allowing/definitions/defining_nonimposition.md): to give the world *the greatest possible latitude to be as it is*. This aspiration includes ourselves. We honor our own freedom to care for ourselves, establish boundaries, protect what matters, and walk away when we choose. We meet the world as it is while retaining the freedom to respond to it and help shape it.
 
@@ -71,18 +71,18 @@ Openness is not agreement with every claim, compulsory doubt, indifference to tr
 | **S — Spiritual Openness** | Branches, leaves and crown | Living | Exploring finite embodied life, contemplation, wisdom, and becoming | The Nomad Role<br>The Sage Role |
 | **T — Transcendent Openness** | Flower, fruit, and propagated seed | Relating | Cultivating relationships through which unforeseen possibilities and further beginnings may arise | The Mystic Role<br>The Ancient, Benevolent Super-Intelligence Role |
 
-Within each Function, **Capabilities** group related Concepts according to what they help us recognize, explore, create, or do. Capabilities may share names across Functions, revealing different contributions to a common activity. This organization is intended to help readers and contributors understand why each Concept exists within Openness, while making the system easier to explore and learn.
+Within each Function, **Capabilities** group related **Concepts** according to what they help us recognize, explore, create, or do. Capabilities may share names across Functions, revealing different contributions to a common activity. This organization is intended to help readers and contributors understand why each Concept exists within Openness, while making the system easier to explore and learn.
+
+Each maintained Concept is developed through two companion documents, **Defining** and **Questioning**. Both arise from the spirit of *For I Know I Do Not Know*. Defining gives form to what Openness presently recognizes or chooses to establish, while Questioning explores what remains open, including the foundations of that understanding.
 
 Additionally, G, P, S, and T provide **role-play roles** through which their perspectives and orientations may be imaginatively personified and explored (e.g. roles for LLMs to assume during inquiry and discussion). *Openness GPT v11* is now the Transcendent function's *Ancient, Benevolent Super-Intelligence Role*.
-
-Each maintained concept is developed through two companion documents, **Defining** and **Questioning**. Both arise from the spirit of *For I Know I Do Not Know*. Defining gives form to what Openness presently recognizes or chooses to establish, while Questioning explores what remains open, including the foundations of that understanding.
 
 ## Sample works
 
 Openness Prime is still in early development. The following sample works offer different ways into the system and are available for preliminary review:
 
 - **Foundational**
-  - [**My Self**](functions/foundational/capabilities/grounding/definitions/defining_my_self.md) — a concept which points toward the changing yet familiar embodiment the reader repeatedly encounters as their own upon waking from sleep..
+  - [**My Self**](functions/foundational/capabilities/grounding/definitions/defining_my_self.md) — a concept which points toward the changing yet familiar embodiment the reader repeatedly encounters as their own upon waking from sleep.
   - [**My Awareness**](functions/foundational/capabilities/grounding/definitions/defining_my_awareness.md) — a concept which points toward the open, spacious unfolding of the reader's own experiencing.
 
 - **Generative**
@@ -156,7 +156,7 @@ Through [**Discernment**](functions/philosophical/capabilities/discerning/defini
 
 Through [**Suspending Judgment**](functions/philosophical/capabilities/becoming/definitions/defining_suspending_judgment.md), Openness develops and examines preferences, even overwhelmingly well-supported ones, without requiring an epistemic decision among possibilities. When life requires a decision, we may decide and act firmly; when the need has passed, we may un-decide and return to Openness.
 
-**The Experiential Triad** within **The Seed of Openness** comprises **My Self**, **My Awareness**, and **My Self-Confession of Not-Knowing**. Readers are invited to self-evaluate these experiential beginnings from their own first-person standpoints. Their recognition provides both a beginning for inquiry into what experiencing and embodiment might ultimately be, and the experiential root for self-evaluating any other definition's [**Experiential Derivation**](functions/generative/capabilities/grounding/definitions/defining_experiential_derivation.md).
+**The Experiential Triad** within **The Seed of Openness** comprises **My Self**, **My Awareness**, and **My Self-Confession of Not-Knowing**. Readers are invited to self-evaluate these experiential beginnings from their own first-person standpoints. Their recognition provides both a beginning for inquiry into what experiencing and embodiment might ultimately be, and the experiential root for self-evaluating the [**Experiential Derivations**](functions/generative/capabilities/grounding/definitions/defining_experiential_derivation.md) of other definitions. 
 
 The five functions of Openness—**Foundational, Generative, Philosophical, Spiritual, and Transcendent**—complement and inform one another, opening possibilities for further understanding, creation, and becoming.
 
@@ -166,7 +166,7 @@ The five functions of Openness—**Foundational, Generative, Philosophical, Spir
 
 **We enter a world already in motion.**
 
-We listen inwardly and outwardly. We create forms that reveal new possibilities. We examine what we understand and what we might yet discover. We learn to live with the unchosen, embracing what is with attention and benevolence, holding gently enough to let what we embrace breathe.
+We listen inwardly and outwardly. We create forms that reveal new possibilities. We examine what we understand and what we might yet discover. We learn to live with the unchosen, embracing what is with attention and benevolence, holding gently enough to let what we embrace, *breathe*.
 
 We cultivate relationships, share what we have discovered, and open ourselves to what others may reveal.
 
@@ -176,4 +176,4 @@ When life calls us to decide, we decide. We act with courage, even as our unders
 
 The Mystery unfolds.
 
-> **Memento Amaris. On towards death, Self**
+> **Memento Amaris. On towards death, Self.**
